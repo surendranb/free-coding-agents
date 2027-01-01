@@ -1,10 +1,10 @@
 {
   "site": "free-coding-agents",
   "today": "2027-01-01",
-  "candidates": 103,
-  "verified": 103,
+  "candidates": 102,
+  "verified": 102,
   "skipped": [],
   "errors": [],
-  "written": 103,
-  "duration_ms": 64514
+  "written": 102,
+  "duration_ms": 116155
 }
