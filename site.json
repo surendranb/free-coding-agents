@@ -291,7 +291,12 @@
     "site": "free-coding-agents",
     "binding": "EVENTS",
     "dataset": "freecodingagents_events",
-    "ga_measurement_id": ""
+    "ga_measurement_id": "G-8DWBYVLW8Y",
+    "clarity_project_id": ""
+  },
+  "verification": {
+    "bing_verify_code": "762EB88CAEFC3BF8DD4E0EF107EA8135",
+    "indexnow_key": "2882d2ccb43f586a87cc80469b42a579"
   },
   "mcp": {
     "path": "/mcp",
