@@ -399,5 +399,27 @@
     "h1": "{name} free plan: price, limits and what you get",
     "title": "{name} free plan — what it includes and what it costs",
     "description": "The {name} free plan at a glance: what is free, the published limit, which models it includes and what you need to sign up, verified {date}."
-  }
+  },
+  "redirects": [
+    {
+      "from": "windsurf-free-plan",
+      "to": "devin-desktop-free-plan"
+    },
+    {
+      "from": "copilot-free-plan",
+      "to": "github-copilot-free-plan"
+    },
+    {
+      "from": "antigravity-free-plan",
+      "to": "google-antigravity-cli-free-plan"
+    },
+    {
+      "from": "codex-free-plan",
+      "to": "openai-codex-free-plan"
+    },
+    {
+      "from": "junie-free-plan",
+      "to": "jetbrains-air-free-plan"
+    }
+  ]
 }
