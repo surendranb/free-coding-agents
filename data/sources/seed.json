@@ -5325,6 +5325,85 @@
       "repo": "amrit110/oli"
     },
     {
+      "name": "codeassist",
+      "slug": "codeassist",
+      "url": "https://github.com/gensyn-ai/codeassist",
+      "category": [
+        "ide",
+        "cli"
+      ],
+      "summary": "A completely private and local AI coding assistant, developed by Gensyn. It helps you practice programming problems and train a novel assistant to help you code.",
+      "tags": [
+        "mit"
+      ],
+      "pages": [
+        "https://raw.githubusercontent.com/gensyn-ai/codeassist/main/LICENSE",
+        "https://raw.githubusercontent.com/gensyn-ai/codeassist/main/README.md"
+      ],
+      "claim": [
+        "permission is hereby granted, free of charge"
+      ],
+      "facts": {
+        "free_kind": {
+          "value": "open_source",
+          "source_url": "https://raw.githubusercontent.com/gensyn-ai/codeassist/main/LICENSE",
+          "phrases": [
+            "permission is hereby granted, free of charge"
+          ],
+          "method": "doc"
+        },
+        "license": {
+          "value": "MIT",
+          "source_url": "https://raw.githubusercontent.com/gensyn-ai/codeassist/main/LICENSE",
+          "phrases": [
+            "permission is hereby granted, free of charge"
+          ],
+          "method": "doc"
+        },
+        "free_what": {
+          "value": "Open source (MIT) — install and self-host for free",
+          "source_url": "https://raw.githubusercontent.com/gensyn-ai/codeassist/main/LICENSE",
+          "phrases": [
+            "permission is hereby granted, free of charge"
+          ],
+          "method": "doc"
+        },
+        "free_limit": {
+          "value": "No licence fee; you supply the model — a local model or your own provider key",
+          "source_url": "https://raw.githubusercontent.com/gensyn-ai/codeassist/main/README.md",
+          "phrases": [
+            "local model"
+          ],
+          "method": "doc"
+        },
+        "auth": {
+          "value": "local",
+          "source_url": "https://raw.githubusercontent.com/gensyn-ai/codeassist/main/README.md",
+          "phrases": [
+            "local model"
+          ],
+          "method": "doc"
+        },
+        "surfaces": {
+          "value": "CLI, Web",
+          "source_url": "https://raw.githubusercontent.com/gensyn-ai/codeassist/main/README.md",
+          "phrases": [
+            "terminal"
+          ],
+          "method": "doc"
+        },
+        "free_inference": {
+          "value": "own_key",
+          "source_url": "https://raw.githubusercontent.com/gensyn-ai/codeassist/main/README.md",
+          "phrases": [
+            "local model"
+          ],
+          "method": "doc"
+        }
+      },
+      "repo": "gensyn-ai/codeassist"
+    },
+    {
       "name": "HF Agents",
       "slug": "hf-agents",
       "url": "https://github.com/huggingface/hf-agents",
@@ -8894,6 +8973,90 @@
         }
       },
       "repo": "cniska/acolyte"
+    },
+    {
+      "name": "codehero",
+      "slug": "codehero",
+      "url": "https://fotsakir.github.io/codehero/",
+      "category": [
+        "ide",
+        "cli"
+      ],
+      "summary": "Self-hosted AI Coding Agent powered by Claude | Autonomous Development Platform | POC for Human-AI Collaboration.",
+      "tags": [
+        "ai-coding-assistant",
+        "ai-developer",
+        "anthropic",
+        "automation",
+        "autonomous-agent",
+        "mit"
+      ],
+      "pages": [
+        "https://raw.githubusercontent.com/fotsakir/codehero/main/LICENSE",
+        "https://raw.githubusercontent.com/fotsakir/codehero/main/README.md"
+      ],
+      "claim": [
+        "permission is hereby granted, free of charge"
+      ],
+      "facts": {
+        "free_kind": {
+          "value": "open_source",
+          "source_url": "https://raw.githubusercontent.com/fotsakir/codehero/main/LICENSE",
+          "phrases": [
+            "permission is hereby granted, free of charge"
+          ],
+          "method": "doc"
+        },
+        "license": {
+          "value": "MIT",
+          "source_url": "https://raw.githubusercontent.com/fotsakir/codehero/main/LICENSE",
+          "phrases": [
+            "permission is hereby granted, free of charge"
+          ],
+          "method": "doc"
+        },
+        "free_what": {
+          "value": "Open source (MIT) — install and self-host for free",
+          "source_url": "https://raw.githubusercontent.com/fotsakir/codehero/main/LICENSE",
+          "phrases": [
+            "permission is hereby granted, free of charge"
+          ],
+          "method": "doc"
+        },
+        "free_limit": {
+          "value": "No licence fee; you supply the model — a local model or your own provider key",
+          "source_url": "https://raw.githubusercontent.com/fotsakir/codehero/main/README.md",
+          "phrases": [
+            "API Key"
+          ],
+          "method": "doc"
+        },
+        "auth": {
+          "value": "api_key",
+          "source_url": "https://raw.githubusercontent.com/fotsakir/codehero/main/README.md",
+          "phrases": [
+            "API Key"
+          ],
+          "method": "doc"
+        },
+        "surfaces": {
+          "value": "VS Code, CLI, Web, Desktop",
+          "source_url": "https://raw.githubusercontent.com/fotsakir/codehero/main/README.md",
+          "phrases": [
+            "VS Code"
+          ],
+          "method": "doc"
+        },
+        "free_inference": {
+          "value": "own_key",
+          "source_url": "https://raw.githubusercontent.com/fotsakir/codehero/main/README.md",
+          "phrases": [
+            "API Key"
+          ],
+          "method": "doc"
+        }
+      },
+      "repo": "fotsakir/codehero"
     },
     {
       "name": "cliq",
