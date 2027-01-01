@@ -88,7 +88,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 32,
+          "value": 101,
           "unit": "ms",
           "source_url": "https://raw.githubusercontent.com/cniska/acolyte/main/LICENSE",
           "observed_at": "2027-01-01",
@@ -125,7 +125,7 @@
         "evidence_url": "https://raw.githubusercontent.com/cniska/acolyte/main/LICENSE",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 32,
+        "latency_ms": 101,
         "claim": [
           "mit license"
         ],
@@ -135,13 +135,13 @@
           {
             "url": "https://raw.githubusercontent.com/cniska/acolyte/main/LICENSE",
             "http_status": 200,
-            "latency_ms": 32,
+            "latency_ms": 101,
             "error": null
           },
           {
             "url": "https://raw.githubusercontent.com/cniska/acolyte/main/README.md",
             "http_status": 200,
-            "latency_ms": 32,
+            "latency_ms": 95,
             "error": null
           }
         ],
@@ -243,7 +243,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 144,
+          "value": 114,
           "unit": "ms",
           "source_url": "https://raw.githubusercontent.com/Aider-AI/aider/main/LICENSE.txt",
           "observed_at": "2027-01-01",
@@ -280,7 +280,7 @@
         "evidence_url": "https://raw.githubusercontent.com/Aider-AI/aider/main/LICENSE.txt",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 144,
+        "latency_ms": 114,
         "claim": [
           "apache license",
           "version 2.0"
@@ -291,13 +291,13 @@
           {
             "url": "https://raw.githubusercontent.com/Aider-AI/aider/main/LICENSE.txt",
             "http_status": 200,
-            "latency_ms": 144,
+            "latency_ms": 114,
             "error": null
           },
           {
             "url": "https://raw.githubusercontent.com/Aider-AI/aider/main/README.md",
             "http_status": 200,
-            "latency_ms": 118,
+            "latency_ms": 68,
             "error": null
           }
         ],
@@ -392,7 +392,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 222,
+          "value": 718,
           "unit": "ms",
           "source_url": "https://ampcode.com/pricing",
           "observed_at": "2027-01-01",
@@ -405,7 +405,7 @@
         "evidence_url": "https://ampcode.com/pricing",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 222,
+        "latency_ms": 718,
         "claim": [
           "hobby free"
         ],
@@ -415,7 +415,7 @@
           {
             "url": "https://ampcode.com/pricing",
             "http_status": 200,
-            "latency_ms": 222,
+            "latency_ms": 718,
             "error": null
           }
         ]
@@ -511,7 +511,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 31,
+          "value": 113,
           "unit": "ms",
           "source_url": "https://raw.githubusercontent.com/Sanuu7/AndroidHarness/main/LICENSE",
           "observed_at": "2027-01-01",
@@ -548,7 +548,7 @@
         "evidence_url": "https://raw.githubusercontent.com/Sanuu7/AndroidHarness/main/LICENSE",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 31,
+        "latency_ms": 113,
         "claim": [
           "mit license"
         ],
@@ -558,13 +558,13 @@
           {
             "url": "https://raw.githubusercontent.com/Sanuu7/AndroidHarness/main/LICENSE",
             "http_status": 200,
-            "latency_ms": 31,
+            "latency_ms": 113,
             "error": null
           },
           {
             "url": "https://raw.githubusercontent.com/Sanuu7/AndroidHarness/main/README.md",
             "http_status": 200,
-            "latency_ms": 33,
+            "latency_ms": 92,
             "error": null
           }
         ],
@@ -670,7 +670,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 59,
+          "value": 126,
           "unit": "ms",
           "source_url": "https://raw.githubusercontent.com/angleschina/angles-cli/main/LICENSE",
           "observed_at": "2027-01-01",
@@ -707,7 +707,7 @@
         "evidence_url": "https://raw.githubusercontent.com/angleschina/angles-cli/main/LICENSE",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 59,
+        "latency_ms": 126,
         "claim": [
           "mit license"
         ],
@@ -717,13 +717,13 @@
           {
             "url": "https://raw.githubusercontent.com/angleschina/angles-cli/main/LICENSE",
             "http_status": 200,
-            "latency_ms": 59,
+            "latency_ms": 126,
             "error": null
           },
           {
             "url": "https://raw.githubusercontent.com/angleschina/angles-cli/main/README.md",
             "http_status": 200,
-            "latency_ms": 384,
+            "latency_ms": 131,
             "error": null
           }
         ],
@@ -829,7 +829,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 31,
+          "value": 125,
           "unit": "ms",
           "source_url": "https://raw.githubusercontent.com/autohandai/code-cli/main/LICENSE",
           "observed_at": "2027-01-01",
@@ -866,7 +866,7 @@
         "evidence_url": "https://raw.githubusercontent.com/autohandai/code-cli/main/LICENSE",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 31,
+        "latency_ms": 125,
         "claim": [
           "apache license",
           "version 2.0"
@@ -877,13 +877,13 @@
           {
             "url": "https://raw.githubusercontent.com/autohandai/code-cli/main/LICENSE",
             "http_status": 200,
-            "latency_ms": 31,
+            "latency_ms": 125,
             "error": null
           },
           {
             "url": "https://raw.githubusercontent.com/autohandai/code-cli/main/README.md",
             "http_status": 200,
-            "latency_ms": 39,
+            "latency_ms": 109,
             "error": null
           }
         ],
@@ -980,7 +980,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 154,
+          "value": 177,
           "unit": "ms",
           "source_url": "https://capy.ai/pricing",
           "observed_at": "2027-01-01",
@@ -993,7 +993,7 @@
         "evidence_url": "https://capy.ai/pricing",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 154,
+        "latency_ms": 177,
         "claim": [
           "free on your own computers",
           "4 unlimited free models built in"
@@ -1004,7 +1004,7 @@
           {
             "url": "https://capy.ai/pricing",
             "http_status": 200,
-            "latency_ms": 154,
+            "latency_ms": 177,
             "error": null
           }
         ]
@@ -1089,7 +1089,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 479,
+          "value": 503,
           "unit": "ms",
           "source_url": "https://ccode.si/pricing",
           "observed_at": "2027-01-01",
@@ -1102,7 +1102,7 @@
         "evidence_url": "https://ccode.si/pricing",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 479,
+        "latency_ms": 503,
         "claim": [
           "free $ 0 per month",
           "eight open models"
@@ -1113,7 +1113,7 @@
           {
             "url": "https://ccode.si/pricing",
             "http_status": 200,
-            "latency_ms": 479,
+            "latency_ms": 503,
             "error": null
           }
         ]
@@ -1206,7 +1206,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 201,
+          "value": 242,
           "unit": "ms",
           "source_url": "https://cline.bot/pricing",
           "observed_at": "2027-01-01",
@@ -1243,7 +1243,7 @@
         "evidence_url": "https://cline.bot/pricing",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 201,
+        "latency_ms": 242,
         "claim": [
           "cline is apache 2.0 licensed"
         ],
@@ -1253,13 +1253,13 @@
           {
             "url": "https://cline.bot/pricing",
             "http_status": 200,
-            "latency_ms": 201,
+            "latency_ms": 242,
             "error": null
           },
           {
             "url": "https://raw.githubusercontent.com/cline/cline/main/LICENSE",
             "http_status": 200,
-            "latency_ms": 136,
+            "latency_ms": 104,
             "error": null
           }
         ],
@@ -1348,7 +1348,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 30,
+          "value": 110,
           "unit": "ms",
           "source_url": "https://raw.githubusercontent.com/kpritam/cliq/main/LICENSE",
           "observed_at": "2027-01-01",
@@ -1385,7 +1385,7 @@
         "evidence_url": "https://raw.githubusercontent.com/kpritam/cliq/main/LICENSE",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 30,
+        "latency_ms": 110,
         "claim": [
           "apache license",
           "version 2.0"
@@ -1396,13 +1396,13 @@
           {
             "url": "https://raw.githubusercontent.com/kpritam/cliq/main/LICENSE",
             "http_status": 200,
-            "latency_ms": 30,
+            "latency_ms": 110,
             "error": null
           },
           {
             "url": "https://raw.githubusercontent.com/kpritam/cliq/main/README.md",
             "http_status": 200,
-            "latency_ms": 31,
+            "latency_ms": 110,
             "error": null
           }
         ],
@@ -1508,7 +1508,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 30,
+          "value": 112,
           "unit": "ms",
           "source_url": "https://raw.githubusercontent.com/meysamhadeli/codai/main/LICENSE",
           "observed_at": "2027-01-01",
@@ -1545,7 +1545,7 @@
         "evidence_url": "https://raw.githubusercontent.com/meysamhadeli/codai/main/LICENSE",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 30,
+        "latency_ms": 112,
         "claim": [
           "apache license",
           "version 2.0"
@@ -1556,13 +1556,13 @@
           {
             "url": "https://raw.githubusercontent.com/meysamhadeli/codai/main/LICENSE",
             "http_status": 200,
-            "latency_ms": 30,
+            "latency_ms": 112,
             "error": null
           },
           {
             "url": "https://raw.githubusercontent.com/meysamhadeli/codai/main/README.md",
             "http_status": 200,
-            "latency_ms": 31,
+            "latency_ms": 92,
             "error": null
           }
         ],
@@ -1655,7 +1655,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 25,
+          "value": 97,
           "unit": "ms",
           "source_url": "https://raw.githubusercontent.com/gensyn-ai/codeassist/main/LICENSE",
           "observed_at": "2027-01-01",
@@ -1692,7 +1692,7 @@
         "evidence_url": "https://raw.githubusercontent.com/gensyn-ai/codeassist/main/LICENSE",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 25,
+        "latency_ms": 97,
         "claim": [
           "permission is hereby granted, free of charge"
         ],
@@ -1702,13 +1702,13 @@
           {
             "url": "https://raw.githubusercontent.com/gensyn-ai/codeassist/main/LICENSE",
             "http_status": 200,
-            "latency_ms": 25,
+            "latency_ms": 97,
             "error": null
           },
           {
             "url": "https://raw.githubusercontent.com/gensyn-ai/codeassist/main/README.md",
             "http_status": 200,
-            "latency_ms": 28,
+            "latency_ms": 185,
             "error": null
           }
         ],
@@ -1803,7 +1803,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 215,
+          "value": 266,
           "unit": "ms",
           "source_url": "https://www.codegpt.co/pricing",
           "observed_at": "2027-01-01",
@@ -1816,7 +1816,7 @@
         "evidence_url": "https://www.codegpt.co/pricing",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 215,
+        "latency_ms": 266,
         "claim": [
           "free ai coding every day, free forever",
           "10 free interactions every day on economy models"
@@ -1827,7 +1827,7 @@
           {
             "url": "https://www.codegpt.co/pricing",
             "http_status": 200,
-            "latency_ms": 215,
+            "latency_ms": 266,
             "error": null
           }
         ]
@@ -1915,7 +1915,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 34,
+          "value": 88,
           "unit": "ms",
           "source_url": "https://raw.githubusercontent.com/fotsakir/codehero/main/LICENSE",
           "observed_at": "2027-01-01",
@@ -1952,7 +1952,7 @@
         "evidence_url": "https://raw.githubusercontent.com/fotsakir/codehero/main/LICENSE",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 34,
+        "latency_ms": 88,
         "claim": [
           "permission is hereby granted, free of charge"
         ],
@@ -1962,13 +1962,13 @@
           {
             "url": "https://raw.githubusercontent.com/fotsakir/codehero/main/LICENSE",
             "http_status": 200,
-            "latency_ms": 34,
+            "latency_ms": 88,
             "error": null
           },
           {
             "url": "https://raw.githubusercontent.com/fotsakir/codehero/main/README.md",
             "http_status": 200,
-            "latency_ms": 125,
+            "latency_ms": 99,
             "error": null
           }
         ],
@@ -2050,7 +2050,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 31,
+          "value": 124,
           "unit": "ms",
           "source_url": "https://raw.githubusercontent.com/github/CopilotForXcode/main/LICENSE.txt",
           "observed_at": "2027-01-01",
@@ -2087,7 +2087,7 @@
         "evidence_url": "https://raw.githubusercontent.com/github/CopilotForXcode/main/LICENSE.txt",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 31,
+        "latency_ms": 124,
         "claim": [
           "mit license"
         ],
@@ -2097,13 +2097,13 @@
           {
             "url": "https://raw.githubusercontent.com/github/CopilotForXcode/main/LICENSE.txt",
             "http_status": 200,
-            "latency_ms": 31,
+            "latency_ms": 124,
             "error": null
           },
           {
             "url": "https://raw.githubusercontent.com/github/CopilotForXcode/main/README.md",
             "http_status": 200,
-            "latency_ms": 36,
+            "latency_ms": 117,
             "error": null
           }
         ],
@@ -2209,7 +2209,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 31,
+          "value": 118,
           "unit": "ms",
           "source_url": "https://raw.githubusercontent.com/he-yufeng/CoreCoder/main/LICENSE",
           "observed_at": "2027-01-01",
@@ -2233,7 +2233,7 @@
         },
         {
           "key": "stars",
-          "value": 2015,
+          "value": 2016,
           "unit": null,
           "source_url": "https://github.com/he-yufeng/CoreCoder",
           "observed_at": "2027-01-01",
@@ -2246,7 +2246,7 @@
         "evidence_url": "https://raw.githubusercontent.com/he-yufeng/CoreCoder/main/LICENSE",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 31,
+        "latency_ms": 118,
         "claim": [
           "mit license"
         ],
@@ -2256,13 +2256,13 @@
           {
             "url": "https://raw.githubusercontent.com/he-yufeng/CoreCoder/main/LICENSE",
             "http_status": 200,
-            "latency_ms": 31,
+            "latency_ms": 118,
             "error": null
           },
           {
             "url": "https://raw.githubusercontent.com/he-yufeng/CoreCoder/main/README.md",
             "http_status": 200,
-            "latency_ms": 28,
+            "latency_ms": 98,
             "error": null
           }
         ],
@@ -2273,7 +2273,7 @@
           "archived": false,
           "pushed_at": "2026-12-31T23:29:40Z",
           "days_since_push": 1,
-          "stars": 2015,
+          "stars": 2016,
           "reason": null
         }
       },
@@ -2368,7 +2368,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 31,
+          "value": 99,
           "unit": "ms",
           "source_url": "https://raw.githubusercontent.com/zgsm-ai/costrict/main/LICENSE",
           "observed_at": "2027-01-01",
@@ -2392,7 +2392,7 @@
         },
         {
           "key": "stars",
-          "value": 4472,
+          "value": 4471,
           "unit": null,
           "source_url": "https://github.com/zgsm-ai/costrict",
           "observed_at": "2027-01-01",
@@ -2405,7 +2405,7 @@
         "evidence_url": "https://raw.githubusercontent.com/zgsm-ai/costrict/main/LICENSE",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 31,
+        "latency_ms": 99,
         "claim": [
           "apache license",
           "version 2.0"
@@ -2416,13 +2416,13 @@
           {
             "url": "https://raw.githubusercontent.com/zgsm-ai/costrict/main/LICENSE",
             "http_status": 200,
-            "latency_ms": 31,
+            "latency_ms": 99,
             "error": null
           },
           {
             "url": "https://raw.githubusercontent.com/zgsm-ai/costrict/main/README.md",
             "http_status": 200,
-            "latency_ms": 32,
+            "latency_ms": 108,
             "error": null
           }
         ],
@@ -2433,7 +2433,7 @@
           "archived": false,
           "pushed_at": "2026-12-05T02:28:53Z",
           "days_since_push": 27,
-          "stars": 4472,
+          "stars": 4471,
           "reason": null
         }
       },
@@ -2523,7 +2523,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 101,
+          "value": 113,
           "unit": "ms",
           "source_url": "https://raw.githubusercontent.com/charmbracelet/crush/main/LICENSE.md",
           "observed_at": "2027-01-01",
@@ -2547,7 +2547,7 @@
         },
         {
           "key": "stars",
-          "value": 29918,
+          "value": 29917,
           "unit": null,
           "source_url": "https://github.com/charmbracelet/crush",
           "observed_at": "2027-01-01",
@@ -2560,7 +2560,7 @@
         "evidence_url": "https://raw.githubusercontent.com/charmbracelet/crush/main/LICENSE.md",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 101,
+        "latency_ms": 113,
         "claim": [
           "functional source license, version 1.1, mit future license"
         ],
@@ -2570,13 +2570,13 @@
           {
             "url": "https://raw.githubusercontent.com/charmbracelet/crush/main/LICENSE.md",
             "http_status": 200,
-            "latency_ms": 101,
+            "latency_ms": 113,
             "error": null
           },
           {
             "url": "https://raw.githubusercontent.com/charmbracelet/crush/main/README.md",
             "http_status": 200,
-            "latency_ms": 105,
+            "latency_ms": 92,
             "error": null
           }
         ],
@@ -2587,7 +2587,7 @@
           "archived": false,
           "pushed_at": "2027-01-01T09:26:19Z",
           "days_since_push": 0,
-          "stars": 29918,
+          "stars": 29917,
           "reason": null
         }
       },
@@ -2672,7 +2672,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 210,
+          "value": 280,
           "unit": "ms",
           "source_url": "https://cursor.com/pricing",
           "observed_at": "2027-01-01",
@@ -2685,7 +2685,7 @@
         "evidence_url": "https://cursor.com/pricing",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 210,
+        "latency_ms": 280,
         "claim": [
           "free $ 0 /month",
           "limited ai usage"
@@ -2696,7 +2696,7 @@
           {
             "url": "https://cursor.com/pricing",
             "http_status": 200,
-            "latency_ms": 210,
+            "latency_ms": 280,
             "error": null
           }
         ]
@@ -2792,7 +2792,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 64,
+          "value": 89,
           "unit": "ms",
           "source_url": "https://raw.githubusercontent.com/ciouskeila-hue/cybercode-cli/master/LICENSE",
           "observed_at": "2027-01-01",
@@ -2829,7 +2829,7 @@
         "evidence_url": "https://raw.githubusercontent.com/ciouskeila-hue/cybercode-cli/master/LICENSE",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 64,
+        "latency_ms": 89,
         "claim": [
           "mit license"
         ],
@@ -2839,13 +2839,13 @@
           {
             "url": "https://raw.githubusercontent.com/ciouskeila-hue/cybercode-cli/master/LICENSE",
             "http_status": 200,
-            "latency_ms": 64,
+            "latency_ms": 89,
             "error": null
           },
           {
             "url": "https://raw.githubusercontent.com/ciouskeila-hue/cybercode-cli/master/README.md",
             "http_status": 200,
-            "latency_ms": 419,
+            "latency_ms": 92,
             "error": null
           }
         ],
@@ -2951,7 +2951,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 32,
+          "value": 88,
           "unit": "ms",
           "source_url": "https://raw.githubusercontent.com/srtab/daiv/main/LICENSE",
           "observed_at": "2027-01-01",
@@ -2988,7 +2988,7 @@
         "evidence_url": "https://raw.githubusercontent.com/srtab/daiv/main/LICENSE",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 32,
+        "latency_ms": 88,
         "claim": [
           "apache license",
           "version 2.0"
@@ -2999,13 +2999,13 @@
           {
             "url": "https://raw.githubusercontent.com/srtab/daiv/main/LICENSE",
             "http_status": 200,
-            "latency_ms": 32,
+            "latency_ms": 88,
             "error": null
           },
           {
             "url": "https://raw.githubusercontent.com/srtab/daiv/main/README.md",
             "http_status": 200,
-            "latency_ms": 129,
+            "latency_ms": 91,
             "error": null
           }
         ],
@@ -3111,7 +3111,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 30,
+          "value": 125,
           "unit": "ms",
           "source_url": "https://raw.githubusercontent.com/deep-copilot/DeepCopilot/main/LICENSE",
           "observed_at": "2027-01-01",
@@ -3148,7 +3148,7 @@
         "evidence_url": "https://raw.githubusercontent.com/deep-copilot/DeepCopilot/main/LICENSE",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 30,
+        "latency_ms": 125,
         "claim": [
           "mit license"
         ],
@@ -3158,13 +3158,13 @@
           {
             "url": "https://raw.githubusercontent.com/deep-copilot/DeepCopilot/main/LICENSE",
             "http_status": 200,
-            "latency_ms": 30,
+            "latency_ms": 125,
             "error": null
           },
           {
             "url": "https://raw.githubusercontent.com/deep-copilot/DeepCopilot/main/README.md",
             "http_status": 200,
-            "latency_ms": 43,
+            "latency_ms": 135,
             "error": null
           }
         ],
@@ -3270,7 +3270,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 32,
+          "value": 91,
           "unit": "ms",
           "source_url": "https://raw.githubusercontent.com/holasoymalva/deepseek-cli/main/LICENSE",
           "observed_at": "2027-01-01",
@@ -3307,7 +3307,7 @@
         "evidence_url": "https://raw.githubusercontent.com/holasoymalva/deepseek-cli/main/LICENSE",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 32,
+        "latency_ms": 91,
         "claim": [
           "mit license"
         ],
@@ -3317,13 +3317,13 @@
           {
             "url": "https://raw.githubusercontent.com/holasoymalva/deepseek-cli/main/LICENSE",
             "http_status": 200,
-            "latency_ms": 32,
+            "latency_ms": 91,
             "error": null
           },
           {
             "url": "https://raw.githubusercontent.com/holasoymalva/deepseek-cli/main/README.md",
             "http_status": 200,
-            "latency_ms": 33,
+            "latency_ms": 127,
             "error": null
           }
         ],
@@ -3418,7 +3418,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 311,
+          "value": 317,
           "unit": "ms",
           "source_url": "https://devin.ai/pricing",
           "observed_at": "2027-01-01",
@@ -3431,7 +3431,7 @@
         "evidence_url": "https://devin.ai/pricing",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 311,
+        "latency_ms": 317,
         "claim": [
           "light quota to code with agents"
         ],
@@ -3441,7 +3441,7 @@
           {
             "url": "https://devin.ai/pricing",
             "http_status": 200,
-            "latency_ms": 311,
+            "latency_ms": 317,
             "error": null
           }
         ]
@@ -3537,7 +3537,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 30,
+          "value": 144,
           "unit": "ms",
           "source_url": "https://raw.githubusercontent.com/entropy-research/Devon/main/LICENSE",
           "observed_at": "2027-01-01",
@@ -3574,7 +3574,7 @@
         "evidence_url": "https://raw.githubusercontent.com/entropy-research/Devon/main/LICENSE",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 30,
+        "latency_ms": 144,
         "claim": [
           "gnu affero general public license",
           "version 3"
@@ -3585,13 +3585,13 @@
           {
             "url": "https://raw.githubusercontent.com/entropy-research/Devon/main/LICENSE",
             "http_status": 200,
-            "latency_ms": 30,
+            "latency_ms": 144,
             "error": null
           },
           {
             "url": "https://raw.githubusercontent.com/entropy-research/Devon/main/README.md",
             "http_status": 200,
-            "latency_ms": 31,
+            "latency_ms": 138,
             "error": null
           }
         ],
@@ -3689,7 +3689,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 26,
+          "value": 125,
           "unit": "ms",
           "source_url": "https://raw.githubusercontent.com/iBz-04/Devseeker/main/LICENSE",
           "observed_at": "2027-01-01",
@@ -3726,7 +3726,7 @@
         "evidence_url": "https://raw.githubusercontent.com/iBz-04/Devseeker/main/LICENSE",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 26,
+        "latency_ms": 125,
         "claim": [
           "mit license"
         ],
@@ -3736,13 +3736,13 @@
           {
             "url": "https://raw.githubusercontent.com/iBz-04/Devseeker/main/LICENSE",
             "http_status": 200,
-            "latency_ms": 26,
+            "latency_ms": 125,
             "error": null
           },
           {
             "url": "https://raw.githubusercontent.com/iBz-04/Devseeker/main/README.md",
             "http_status": 200,
-            "latency_ms": 455,
+            "latency_ms": 118,
             "error": null
           }
         ],
@@ -3848,7 +3848,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 28,
+          "value": 109,
           "unit": "ms",
           "source_url": "https://raw.githubusercontent.com/editor-code-assistant/eca/master/LICENSE",
           "observed_at": "2027-01-01",
@@ -3864,7 +3864,7 @@
         },
         {
           "key": "last_commit",
-          "value": "2026-12-30",
+          "value": "2027-01-01",
           "unit": null,
           "source_url": "https://github.com/editor-code-assistant/eca",
           "observed_at": "2027-01-01",
@@ -3872,7 +3872,7 @@
         },
         {
           "key": "stars",
-          "value": 1088,
+          "value": 1087,
           "unit": null,
           "source_url": "https://github.com/editor-code-assistant/eca",
           "observed_at": "2027-01-01",
@@ -3885,7 +3885,7 @@
         "evidence_url": "https://raw.githubusercontent.com/editor-code-assistant/eca/master/LICENSE",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 28,
+        "latency_ms": 109,
         "claim": [
           "apache license",
           "version 2.0"
@@ -3896,13 +3896,13 @@
           {
             "url": "https://raw.githubusercontent.com/editor-code-assistant/eca/master/LICENSE",
             "http_status": 200,
-            "latency_ms": 28,
+            "latency_ms": 109,
             "error": null
           },
           {
             "url": "https://raw.githubusercontent.com/editor-code-assistant/eca/master/README.md",
             "http_status": 200,
-            "latency_ms": 38,
+            "latency_ms": 120,
             "error": null
           }
         ],
@@ -3911,9 +3911,9 @@
           "ok": true,
           "status": "active",
           "archived": false,
-          "pushed_at": "2026-12-30T18:39:11Z",
-          "days_since_push": 2,
-          "stars": 1088,
+          "pushed_at": "2027-01-01T11:56:22Z",
+          "days_since_push": 0,
+          "stars": 1087,
           "reason": null
         }
       },
@@ -4000,7 +4000,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 29,
+          "value": 108,
           "unit": "ms",
           "source_url": "https://raw.githubusercontent.com/proxysoul/Empryo/main/LICENSE",
           "observed_at": "2027-01-01",
@@ -4024,7 +4024,7 @@
         },
         {
           "key": "stars",
-          "value": 1745,
+          "value": 1746,
           "unit": null,
           "source_url": "https://github.com/proxysoul/Empryo",
           "observed_at": "2027-01-01",
@@ -4037,7 +4037,7 @@
         "evidence_url": "https://raw.githubusercontent.com/proxysoul/Empryo/main/LICENSE",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 29,
+        "latency_ms": 108,
         "claim": [
           "business source license"
         ],
@@ -4047,13 +4047,13 @@
           {
             "url": "https://raw.githubusercontent.com/proxysoul/Empryo/main/LICENSE",
             "http_status": 200,
-            "latency_ms": 29,
+            "latency_ms": 108,
             "error": null
           },
           {
             "url": "https://raw.githubusercontent.com/proxysoul/Empryo/main/README.md",
             "http_status": 200,
-            "latency_ms": 34,
+            "latency_ms": 95,
             "error": null
           }
         ],
@@ -4064,7 +4064,7 @@
           "archived": false,
           "pushed_at": "2026-12-24T02:09:58Z",
           "days_since_push": 8,
-          "stars": 1745,
+          "stars": 1746,
           "reason": null
         }
       },
@@ -4148,7 +4148,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 203,
+          "value": 283,
           "unit": "ms",
           "source_url": "https://factory.ai/pricing",
           "observed_at": "2027-01-01",
@@ -4161,7 +4161,7 @@
         "evidence_url": "https://factory.ai/pricing",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 203,
+        "latency_ms": 283,
         "claim": [
           "bring your own inference"
         ],
@@ -4171,7 +4171,7 @@
           {
             "url": "https://factory.ai/pricing",
             "http_status": 200,
-            "latency_ms": 203,
+            "latency_ms": 283,
             "error": null
           }
         ]
@@ -4266,7 +4266,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 126,
+          "value": 97,
           "unit": "ms",
           "source_url": "https://raw.githubusercontent.com/CodebuffAI/freebuff/main/README.md",
           "observed_at": "2027-01-01",
@@ -4303,7 +4303,7 @@
         "evidence_url": "https://raw.githubusercontent.com/CodebuffAI/freebuff/main/README.md",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 126,
+        "latency_ms": 97,
         "claim": [
           "free unlimited usage of powerful coding models funded by ads"
         ],
@@ -4313,13 +4313,13 @@
           {
             "url": "https://raw.githubusercontent.com/CodebuffAI/freebuff/main/README.md",
             "http_status": 200,
-            "latency_ms": 126,
+            "latency_ms": 97,
             "error": null
           },
           {
             "url": "https://raw.githubusercontent.com/CodebuffAI/freebuff/main/LICENSE",
             "http_status": 200,
-            "latency_ms": 131,
+            "latency_ms": 113,
             "error": null
           }
         ],
@@ -4406,7 +4406,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 361,
+          "value": 405,
           "unit": "ms",
           "source_url": "https://freepi.ai/pricing",
           "observed_at": "2027-01-01",
@@ -4419,7 +4419,7 @@
         "evidence_url": "https://freepi.ai/pricing",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 361,
+        "latency_ms": 405,
         "claim": [
           "freepi is $0 to start with no credit card and no api key",
           "free daily allowance for standard free models"
@@ -4430,7 +4430,7 @@
           {
             "url": "https://freepi.ai/pricing",
             "http_status": 200,
-            "latency_ms": 361,
+            "latency_ms": 405,
             "error": null
           }
         ]
@@ -4526,7 +4526,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 34,
+          "value": 118,
           "unit": "ms",
           "source_url": "https://raw.githubusercontent.com/gambit-agent/Gambit/main/LICENSE",
           "observed_at": "2027-01-01",
@@ -4563,7 +4563,7 @@
         "evidence_url": "https://raw.githubusercontent.com/gambit-agent/Gambit/main/LICENSE",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 34,
+        "latency_ms": 118,
         "claim": [
           "mit license"
         ],
@@ -4573,13 +4573,13 @@
           {
             "url": "https://raw.githubusercontent.com/gambit-agent/Gambit/main/LICENSE",
             "http_status": 200,
-            "latency_ms": 34,
+            "latency_ms": 118,
             "error": null
           },
           {
             "url": "https://raw.githubusercontent.com/gambit-agent/Gambit/main/README.md",
             "http_status": 200,
-            "latency_ms": 30,
+            "latency_ms": 97,
             "error": null
           }
         ],
@@ -4661,7 +4661,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 32,
+          "value": 96,
           "unit": "ms",
           "source_url": "https://raw.githubusercontent.com/gtanczyk/genaicode/master/LICENSE",
           "observed_at": "2027-01-01",
@@ -4698,7 +4698,7 @@
         "evidence_url": "https://raw.githubusercontent.com/gtanczyk/genaicode/master/LICENSE",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 32,
+        "latency_ms": 96,
         "claim": [
           "apache license",
           "version 2.0"
@@ -4709,13 +4709,13 @@
           {
             "url": "https://raw.githubusercontent.com/gtanczyk/genaicode/master/LICENSE",
             "http_status": 200,
-            "latency_ms": 32,
+            "latency_ms": 96,
             "error": null
           },
           {
             "url": "https://raw.githubusercontent.com/gtanczyk/genaicode/master/README.md",
             "http_status": 200,
-            "latency_ms": 32,
+            "latency_ms": 206,
             "error": null
           }
         ],
@@ -4812,7 +4812,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 379,
+          "value": 274,
           "unit": "ms",
           "source_url": "https://github.com/features/copilot/plans",
           "observed_at": "2027-01-01",
@@ -4825,7 +4825,7 @@
         "evidence_url": "https://github.com/features/copilot/plans",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 379,
+        "latency_ms": 274,
         "claim": [
           "2,000 completions per month",
           "limited chat and agent usage"
@@ -4836,13 +4836,13 @@
           {
             "url": "https://docs.github.com/en/copilot/about-github-copilot/plans-for-github-copilot",
             "http_status": 200,
-            "latency_ms": 950,
+            "latency_ms": 766,
             "error": null
           },
           {
             "url": "https://github.com/features/copilot/plans",
             "http_status": 200,
-            "latency_ms": 379,
+            "latency_ms": 274,
             "error": null
           }
         ]
@@ -4928,7 +4928,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 170,
+          "value": 343,
           "unit": "ms",
           "source_url": "https://antigravity.google/pricing",
           "observed_at": "2027-01-01",
@@ -4941,7 +4941,7 @@
         "evidence_url": "https://antigravity.google/pricing",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 170,
+        "latency_ms": 343,
         "claim": [
           "experience antigravity without a subscription plan",
           "baseline agent quota refreshed weekly"
@@ -4952,7 +4952,7 @@
           {
             "url": "https://antigravity.google/pricing",
             "http_status": 200,
-            "latency_ms": 170,
+            "latency_ms": 343,
             "error": null
           }
         ]
@@ -5044,7 +5044,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 150,
+          "value": 119,
           "unit": "ms",
           "source_url": "https://raw.githubusercontent.com/block/goose/main/LICENSE",
           "observed_at": "2027-01-01",
@@ -5081,7 +5081,7 @@
         "evidence_url": "https://raw.githubusercontent.com/block/goose/main/LICENSE",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 150,
+        "latency_ms": 119,
         "claim": [
           "apache license",
           "version 2.0"
@@ -5092,13 +5092,13 @@
           {
             "url": "https://raw.githubusercontent.com/block/goose/main/LICENSE",
             "http_status": 200,
-            "latency_ms": 150,
+            "latency_ms": 119,
             "error": null
           },
           {
             "url": "https://raw.githubusercontent.com/block/goose/main/README.md",
             "http_status": 200,
-            "latency_ms": 81,
+            "latency_ms": 100,
             "error": null
           }
         ],
@@ -5204,7 +5204,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 31,
+          "value": 134,
           "unit": "ms",
           "source_url": "https://raw.githubusercontent.com/josephsenior/Grinta-Coding-Agent/main/LICENSE",
           "observed_at": "2027-01-01",
@@ -5241,7 +5241,7 @@
         "evidence_url": "https://raw.githubusercontent.com/josephsenior/Grinta-Coding-Agent/main/LICENSE",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 31,
+        "latency_ms": 134,
         "claim": [
           "mit license"
         ],
@@ -5251,13 +5251,13 @@
           {
             "url": "https://raw.githubusercontent.com/josephsenior/Grinta-Coding-Agent/main/LICENSE",
             "http_status": 200,
-            "latency_ms": 31,
+            "latency_ms": 134,
             "error": null
           },
           {
             "url": "https://raw.githubusercontent.com/josephsenior/Grinta-Coding-Agent/main/README.md",
             "http_status": 200,
-            "latency_ms": 36,
+            "latency_ms": 102,
             "error": null
           }
         ],
@@ -5334,7 +5334,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 32,
+          "value": 102,
           "unit": "ms",
           "source_url": "https://raw.githubusercontent.com/xai-org/grok-build/main/LICENSE",
           "observed_at": "2027-01-01",
@@ -5371,7 +5371,7 @@
         "evidence_url": "https://raw.githubusercontent.com/xai-org/grok-build/main/LICENSE",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 32,
+        "latency_ms": 102,
         "claim": [
           "apache license",
           "version 2.0"
@@ -5382,13 +5382,13 @@
           {
             "url": "https://raw.githubusercontent.com/xai-org/grok-build/main/LICENSE",
             "http_status": 200,
-            "latency_ms": 32,
+            "latency_ms": 102,
             "error": null
           },
           {
             "url": "https://raw.githubusercontent.com/xai-org/grok-build/main/README.md",
             "http_status": 200,
-            "latency_ms": 34,
+            "latency_ms": 94,
             "error": null
           }
         ],
@@ -5486,7 +5486,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 36,
+          "value": 132,
           "unit": "ms",
           "source_url": "https://raw.githubusercontent.com/superagent-ai/grok-cli/main/LICENSE",
           "observed_at": "2027-01-01",
@@ -5523,7 +5523,7 @@
         "evidence_url": "https://raw.githubusercontent.com/superagent-ai/grok-cli/main/LICENSE",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 36,
+        "latency_ms": 132,
         "claim": [
           "mit license"
         ],
@@ -5533,13 +5533,13 @@
           {
             "url": "https://raw.githubusercontent.com/superagent-ai/grok-cli/main/LICENSE",
             "http_status": 200,
-            "latency_ms": 36,
+            "latency_ms": 132,
             "error": null
           },
           {
             "url": "https://raw.githubusercontent.com/superagent-ai/grok-cli/main/README.md",
             "http_status": 200,
-            "latency_ms": 48,
+            "latency_ms": 99,
             "error": null
           }
         ],
@@ -5645,7 +5645,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 117,
+          "value": 94,
           "unit": "ms",
           "source_url": "https://raw.githubusercontent.com/roackb2/heddle/main/LICENSE",
           "observed_at": "2027-01-01",
@@ -5682,7 +5682,7 @@
         "evidence_url": "https://raw.githubusercontent.com/roackb2/heddle/main/LICENSE",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 117,
+        "latency_ms": 94,
         "claim": [
           "mit license"
         ],
@@ -5692,13 +5692,13 @@
           {
             "url": "https://raw.githubusercontent.com/roackb2/heddle/main/LICENSE",
             "http_status": 200,
-            "latency_ms": 117,
+            "latency_ms": 94,
             "error": null
           },
           {
             "url": "https://raw.githubusercontent.com/roackb2/heddle/main/README.md",
             "http_status": 200,
-            "latency_ms": 33,
+            "latency_ms": 112,
             "error": null
           }
         ],
@@ -5792,7 +5792,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 36,
+          "value": 127,
           "unit": "ms",
           "source_url": "https://raw.githubusercontent.com/huggingface/hf-agents/main/LICENSE",
           "observed_at": "2027-01-01",
@@ -5829,7 +5829,7 @@
         "evidence_url": "https://raw.githubusercontent.com/huggingface/hf-agents/main/LICENSE",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 36,
+        "latency_ms": 127,
         "claim": [
           "apache license",
           "version 2.0"
@@ -5840,13 +5840,13 @@
           {
             "url": "https://raw.githubusercontent.com/huggingface/hf-agents/main/LICENSE",
             "http_status": 200,
-            "latency_ms": 36,
+            "latency_ms": 127,
             "error": null
           },
           {
             "url": "https://raw.githubusercontent.com/huggingface/hf-agents/main/README.md",
             "http_status": 200,
-            "latency_ms": 28,
+            "latency_ms": 112,
             "error": null
           }
         ],
@@ -5936,7 +5936,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 35,
+          "value": 93,
           "unit": "ms",
           "source_url": "https://raw.githubusercontent.com/umutsevdi/imza/main/LICENSE",
           "observed_at": "2027-01-01",
@@ -5973,7 +5973,7 @@
         "evidence_url": "https://raw.githubusercontent.com/umutsevdi/imza/main/LICENSE",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 35,
+        "latency_ms": 93,
         "claim": [
           "gnu affero general public license",
           "version 3"
@@ -5984,13 +5984,13 @@
           {
             "url": "https://raw.githubusercontent.com/umutsevdi/imza/main/LICENSE",
             "http_status": 200,
-            "latency_ms": 35,
+            "latency_ms": 93,
             "error": null
           },
           {
             "url": "https://raw.githubusercontent.com/umutsevdi/imza/main/README.md",
             "http_status": 200,
-            "latency_ms": 31,
+            "latency_ms": 95,
             "error": null
           }
         ],
@@ -6092,7 +6092,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 166,
+          "value": 130,
           "unit": "ms",
           "source_url": "https://raw.githubusercontent.com/janus-sh/Janus/main/README.md",
           "observed_at": "2027-01-01",
@@ -6129,7 +6129,7 @@
         "evidence_url": "https://raw.githubusercontent.com/janus-sh/Janus/main/README.md",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 166,
+        "latency_ms": 130,
         "claim": [
           "a free coding agent in your terminal"
         ],
@@ -6139,13 +6139,13 @@
           {
             "url": "https://raw.githubusercontent.com/janus-sh/Janus/main/README.md",
             "http_status": 200,
-            "latency_ms": 166,
+            "latency_ms": 130,
             "error": null
           },
           {
             "url": "https://raw.githubusercontent.com/janus-sh/Janus/main/LICENSE",
             "http_status": 200,
-            "latency_ms": 137,
+            "latency_ms": 151,
             "error": null
           }
         ],
@@ -6243,7 +6243,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 32,
+          "value": 99,
           "unit": "ms",
           "source_url": "https://raw.githubusercontent.com/1jehuang/jcode/master/LICENSE",
           "observed_at": "2027-01-01",
@@ -6267,7 +6267,7 @@
         },
         {
           "key": "stars",
-          "value": 24331,
+          "value": 24338,
           "unit": null,
           "source_url": "https://github.com/1jehuang/jcode",
           "observed_at": "2027-01-01",
@@ -6280,7 +6280,7 @@
         "evidence_url": "https://raw.githubusercontent.com/1jehuang/jcode/master/LICENSE",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 32,
+        "latency_ms": 99,
         "claim": [
           "mit license"
         ],
@@ -6290,13 +6290,13 @@
           {
             "url": "https://raw.githubusercontent.com/1jehuang/jcode/master/LICENSE",
             "http_status": 200,
-            "latency_ms": 32,
+            "latency_ms": 99,
             "error": null
           },
           {
             "url": "https://raw.githubusercontent.com/1jehuang/jcode/master/README.md",
             "http_status": 200,
-            "latency_ms": 34,
+            "latency_ms": 90,
             "error": null
           }
         ],
@@ -6307,7 +6307,7 @@
           "archived": false,
           "pushed_at": "2027-01-01T07:35:49Z",
           "days_since_push": 0,
-          "stars": 24331,
+          "stars": 24338,
           "reason": null
         }
       },
@@ -6391,7 +6391,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 162,
+          "value": 238,
           "unit": "ms",
           "source_url": "https://www.jetbrains.com/help/ai-assistant/licensing-and-subscriptions.html",
           "observed_at": "2027-01-01",
@@ -6404,7 +6404,7 @@
         "evidence_url": "https://www.jetbrains.com/help/ai-assistant/licensing-and-subscriptions.html",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 162,
+        "latency_ms": 238,
         "claim": [
           "ai free free 3 ai credits per 30-days"
         ],
@@ -6414,7 +6414,7 @@
           {
             "url": "https://www.jetbrains.com/help/ai-assistant/licensing-and-subscriptions.html",
             "http_status": 200,
-            "latency_ms": 162,
+            "latency_ms": 238,
             "error": null
           }
         ]
@@ -6501,7 +6501,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 382,
+          "value": 595,
           "unit": "ms",
           "source_url": "https://www.jetbrains.com/junie/",
           "observed_at": "2027-01-01",
@@ -6514,7 +6514,7 @@
         "evidence_url": "https://www.jetbrains.com/junie/",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 382,
+        "latency_ms": 595,
         "claim": [
           "free with your jetbrains account"
         ],
@@ -6524,13 +6524,13 @@
           {
             "url": "https://www.jetbrains.com/junie/",
             "http_status": 200,
-            "latency_ms": 382,
+            "latency_ms": 595,
             "error": null
           },
           {
             "url": "https://www.jetbrains.com/air/",
             "http_status": 200,
-            "latency_ms": 119,
+            "latency_ms": 149,
             "error": null
           }
         ]
@@ -6625,7 +6625,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 389,
+          "value": 316,
           "unit": "ms",
           "source_url": "https://kilocode.ai/pricing",
           "observed_at": "2027-01-01",
@@ -6662,7 +6662,7 @@
         "evidence_url": "https://kilocode.ai/pricing",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 389,
+        "latency_ms": 316,
         "claim": [
           "start free as an individual"
         ],
@@ -6672,13 +6672,13 @@
           {
             "url": "https://raw.githubusercontent.com/Kilo-Org/kilocode/main/LICENSE",
             "http_status": 200,
-            "latency_ms": 126,
+            "latency_ms": 110,
             "error": null
           },
           {
             "url": "https://kilocode.ai/pricing",
             "http_status": 200,
-            "latency_ms": 389,
+            "latency_ms": 316,
             "error": null
           }
         ],
@@ -6771,7 +6771,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 32,
+          "value": 129,
           "unit": "ms",
           "source_url": "https://raw.githubusercontent.com/MoonshotAI/kimi-code/main/LICENSE",
           "observed_at": "2027-01-01",
@@ -6795,7 +6795,7 @@
         },
         {
           "key": "stars",
-          "value": 8535,
+          "value": 8536,
           "unit": null,
           "source_url": "https://github.com/MoonshotAI/kimi-code",
           "observed_at": "2027-01-01",
@@ -6808,7 +6808,7 @@
         "evidence_url": "https://raw.githubusercontent.com/MoonshotAI/kimi-code/main/LICENSE",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 32,
+        "latency_ms": 129,
         "claim": [
           "mit license"
         ],
@@ -6818,13 +6818,13 @@
           {
             "url": "https://raw.githubusercontent.com/MoonshotAI/kimi-code/main/LICENSE",
             "http_status": 200,
-            "latency_ms": 32,
+            "latency_ms": 129,
             "error": null
           },
           {
             "url": "https://raw.githubusercontent.com/MoonshotAI/kimi-code/main/README.md",
             "http_status": 200,
-            "latency_ms": 32,
+            "latency_ms": 92,
             "error": null
           }
         ],
@@ -6835,7 +6835,7 @@
           "archived": false,
           "pushed_at": "2027-01-01T04:04:03Z",
           "days_since_push": 0,
-          "stars": 8535,
+          "stars": 8536,
           "reason": null
         }
       },
@@ -6920,7 +6920,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 177,
+          "value": 260,
           "unit": "ms",
           "source_url": "https://kiro.dev/pricing/",
           "observed_at": "2027-01-01",
@@ -6933,7 +6933,7 @@
         "evidence_url": "https://kiro.dev/pricing/",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 177,
+        "latency_ms": 260,
         "claim": [
           "kiro free $0 per month 50 credits"
         ],
@@ -6943,7 +6943,7 @@
           {
             "url": "https://kiro.dev/pricing/",
             "http_status": 200,
-            "latency_ms": 177,
+            "latency_ms": 260,
             "error": null
           }
         ]
@@ -7031,7 +7031,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 33,
+          "value": 131,
           "unit": "ms",
           "source_url": "https://raw.githubusercontent.com/KlaatAI/klaatcode/main/LICENSE",
           "observed_at": "2027-01-01",
@@ -7068,7 +7068,7 @@
         "evidence_url": "https://raw.githubusercontent.com/KlaatAI/klaatcode/main/LICENSE",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 33,
+        "latency_ms": 131,
         "claim": [
           "apache license",
           "version 2.0"
@@ -7079,13 +7079,13 @@
           {
             "url": "https://raw.githubusercontent.com/KlaatAI/klaatcode/main/LICENSE",
             "http_status": 200,
-            "latency_ms": 33,
+            "latency_ms": 131,
             "error": null
           },
           {
             "url": "https://raw.githubusercontent.com/KlaatAI/klaatcode/main/README.md",
             "http_status": 200,
-            "latency_ms": 29,
+            "latency_ms": 146,
             "error": null
           }
         ],
@@ -7191,7 +7191,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 113,
+          "value": 98,
           "unit": "ms",
           "source_url": "https://raw.githubusercontent.com/omarluq/librecode/main/LICENSE.txt",
           "observed_at": "2027-01-01",
@@ -7228,7 +7228,7 @@
         "evidence_url": "https://raw.githubusercontent.com/omarluq/librecode/main/LICENSE.txt",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 113,
+        "latency_ms": 98,
         "claim": [
           "mit license"
         ],
@@ -7238,13 +7238,13 @@
           {
             "url": "https://raw.githubusercontent.com/omarluq/librecode/main/LICENSE.txt",
             "http_status": 200,
-            "latency_ms": 113,
+            "latency_ms": 98,
             "error": null
           },
           {
             "url": "https://raw.githubusercontent.com/omarluq/librecode/main/README.md",
             "http_status": 200,
-            "latency_ms": 32,
+            "latency_ms": 99,
             "error": null
           }
         ],
@@ -7350,7 +7350,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 29,
+          "value": 95,
           "unit": "ms",
           "source_url": "https://raw.githubusercontent.com/HanSyngha/Local-CLI/main/LICENSE",
           "observed_at": "2027-01-01",
@@ -7387,7 +7387,7 @@
         "evidence_url": "https://raw.githubusercontent.com/HanSyngha/Local-CLI/main/LICENSE",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 29,
+        "latency_ms": 95,
         "claim": [
           "mit license"
         ],
@@ -7397,13 +7397,13 @@
           {
             "url": "https://raw.githubusercontent.com/HanSyngha/Local-CLI/main/LICENSE",
             "http_status": 200,
-            "latency_ms": 29,
+            "latency_ms": 95,
             "error": null
           },
           {
             "url": "https://raw.githubusercontent.com/HanSyngha/Local-CLI/main/README.md",
             "http_status": 200,
-            "latency_ms": 34,
+            "latency_ms": 120,
             "error": null
           }
         ],
@@ -7501,7 +7501,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 30,
+          "value": 89,
           "unit": "ms",
           "source_url": "https://raw.githubusercontent.com/mjwsolo/localcode/main/LICENSE",
           "observed_at": "2027-01-01",
@@ -7538,7 +7538,7 @@
         "evidence_url": "https://raw.githubusercontent.com/mjwsolo/localcode/main/LICENSE",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 30,
+        "latency_ms": 89,
         "claim": [
           "apache license",
           "version 2.0"
@@ -7549,13 +7549,13 @@
           {
             "url": "https://raw.githubusercontent.com/mjwsolo/localcode/main/LICENSE",
             "http_status": 200,
-            "latency_ms": 30,
+            "latency_ms": 89,
             "error": null
           },
           {
             "url": "https://raw.githubusercontent.com/mjwsolo/localcode/main/README.md",
             "http_status": 200,
-            "latency_ms": 37,
+            "latency_ms": 123,
             "error": null
           }
         ],
@@ -7661,7 +7661,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 31,
+          "value": 93,
           "unit": "ms",
           "source_url": "https://raw.githubusercontent.com/localixai/localix-cli/main/LICENSE",
           "observed_at": "2027-01-01",
@@ -7698,7 +7698,7 @@
         "evidence_url": "https://raw.githubusercontent.com/localixai/localix-cli/main/LICENSE",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 31,
+        "latency_ms": 93,
         "claim": [
           "mit license"
         ],
@@ -7708,13 +7708,13 @@
           {
             "url": "https://raw.githubusercontent.com/localixai/localix-cli/main/LICENSE",
             "http_status": 200,
-            "latency_ms": 31,
+            "latency_ms": 93,
             "error": null
           },
           {
             "url": "https://raw.githubusercontent.com/localixai/localix-cli/main/README.md",
             "http_status": 200,
-            "latency_ms": 35,
+            "latency_ms": 91,
             "error": null
           }
         ],
@@ -7820,7 +7820,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 31,
+          "value": 105,
           "unit": "ms",
           "source_url": "https://raw.githubusercontent.com/levimackay/lydia-cli/main/LICENSE",
           "observed_at": "2027-01-01",
@@ -7857,7 +7857,7 @@
         "evidence_url": "https://raw.githubusercontent.com/levimackay/lydia-cli/main/LICENSE",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 31,
+        "latency_ms": 105,
         "claim": [
           "mit license"
         ],
@@ -7867,13 +7867,13 @@
           {
             "url": "https://raw.githubusercontent.com/levimackay/lydia-cli/main/LICENSE",
             "http_status": 200,
-            "latency_ms": 31,
+            "latency_ms": 105,
             "error": null
           },
           {
             "url": "https://raw.githubusercontent.com/levimackay/lydia-cli/main/README.md",
             "http_status": 200,
-            "latency_ms": 33,
+            "latency_ms": 99,
             "error": null
           }
         ],
@@ -7979,7 +7979,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 29,
+          "value": 117,
           "unit": "ms",
           "source_url": "https://raw.githubusercontent.com/XiaomiMiMo/MiMo-Code/main/LICENSE",
           "observed_at": "2027-01-01",
@@ -8003,7 +8003,7 @@
         },
         {
           "key": "stars",
-          "value": 13808,
+          "value": 13809,
           "unit": null,
           "source_url": "https://github.com/XiaomiMiMo/MiMo-Code",
           "observed_at": "2027-01-01",
@@ -8016,7 +8016,7 @@
         "evidence_url": "https://raw.githubusercontent.com/XiaomiMiMo/MiMo-Code/main/LICENSE",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 29,
+        "latency_ms": 117,
         "claim": [
           "mit license"
         ],
@@ -8026,13 +8026,13 @@
           {
             "url": "https://raw.githubusercontent.com/XiaomiMiMo/MiMo-Code/main/LICENSE",
             "http_status": 200,
-            "latency_ms": 29,
+            "latency_ms": 117,
             "error": null
           },
           {
             "url": "https://raw.githubusercontent.com/XiaomiMiMo/MiMo-Code/main/README.md",
             "http_status": 200,
-            "latency_ms": 29,
+            "latency_ms": 95,
             "error": null
           }
         ],
@@ -8043,7 +8043,7 @@
           "archived": false,
           "pushed_at": "2026-12-29T12:53:24Z",
           "days_since_push": 3,
-          "stars": 13808,
+          "stars": 13809,
           "reason": null
         }
       },
@@ -8114,7 +8114,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 30,
+          "value": 123,
           "unit": "ms",
           "source_url": "https://raw.githubusercontent.com/SWE-agent/mini-swe-agent/main/LICENSE.md",
           "observed_at": "2027-01-01",
@@ -8138,7 +8138,7 @@
         },
         {
           "key": "stars",
-          "value": 11067,
+          "value": 11069,
           "unit": null,
           "source_url": "https://github.com/SWE-agent/mini-swe-agent",
           "observed_at": "2027-01-01",
@@ -8151,7 +8151,7 @@
         "evidence_url": "https://raw.githubusercontent.com/SWE-agent/mini-swe-agent/main/LICENSE.md",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 30,
+        "latency_ms": 123,
         "claim": [
           "mit license"
         ],
@@ -8161,13 +8161,13 @@
           {
             "url": "https://raw.githubusercontent.com/SWE-agent/mini-swe-agent/main/LICENSE.md",
             "http_status": 200,
-            "latency_ms": 30,
+            "latency_ms": 123,
             "error": null
           },
           {
             "url": "https://raw.githubusercontent.com/SWE-agent/mini-swe-agent/main/README.md",
             "http_status": 200,
-            "latency_ms": 29,
+            "latency_ms": 128,
             "error": null
           }
         ],
@@ -8178,7 +8178,7 @@
           "archived": false,
           "pushed_at": "2026-12-21T23:24:21Z",
           "days_since_push": 11,
-          "stars": 11067,
+          "stars": 11069,
           "reason": null
         }
       },
@@ -8271,7 +8271,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 29,
+          "value": 112,
           "unit": "ms",
           "source_url": "https://raw.githubusercontent.com/MiniMax-AI/minimax-code/main/LICENSE",
           "observed_at": "2027-01-01",
@@ -8295,7 +8295,7 @@
         },
         {
           "key": "stars",
-          "value": 4523,
+          "value": 4524,
           "unit": null,
           "source_url": "https://github.com/MiniMax-AI/minimax-code",
           "observed_at": "2027-01-01",
@@ -8308,7 +8308,7 @@
         "evidence_url": "https://raw.githubusercontent.com/MiniMax-AI/minimax-code/main/LICENSE",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 29,
+        "latency_ms": 112,
         "claim": [
           "mit license"
         ],
@@ -8318,13 +8318,13 @@
           {
             "url": "https://raw.githubusercontent.com/MiniMax-AI/minimax-code/main/LICENSE",
             "http_status": 200,
-            "latency_ms": 29,
+            "latency_ms": 112,
             "error": null
           },
           {
             "url": "https://raw.githubusercontent.com/MiniMax-AI/minimax-code/main/README.md",
             "http_status": 200,
-            "latency_ms": 30,
+            "latency_ms": 119,
             "error": null
           }
         ],
@@ -8335,7 +8335,7 @@
           "archived": false,
           "pushed_at": "2026-12-30T14:20:56Z",
           "days_since_push": 2,
-          "stars": 4523,
+          "stars": 4524,
           "reason": null
         }
       },
@@ -8419,7 +8419,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 199,
+          "value": 235,
           "unit": "ms",
           "source_url": "https://mistral.ai/pricing/",
           "observed_at": "2027-01-01",
@@ -8456,7 +8456,7 @@
         "evidence_url": "https://mistral.ai/pricing/",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 199,
+        "latency_ms": 235,
         "claim": [
           "limited coding sessions"
         ],
@@ -8466,13 +8466,13 @@
           {
             "url": "https://mistral.ai/pricing/",
             "http_status": 200,
-            "latency_ms": 199,
+            "latency_ms": 235,
             "error": null
           },
           {
             "url": "https://raw.githubusercontent.com/mistralai/mistral-vibe/main/LICENSE",
             "http_status": 200,
-            "latency_ms": 125,
+            "latency_ms": 94,
             "error": null
           }
         ],
@@ -8578,7 +8578,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 35,
+          "value": 96,
           "unit": "ms",
           "source_url": "https://raw.githubusercontent.com/newrev-io/newrev/main/LICENSE.txt",
           "observed_at": "2027-01-01",
@@ -8615,7 +8615,7 @@
         "evidence_url": "https://raw.githubusercontent.com/newrev-io/newrev/main/LICENSE.txt",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 35,
+        "latency_ms": 96,
         "claim": [
           "apache license",
           "version 2.0"
@@ -8626,13 +8626,13 @@
           {
             "url": "https://raw.githubusercontent.com/newrev-io/newrev/main/LICENSE.txt",
             "http_status": 200,
-            "latency_ms": 35,
+            "latency_ms": 96,
             "error": null
           },
           {
             "url": "https://raw.githubusercontent.com/newrev-io/newrev/main/README.md",
             "http_status": 200,
-            "latency_ms": 35,
+            "latency_ms": 107,
             "error": null
           }
         ],
@@ -8738,7 +8738,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 35,
+          "value": 117,
           "unit": "ms",
           "source_url": "https://raw.githubusercontent.com/haasonsaas/ocode/main/LICENSE",
           "observed_at": "2027-01-01",
@@ -8775,7 +8775,7 @@
         "evidence_url": "https://raw.githubusercontent.com/haasonsaas/ocode/main/LICENSE",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 35,
+        "latency_ms": 117,
         "claim": [
           "gnu affero general public license",
           "version 3"
@@ -8786,13 +8786,13 @@
           {
             "url": "https://raw.githubusercontent.com/haasonsaas/ocode/main/LICENSE",
             "http_status": 200,
-            "latency_ms": 35,
+            "latency_ms": 117,
             "error": null
           },
           {
             "url": "https://raw.githubusercontent.com/haasonsaas/ocode/main/README.md",
             "http_status": 200,
-            "latency_ms": 36,
+            "latency_ms": 121,
             "error": null
           }
         ],
@@ -8898,7 +8898,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 28,
+          "value": 99,
           "unit": "ms",
           "source_url": "https://raw.githubusercontent.com/VOBC/oh-my-coder/main/LICENSE",
           "observed_at": "2027-01-01",
@@ -8935,7 +8935,7 @@
         "evidence_url": "https://raw.githubusercontent.com/VOBC/oh-my-coder/main/LICENSE",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 28,
+        "latency_ms": 99,
         "claim": [
           "mit license"
         ],
@@ -8945,13 +8945,13 @@
           {
             "url": "https://raw.githubusercontent.com/VOBC/oh-my-coder/main/LICENSE",
             "http_status": 200,
-            "latency_ms": 28,
+            "latency_ms": 99,
             "error": null
           },
           {
             "url": "https://raw.githubusercontent.com/VOBC/oh-my-coder/main/README.md",
             "http_status": 200,
-            "latency_ms": 37,
+            "latency_ms": 117,
             "error": null
           }
         ],
@@ -9057,7 +9057,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 31,
+          "value": 99,
           "unit": "ms",
           "source_url": "https://raw.githubusercontent.com/can1357/oh-my-pi/main/LICENSE",
           "observed_at": "2027-01-01",
@@ -9081,7 +9081,7 @@
         },
         {
           "key": "stars",
-          "value": 42338,
+          "value": 42345,
           "unit": null,
           "source_url": "https://github.com/can1357/oh-my-pi",
           "observed_at": "2027-01-01",
@@ -9094,7 +9094,7 @@
         "evidence_url": "https://raw.githubusercontent.com/can1357/oh-my-pi/main/LICENSE",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 31,
+        "latency_ms": 99,
         "claim": [
           "mit license"
         ],
@@ -9104,13 +9104,13 @@
           {
             "url": "https://raw.githubusercontent.com/can1357/oh-my-pi/main/LICENSE",
             "http_status": 200,
-            "latency_ms": 31,
+            "latency_ms": 99,
             "error": null
           },
           {
             "url": "https://raw.githubusercontent.com/can1357/oh-my-pi/main/README.md",
             "http_status": 200,
-            "latency_ms": 36,
+            "latency_ms": 75,
             "error": null
           }
         ],
@@ -9121,7 +9121,7 @@
           "archived": false,
           "pushed_at": "2027-01-01T07:28:43Z",
           "days_since_push": 0,
-          "stars": 42338,
+          "stars": 42345,
           "reason": null
         }
       },
@@ -9216,7 +9216,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 32,
+          "value": 131,
           "unit": "ms",
           "source_url": "https://raw.githubusercontent.com/amrit110/oli/main/LICENSE",
           "observed_at": "2027-01-01",
@@ -9253,7 +9253,7 @@
         "evidence_url": "https://raw.githubusercontent.com/amrit110/oli/main/LICENSE",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 32,
+        "latency_ms": 131,
         "claim": [
           "apache license",
           "version 2.0"
@@ -9264,13 +9264,13 @@
           {
             "url": "https://raw.githubusercontent.com/amrit110/oli/main/LICENSE",
             "http_status": 200,
-            "latency_ms": 32,
+            "latency_ms": 131,
             "error": null
           },
           {
             "url": "https://raw.githubusercontent.com/amrit110/oli/main/README.md",
             "http_status": 200,
-            "latency_ms": 29,
+            "latency_ms": 103,
             "error": null
           }
         ],
@@ -9356,16 +9356,8 @@
           "method": "doc"
         },
         {
-          "key": "surfaces",
-          "value": "CLI (macOS, Linux, Windows via WSL)",
-          "unit": null,
-          "source_url": "https://cli.builditomi.com/",
-          "observed_at": "2027-01-01",
-          "method": "doc"
-        },
-        {
           "key": "probe_ms",
-          "value": 266,
+          "value": 368,
           "unit": "ms",
           "source_url": "https://cli.builditomi.com/",
           "observed_at": "2027-01-01",
@@ -9378,7 +9370,7 @@
         "evidence_url": "https://cli.builditomi.com/",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 266,
+        "latency_ms": 368,
         "claim": [
           "start for free $0 /mo",
           "10 million free tokens to start"
@@ -9389,7 +9381,7 @@
           {
             "url": "https://cli.builditomi.com/",
             "http_status": 200,
-            "latency_ms": 266,
+            "latency_ms": 368,
             "error": null
           }
         ]
@@ -9460,7 +9452,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 29,
+          "value": 131,
           "unit": "ms",
           "source_url": "https://raw.githubusercontent.com/langchain-ai/open-swe/main/LICENSE",
           "observed_at": "2027-01-01",
@@ -9497,7 +9489,7 @@
         "evidence_url": "https://raw.githubusercontent.com/langchain-ai/open-swe/main/LICENSE",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 29,
+        "latency_ms": 131,
         "claim": [
           "mit license"
         ],
@@ -9507,13 +9499,13 @@
           {
             "url": "https://raw.githubusercontent.com/langchain-ai/open-swe/main/LICENSE",
             "http_status": 200,
-            "latency_ms": 29,
+            "latency_ms": 131,
             "error": null
           },
           {
             "url": "https://raw.githubusercontent.com/langchain-ai/open-swe/main/README.md",
             "http_status": 200,
-            "latency_ms": 31,
+            "latency_ms": 118,
             "error": null
           }
         ],
@@ -9522,7 +9514,7 @@
           "ok": true,
           "status": "active",
           "archived": false,
-          "pushed_at": "2027-01-01T08:22:08Z",
+          "pushed_at": "2027-01-01T10:19:08Z",
           "days_since_push": 0,
           "stars": 11377,
           "reason": null
@@ -9617,7 +9609,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 247,
+          "value": 226,
           "unit": "ms",
           "source_url": "https://learn.chatgpt.com/docs/pricing",
           "observed_at": "2027-01-01",
@@ -9630,7 +9622,7 @@
         "evidence_url": "https://learn.chatgpt.com/docs/pricing",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 247,
+        "latency_ms": 226,
         "claim": [
           "explore codex capabilities on quick coding tasks",
           "gpt-6 luna at standard speed in the desktop app"
@@ -9641,13 +9633,13 @@
           {
             "url": "https://learn.chatgpt.com/docs/pricing",
             "http_status": 200,
-            "latency_ms": 247,
+            "latency_ms": 226,
             "error": null
           },
           {
             "url": "https://raw.githubusercontent.com/openai/codex/main/LICENSE",
             "http_status": 200,
-            "latency_ms": 110,
+            "latency_ms": 117,
             "error": null
           }
         ]
@@ -9719,7 +9711,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 33,
+          "value": 121,
           "unit": "ms",
           "source_url": "https://raw.githubusercontent.com/openBitFun/OpenBitFun/main/LICENSE",
           "observed_at": "2027-01-01",
@@ -9743,7 +9735,7 @@
         },
         {
           "key": "stars",
-          "value": 5204,
+          "value": 5207,
           "unit": null,
           "source_url": "https://github.com/openBitFun/OpenBitFun",
           "observed_at": "2027-01-01",
@@ -9756,7 +9748,7 @@
         "evidence_url": "https://raw.githubusercontent.com/openBitFun/OpenBitFun/main/LICENSE",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 33,
+        "latency_ms": 121,
         "claim": [
           "mit license"
         ],
@@ -9766,13 +9758,13 @@
           {
             "url": "https://raw.githubusercontent.com/openBitFun/OpenBitFun/main/LICENSE",
             "http_status": 200,
-            "latency_ms": 33,
+            "latency_ms": 121,
             "error": null
           },
           {
             "url": "https://raw.githubusercontent.com/openBitFun/OpenBitFun/main/README.md",
             "http_status": 200,
-            "latency_ms": 33,
+            "latency_ms": 109,
             "error": null
           }
         ],
@@ -9783,7 +9775,7 @@
           "archived": false,
           "pushed_at": "2026-12-31T09:35:32Z",
           "days_since_push": 1,
-          "stars": 5204,
+          "stars": 5207,
           "reason": null
         }
       },
@@ -9875,7 +9867,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 63,
+          "value": 82,
           "unit": "ms",
           "source_url": "https://opencode.ai/docs/models/",
           "observed_at": "2027-01-01",
@@ -9899,7 +9891,7 @@
         },
         {
           "key": "stars",
-          "value": 238466,
+          "value": 238473,
           "unit": null,
           "source_url": "https://github.com/anomalyco/opencode",
           "observed_at": "2027-01-01",
@@ -9912,7 +9904,7 @@
         "evidence_url": "https://opencode.ai/docs/models/",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 63,
+        "latency_ms": 82,
         "claim": [
           "free means an opencode or opencode-go model with no input price"
         ],
@@ -9922,13 +9914,13 @@
           {
             "url": "https://raw.githubusercontent.com/sst/opencode/dev/LICENSE",
             "http_status": 200,
-            "latency_ms": 116,
+            "latency_ms": 162,
             "error": null
           },
           {
             "url": "https://opencode.ai/docs/models/",
             "http_status": 200,
-            "latency_ms": 63,
+            "latency_ms": 82,
             "error": null
           }
         ],
@@ -9937,9 +9929,9 @@
           "ok": true,
           "status": "active",
           "archived": false,
-          "pushed_at": "2027-01-01T10:50:08Z",
+          "pushed_at": "2027-01-01T11:50:53Z",
           "days_since_push": 0,
-          "stars": 238466,
+          "stars": 238473,
           "reason": null
         }
       },
@@ -10034,7 +10026,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 29,
+          "value": 131,
           "unit": "ms",
           "source_url": "https://raw.githubusercontent.com/ducan-ne/opencoder/main/LICENSE.md",
           "observed_at": "2027-01-01",
@@ -10071,7 +10063,7 @@
         "evidence_url": "https://raw.githubusercontent.com/ducan-ne/opencoder/main/LICENSE.md",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 29,
+        "latency_ms": 131,
         "claim": [
           "apache license",
           "version 2.0"
@@ -10082,13 +10074,13 @@
           {
             "url": "https://raw.githubusercontent.com/ducan-ne/opencoder/main/LICENSE.md",
             "http_status": 200,
-            "latency_ms": 29,
+            "latency_ms": 131,
             "error": null
           },
           {
             "url": "https://raw.githubusercontent.com/ducan-ne/opencoder/main/README.md",
             "http_status": 200,
-            "latency_ms": 34,
+            "latency_ms": 114,
             "error": null
           }
         ],
@@ -10180,7 +10172,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 24,
+          "value": 120,
           "unit": "ms",
           "source_url": "https://raw.githubusercontent.com/MoSunDay/opencoder/main/LICENSE",
           "observed_at": "2027-01-01",
@@ -10217,7 +10209,7 @@
         "evidence_url": "https://raw.githubusercontent.com/MoSunDay/opencoder/main/LICENSE",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 24,
+        "latency_ms": 120,
         "claim": [
           "mit license"
         ],
@@ -10227,13 +10219,13 @@
           {
             "url": "https://raw.githubusercontent.com/MoSunDay/opencoder/main/LICENSE",
             "http_status": 200,
-            "latency_ms": 24,
+            "latency_ms": 120,
             "error": null
           },
           {
             "url": "https://raw.githubusercontent.com/MoSunDay/opencoder/main/README.md",
             "http_status": 200,
-            "latency_ms": 34,
+            "latency_ms": 97,
             "error": null
           }
         ],
@@ -10334,7 +10326,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 29,
+          "value": 95,
           "unit": "ms",
           "source_url": "https://raw.githubusercontent.com/opendev-to/opendev/main/LICENSE",
           "observed_at": "2027-01-01",
@@ -10371,7 +10363,7 @@
         "evidence_url": "https://raw.githubusercontent.com/opendev-to/opendev/main/LICENSE",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 29,
+        "latency_ms": 95,
         "claim": [
           "mit license"
         ],
@@ -10381,13 +10373,13 @@
           {
             "url": "https://raw.githubusercontent.com/opendev-to/opendev/main/LICENSE",
             "http_status": 200,
-            "latency_ms": 29,
+            "latency_ms": 95,
             "error": null
           },
           {
             "url": "https://raw.githubusercontent.com/opendev-to/opendev/main/README.md",
             "http_status": 200,
-            "latency_ms": 28,
+            "latency_ms": 95,
             "error": null
           }
         ],
@@ -10490,7 +10482,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 84,
+          "value": 101,
           "unit": "ms",
           "source_url": "https://raw.githubusercontent.com/All-Hands-AI/OpenHands/main/README.md",
           "observed_at": "2027-01-01",
@@ -10514,7 +10506,7 @@
         },
         {
           "key": "stars",
-          "value": 96810,
+          "value": 96811,
           "unit": null,
           "source_url": "https://github.com/All-Hands-AI/OpenHands",
           "observed_at": "2027-01-01",
@@ -10527,7 +10519,7 @@
         "evidence_url": "https://raw.githubusercontent.com/All-Hands-AI/OpenHands/main/README.md",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 84,
+        "latency_ms": 101,
         "claim": [
           "the self-hosted developer control center for coding agents and automations"
         ],
@@ -10537,13 +10529,13 @@
           {
             "url": "https://raw.githubusercontent.com/All-Hands-AI/OpenHands/main/LICENSE",
             "http_status": 200,
-            "latency_ms": 120,
+            "latency_ms": 106,
             "error": null
           },
           {
             "url": "https://raw.githubusercontent.com/All-Hands-AI/OpenHands/main/README.md",
             "http_status": 200,
-            "latency_ms": 84,
+            "latency_ms": 101,
             "error": null
           }
         ],
@@ -10554,7 +10546,7 @@
           "archived": false,
           "pushed_at": "2027-01-01T09:36:41Z",
           "days_since_push": 0,
-          "stars": 96810,
+          "stars": 96811,
           "reason": null
         }
       },
@@ -10649,7 +10641,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 32,
+          "value": 133,
           "unit": "ms",
           "source_url": "https://raw.githubusercontent.com/openzot/openzot/main/LICENSE",
           "observed_at": "2027-01-01",
@@ -10686,7 +10678,7 @@
         "evidence_url": "https://raw.githubusercontent.com/openzot/openzot/main/LICENSE",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 32,
+        "latency_ms": 133,
         "claim": [
           "mit license"
         ],
@@ -10696,13 +10688,13 @@
           {
             "url": "https://raw.githubusercontent.com/openzot/openzot/main/LICENSE",
             "http_status": 200,
-            "latency_ms": 32,
+            "latency_ms": 133,
             "error": null
           },
           {
             "url": "https://raw.githubusercontent.com/openzot/openzot/main/README.md",
             "http_status": 200,
-            "latency_ms": 123,
+            "latency_ms": 122,
             "error": null
           }
         ],
@@ -10799,7 +10791,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 30,
+          "value": 92,
           "unit": "ms",
           "source_url": "https://raw.githubusercontent.com/abcwyc/pi-agent-desktop/main/LICENSE",
           "observed_at": "2027-01-01",
@@ -10823,7 +10815,7 @@
         },
         {
           "key": "stars",
-          "value": 1031,
+          "value": 1032,
           "unit": null,
           "source_url": "https://github.com/abcwyc/pi-agent-desktop",
           "observed_at": "2027-01-01",
@@ -10836,7 +10828,7 @@
         "evidence_url": "https://raw.githubusercontent.com/abcwyc/pi-agent-desktop/main/LICENSE",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 30,
+        "latency_ms": 92,
         "claim": [
           "mit license"
         ],
@@ -10846,13 +10838,13 @@
           {
             "url": "https://raw.githubusercontent.com/abcwyc/pi-agent-desktop/main/LICENSE",
             "http_status": 200,
-            "latency_ms": 30,
+            "latency_ms": 92,
             "error": null
           },
           {
             "url": "https://raw.githubusercontent.com/abcwyc/pi-agent-desktop/main/README.md",
             "http_status": 200,
-            "latency_ms": 29,
+            "latency_ms": 136,
             "error": null
           }
         ],
@@ -10863,7 +10855,7 @@
           "archived": false,
           "pushed_at": "2026-12-29T02:21:11Z",
           "days_since_push": 3,
-          "stars": 1031,
+          "stars": 1032,
           "reason": null
         }
       },
@@ -10957,7 +10949,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 28,
+          "value": 101,
           "unit": "ms",
           "source_url": "https://raw.githubusercontent.com/Dicklesworthstone/pi_agent_rust/main/LICENSE",
           "observed_at": "2027-01-01",
@@ -10981,7 +10973,7 @@
         },
         {
           "key": "stars",
-          "value": 2147,
+          "value": 2148,
           "unit": null,
           "source_url": "https://github.com/Dicklesworthstone/pi_agent_rust",
           "observed_at": "2027-01-01",
@@ -10994,7 +10986,7 @@
         "evidence_url": "https://raw.githubusercontent.com/Dicklesworthstone/pi_agent_rust/main/LICENSE",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 28,
+        "latency_ms": 101,
         "claim": [
           "mit license"
         ],
@@ -11004,13 +10996,13 @@
           {
             "url": "https://raw.githubusercontent.com/Dicklesworthstone/pi_agent_rust/main/LICENSE",
             "http_status": 200,
-            "latency_ms": 28,
+            "latency_ms": 101,
             "error": null
           },
           {
             "url": "https://raw.githubusercontent.com/Dicklesworthstone/pi_agent_rust/main/README.md",
             "http_status": 200,
-            "latency_ms": 52,
+            "latency_ms": 143,
             "error": null
           }
         ],
@@ -11021,7 +11013,7 @@
           "archived": false,
           "pushed_at": "2026-12-28T03:15:17Z",
           "days_since_push": 4,
-          "stars": 2147,
+          "stars": 2148,
           "reason": null
         }
       },
@@ -11111,7 +11103,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 33,
+          "value": 108,
           "unit": "ms",
           "source_url": "https://raw.githubusercontent.com/earendil-works/pi/main/LICENSE",
           "observed_at": "2027-01-01",
@@ -11127,7 +11119,7 @@
         },
         {
           "key": "last_commit",
-          "value": "2026-12-31",
+          "value": "2027-01-01",
           "unit": null,
           "source_url": "https://github.com/earendil-works/pi",
           "observed_at": "2027-01-01",
@@ -11135,7 +11127,7 @@
         },
         {
           "key": "stars",
-          "value": 130963,
+          "value": 130994,
           "unit": null,
           "source_url": "https://github.com/earendil-works/pi",
           "observed_at": "2027-01-01",
@@ -11148,7 +11140,7 @@
         "evidence_url": "https://raw.githubusercontent.com/earendil-works/pi/main/LICENSE",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 33,
+        "latency_ms": 108,
         "claim": [
           "mit license"
         ],
@@ -11158,13 +11150,13 @@
           {
             "url": "https://raw.githubusercontent.com/earendil-works/pi/main/LICENSE",
             "http_status": 200,
-            "latency_ms": 33,
+            "latency_ms": 108,
             "error": null
           },
           {
             "url": "https://raw.githubusercontent.com/earendil-works/pi/main/README.md",
             "http_status": 200,
-            "latency_ms": 33,
+            "latency_ms": 69,
             "error": null
           }
         ],
@@ -11173,9 +11165,9 @@
           "ok": true,
           "status": "active",
           "archived": false,
-          "pushed_at": "2026-12-31T21:46:44Z",
-          "days_since_push": 1,
-          "stars": 130963,
+          "pushed_at": "2027-01-01T12:04:35Z",
+          "days_since_push": 0,
+          "stars": 130994,
           "reason": null
         }
       },
@@ -11262,7 +11254,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 31,
+          "value": 114,
           "unit": "ms",
           "source_url": "https://raw.githubusercontent.com/Pi-in-Go/PiG/main/LICENSE",
           "observed_at": "2027-01-01",
@@ -11286,7 +11278,7 @@
         },
         {
           "key": "stars",
-          "value": 1015,
+          "value": 1016,
           "unit": null,
           "source_url": "https://github.com/Pi-in-Go/PiG",
           "observed_at": "2027-01-01",
@@ -11299,7 +11291,7 @@
         "evidence_url": "https://raw.githubusercontent.com/Pi-in-Go/PiG/main/LICENSE",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 31,
+        "latency_ms": 114,
         "claim": [
           "mit license"
         ],
@@ -11309,13 +11301,13 @@
           {
             "url": "https://raw.githubusercontent.com/Pi-in-Go/PiG/main/LICENSE",
             "http_status": 200,
-            "latency_ms": 31,
+            "latency_ms": 114,
             "error": null
           },
           {
             "url": "https://raw.githubusercontent.com/Pi-in-Go/PiG/main/README.md",
             "http_status": 200,
-            "latency_ms": 32,
+            "latency_ms": 107,
             "error": null
           }
         ],
@@ -11324,9 +11316,9 @@
           "ok": true,
           "status": "active",
           "archived": false,
-          "pushed_at": "2027-01-01T08:17:26Z",
+          "pushed_at": "2027-01-01T11:33:53Z",
           "days_since_push": 0,
-          "stars": 1015,
+          "stars": 1016,
           "reason": null
         }
       },
@@ -11421,7 +11413,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 28,
+          "value": 115,
           "unit": "ms",
           "source_url": "https://raw.githubusercontent.com/plandex-ai/plandex/main/LICENSE",
           "observed_at": "2027-01-01",
@@ -11458,7 +11450,7 @@
         "evidence_url": "https://raw.githubusercontent.com/plandex-ai/plandex/main/LICENSE",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 28,
+        "latency_ms": 115,
         "claim": [
           "mit license"
         ],
@@ -11468,13 +11460,13 @@
           {
             "url": "https://raw.githubusercontent.com/plandex-ai/plandex/main/LICENSE",
             "http_status": 200,
-            "latency_ms": 28,
+            "latency_ms": 115,
             "error": null
           },
           {
             "url": "https://raw.githubusercontent.com/plandex-ai/plandex/main/README.md",
             "http_status": 200,
-            "latency_ms": 30,
+            "latency_ms": 98,
             "error": null
           }
         ],
@@ -11566,7 +11558,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 28,
+          "value": 104,
           "unit": "ms",
           "source_url": "https://raw.githubusercontent.com/PrimeIntellect-ai/prime-agent/main/LICENSE",
           "observed_at": "2027-01-01",
@@ -11603,7 +11595,7 @@
         "evidence_url": "https://raw.githubusercontent.com/PrimeIntellect-ai/prime-agent/main/LICENSE",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 28,
+        "latency_ms": 104,
         "claim": [
           "mit license"
         ],
@@ -11613,13 +11605,13 @@
           {
             "url": "https://raw.githubusercontent.com/PrimeIntellect-ai/prime-agent/main/LICENSE",
             "http_status": 200,
-            "latency_ms": 28,
+            "latency_ms": 104,
             "error": null
           },
           {
             "url": "https://raw.githubusercontent.com/PrimeIntellect-ai/prime-agent/main/README.md",
             "http_status": 200,
-            "latency_ms": 31,
+            "latency_ms": 112,
             "error": null
           }
         ],
@@ -11628,7 +11620,7 @@
           "ok": true,
           "status": "active",
           "archived": false,
-          "pushed_at": "2027-01-01T00:28:08Z",
+          "pushed_at": "2027-01-01T10:48:14Z",
           "days_since_push": 0,
           "stars": 23382,
           "reason": null
@@ -11717,7 +11709,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 30,
+          "value": 119,
           "unit": "ms",
           "source_url": "https://raw.githubusercontent.com/PyModel/pythinker-code/main/LICENSE",
           "observed_at": "2027-01-01",
@@ -11754,7 +11746,7 @@
         "evidence_url": "https://raw.githubusercontent.com/PyModel/pythinker-code/main/LICENSE",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 30,
+        "latency_ms": 119,
         "claim": [
           "mit license"
         ],
@@ -11764,13 +11756,13 @@
           {
             "url": "https://raw.githubusercontent.com/PyModel/pythinker-code/main/LICENSE",
             "http_status": 200,
-            "latency_ms": 30,
+            "latency_ms": 119,
             "error": null
           },
           {
             "url": "https://raw.githubusercontent.com/PyModel/pythinker-code/main/README.md",
             "http_status": 200,
-            "latency_ms": 38,
+            "latency_ms": 103,
             "error": null
           }
         ],
@@ -11872,7 +11864,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 138,
+          "value": 152,
           "unit": "ms",
           "source_url": "https://raw.githubusercontent.com/QwenLM/qwen-code/main/LICENSE",
           "observed_at": "2027-01-01",
@@ -11909,7 +11901,7 @@
         "evidence_url": "https://raw.githubusercontent.com/QwenLM/qwen-code/main/LICENSE",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 138,
+        "latency_ms": 152,
         "claim": [
           "apache license",
           "version 2.0"
@@ -11920,13 +11912,13 @@
           {
             "url": "https://raw.githubusercontent.com/QwenLM/qwen-code/main/LICENSE",
             "http_status": 200,
-            "latency_ms": 138,
+            "latency_ms": 152,
             "error": null
           },
           {
             "url": "https://raw.githubusercontent.com/QwenLM/qwen-code/main/README.md",
             "http_status": 200,
-            "latency_ms": 150,
+            "latency_ms": 108,
             "error": null
           }
         ],
@@ -11935,7 +11927,7 @@
           "ok": true,
           "status": "active",
           "archived": false,
-          "pushed_at": "2027-01-01T11:47:05Z",
+          "pushed_at": "2027-01-01T12:03:23Z",
           "days_since_push": 0,
           "stars": 31748,
           "reason": null
@@ -12024,7 +12016,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 31,
+          "value": 105,
           "unit": "ms",
           "source_url": "https://raw.githubusercontent.com/echoVic/risso/main/LICENSE",
           "observed_at": "2027-01-01",
@@ -12061,7 +12053,7 @@
         "evidence_url": "https://raw.githubusercontent.com/echoVic/risso/main/LICENSE",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 31,
+        "latency_ms": 105,
         "claim": [
           "mit license"
         ],
@@ -12071,13 +12063,13 @@
           {
             "url": "https://raw.githubusercontent.com/echoVic/risso/main/LICENSE",
             "http_status": 200,
-            "latency_ms": 31,
+            "latency_ms": 105,
             "error": null
           },
           {
             "url": "https://raw.githubusercontent.com/echoVic/risso/main/README.md",
             "http_status": 200,
-            "latency_ms": 37,
+            "latency_ms": 97,
             "error": null
           }
         ],
@@ -12172,7 +12164,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 400,
+          "value": 416,
           "unit": "ms",
           "source_url": "https://www.scoutcode.dev/",
           "observed_at": "2027-01-01",
@@ -12185,7 +12177,7 @@
         "evidence_url": "https://www.scoutcode.dev/",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 400,
+        "latency_ms": 416,
         "claim": [
           "best free models built in",
           "every request costs $0"
@@ -12196,7 +12188,7 @@
           {
             "url": "https://www.scoutcode.dev/",
             "http_status": 200,
-            "latency_ms": 400,
+            "latency_ms": 416,
             "error": null
           }
         ]
@@ -12292,7 +12284,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 36,
+          "value": 96,
           "unit": "ms",
           "source_url": "https://raw.githubusercontent.com/ovh/shai/main/LICENSE",
           "observed_at": "2027-01-01",
@@ -12329,7 +12321,7 @@
         "evidence_url": "https://raw.githubusercontent.com/ovh/shai/main/LICENSE",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 36,
+        "latency_ms": 96,
         "claim": [
           "apache license",
           "version 2.0"
@@ -12340,13 +12332,13 @@
           {
             "url": "https://raw.githubusercontent.com/ovh/shai/main/LICENSE",
             "http_status": 200,
-            "latency_ms": 36,
+            "latency_ms": 96,
             "error": null
           },
           {
             "url": "https://raw.githubusercontent.com/ovh/shai/main/README.md",
             "http_status": 200,
-            "latency_ms": 32,
+            "latency_ms": 121,
             "error": null
           }
         ],
@@ -12428,7 +12420,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 29,
+          "value": 93,
           "unit": "ms",
           "source_url": "https://raw.githubusercontent.com/SWE-agent/SWE-agent/main/LICENSE",
           "observed_at": "2027-01-01",
@@ -12465,7 +12457,7 @@
         "evidence_url": "https://raw.githubusercontent.com/SWE-agent/SWE-agent/main/LICENSE",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 29,
+        "latency_ms": 93,
         "claim": [
           "mit license"
         ],
@@ -12475,13 +12467,13 @@
           {
             "url": "https://raw.githubusercontent.com/SWE-agent/SWE-agent/main/LICENSE",
             "http_status": 200,
-            "latency_ms": 29,
+            "latency_ms": 93,
             "error": null
           },
           {
             "url": "https://raw.githubusercontent.com/SWE-agent/SWE-agent/main/README.md",
             "http_status": 200,
-            "latency_ms": 31,
+            "latency_ms": 92,
             "error": null
           }
         ],
@@ -12709,7 +12701,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 32,
+          "value": 95,
           "unit": "ms",
           "source_url": "https://raw.githubusercontent.com/talkcody/talkcody/main/LICENSE",
           "observed_at": "2027-01-01",
@@ -12746,7 +12738,7 @@
         "evidence_url": "https://raw.githubusercontent.com/talkcody/talkcody/main/LICENSE",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 32,
+        "latency_ms": 95,
         "claim": [
           "mit license"
         ],
@@ -12756,13 +12748,13 @@
           {
             "url": "https://raw.githubusercontent.com/talkcody/talkcody/main/LICENSE",
             "http_status": 200,
-            "latency_ms": 32,
+            "latency_ms": 95,
             "error": null
           },
           {
             "url": "https://raw.githubusercontent.com/talkcody/talkcody/main/README.md",
             "http_status": 200,
-            "latency_ms": 36,
+            "latency_ms": 126,
             "error": null
           }
         ],
@@ -12844,7 +12836,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 31,
+          "value": 95,
           "unit": "ms",
           "source_url": "https://raw.githubusercontent.com/cloveric/tarobird/main/LICENSE",
           "observed_at": "2027-01-01",
@@ -12881,7 +12873,7 @@
         "evidence_url": "https://raw.githubusercontent.com/cloveric/tarobird/main/LICENSE",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 31,
+        "latency_ms": 95,
         "claim": [
           "gnu affero general public license",
           "version 3"
@@ -12892,13 +12884,13 @@
           {
             "url": "https://raw.githubusercontent.com/cloveric/tarobird/main/LICENSE",
             "http_status": 200,
-            "latency_ms": 31,
+            "latency_ms": 95,
             "error": null
           },
           {
             "url": "https://raw.githubusercontent.com/cloveric/tarobird/main/README.md",
             "http_status": 200,
-            "latency_ms": 38,
+            "latency_ms": 93,
             "error": null
           }
         ],
@@ -12995,7 +12987,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 30,
+          "value": 105,
           "unit": "ms",
           "source_url": "https://raw.githubusercontent.com/The-Creator-AI/The-Creator-AI/main/LICENSE",
           "observed_at": "2027-01-01",
@@ -13032,7 +13024,7 @@
         "evidence_url": "https://raw.githubusercontent.com/The-Creator-AI/The-Creator-AI/main/LICENSE",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 30,
+        "latency_ms": 105,
         "claim": [
           "mit license"
         ],
@@ -13042,13 +13034,13 @@
           {
             "url": "https://raw.githubusercontent.com/The-Creator-AI/The-Creator-AI/main/LICENSE",
             "http_status": 200,
-            "latency_ms": 30,
+            "latency_ms": 105,
             "error": null
           },
           {
             "url": "https://raw.githubusercontent.com/The-Creator-AI/The-Creator-AI/main/README.md",
             "http_status": 200,
-            "latency_ms": 30,
+            "latency_ms": 120,
             "error": null
           }
         ],
@@ -13254,7 +13246,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 31,
+          "value": 130,
           "unit": "ms",
           "source_url": "https://raw.githubusercontent.com/vicoa-ai/vicoa/main/LICENSE",
           "observed_at": "2027-01-01",
@@ -13291,7 +13283,7 @@
         "evidence_url": "https://raw.githubusercontent.com/vicoa-ai/vicoa/main/LICENSE",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 31,
+        "latency_ms": 130,
         "claim": [
           "gnu affero general public license",
           "version 3"
@@ -13302,13 +13294,13 @@
           {
             "url": "https://raw.githubusercontent.com/vicoa-ai/vicoa/main/LICENSE",
             "http_status": 200,
-            "latency_ms": 31,
+            "latency_ms": 130,
             "error": null
           },
           {
             "url": "https://raw.githubusercontent.com/vicoa-ai/vicoa/main/README.md",
             "http_status": 200,
-            "latency_ms": 31,
+            "latency_ms": 120,
             "error": null
           }
         ],
@@ -13317,7 +13309,7 @@
           "ok": true,
           "status": "active",
           "archived": false,
-          "pushed_at": "2027-01-01T08:19:24Z",
+          "pushed_at": "2027-01-01T11:57:08Z",
           "days_since_push": 0,
           "stars": 573,
           "reason": null
@@ -13414,7 +13406,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 33,
+          "value": 100,
           "unit": "ms",
           "source_url": "https://raw.githubusercontent.com/get-vix/vix/main/LICENSE",
           "observed_at": "2027-01-01",
@@ -13451,7 +13443,7 @@
         "evidence_url": "https://raw.githubusercontent.com/get-vix/vix/main/LICENSE",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 33,
+        "latency_ms": 100,
         "claim": [
           "gnu affero general public license",
           "version 3"
@@ -13462,13 +13454,13 @@
           {
             "url": "https://raw.githubusercontent.com/get-vix/vix/main/LICENSE",
             "http_status": 200,
-            "latency_ms": 33,
+            "latency_ms": 100,
             "error": null
           },
           {
             "url": "https://raw.githubusercontent.com/get-vix/vix/main/README.md",
             "http_status": 200,
-            "latency_ms": 28,
+            "latency_ms": 100,
             "error": null
           }
         ],
@@ -13570,7 +13562,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 110,
+          "value": 125,
           "unit": "ms",
           "source_url": "https://raw.githubusercontent.com/voideditor/void/main/README.md",
           "observed_at": "2027-01-01",
@@ -13594,7 +13586,7 @@
         },
         {
           "key": "stars",
-          "value": 28676,
+          "value": 28675,
           "unit": null,
           "source_url": "https://github.com/voideditor/void",
           "observed_at": "2027-01-01",
@@ -13607,7 +13599,7 @@
         "evidence_url": "https://raw.githubusercontent.com/voideditor/void/main/README.md",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 110,
+        "latency_ms": 125,
         "claim": [
           "void is the open source ai ide"
         ],
@@ -13617,13 +13609,13 @@
           {
             "url": "https://raw.githubusercontent.com/voideditor/void/main/LICENSE",
             "http_status": 200,
-            "latency_ms": 128,
+            "latency_ms": 135,
             "error": null
           },
           {
             "url": "https://raw.githubusercontent.com/voideditor/void/main/README.md",
             "http_status": 200,
-            "latency_ms": 110,
+            "latency_ms": 125,
             "error": null
           }
         ],
@@ -13632,9 +13624,9 @@
           "ok": true,
           "status": "active",
           "archived": false,
-          "pushed_at": "2027-01-01T11:32:34Z",
+          "pushed_at": "2027-01-01T11:55:24Z",
           "days_since_push": 0,
-          "stars": 28676,
+          "stars": 28675,
           "reason": null
         }
       },
@@ -13718,7 +13710,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 514,
+          "value": 635,
           "unit": "ms",
           "source_url": "https://www.warp.dev/pricing",
           "observed_at": "2027-01-01",
@@ -13731,7 +13723,7 @@
         "evidence_url": "https://www.warp.dev/pricing",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 514,
+        "latency_ms": 635,
         "claim": [
           "free $0/mo",
           "flexibility to use warp"
@@ -13742,7 +13734,7 @@
           {
             "url": "https://www.warp.dev/pricing",
             "http_status": 200,
-            "latency_ms": 514,
+            "latency_ms": 635,
             "error": null
           }
         ]
@@ -13805,7 +13797,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 366,
+          "value": 120,
           "unit": "ms",
           "source_url": "https://raw.githubusercontent.com/DiyonGamage/Wazi-Code/main/LICENSE",
           "observed_at": "2027-01-01",
@@ -13829,7 +13821,7 @@
         },
         {
           "key": "stars",
-          "value": 65,
+          "value": 67,
           "unit": null,
           "source_url": "https://github.com/DiyonGamage/Wazi-Code",
           "observed_at": "2027-01-01",
@@ -13842,7 +13834,7 @@
         "evidence_url": "https://raw.githubusercontent.com/DiyonGamage/Wazi-Code/main/LICENSE",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 366,
+        "latency_ms": 120,
         "claim": [
           "mit license"
         ],
@@ -13852,13 +13844,13 @@
           {
             "url": "https://raw.githubusercontent.com/DiyonGamage/Wazi-Code/main/LICENSE",
             "http_status": 200,
-            "latency_ms": 366,
+            "latency_ms": 120,
             "error": null
           },
           {
             "url": "https://raw.githubusercontent.com/DiyonGamage/Wazi-Code/main/README.md",
             "http_status": 200,
-            "latency_ms": 31,
+            "latency_ms": 91,
             "error": null
           }
         ],
@@ -13869,7 +13861,7 @@
           "archived": false,
           "pushed_at": "2026-12-31T23:13:53Z",
           "days_since_push": 1,
-          "stars": 65,
+          "stars": 67,
           "reason": null
         }
       },
@@ -13964,7 +13956,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 29,
+          "value": 95,
           "unit": "ms",
           "source_url": "https://raw.githubusercontent.com/whycorporation/whycodes/main/LICENSE",
           "observed_at": "2027-01-01",
@@ -14001,7 +13993,7 @@
         "evidence_url": "https://raw.githubusercontent.com/whycorporation/whycodes/main/LICENSE",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 29,
+        "latency_ms": 95,
         "claim": [
           "mit license"
         ],
@@ -14011,13 +14003,13 @@
           {
             "url": "https://raw.githubusercontent.com/whycorporation/whycodes/main/LICENSE",
             "http_status": 200,
-            "latency_ms": 29,
+            "latency_ms": 95,
             "error": null
           },
           {
             "url": "https://raw.githubusercontent.com/whycorporation/whycodes/main/README.md",
             "http_status": 200,
-            "latency_ms": 30,
+            "latency_ms": 118,
             "error": null
           }
         ],
@@ -14118,7 +14110,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 25,
+          "value": 96,
           "unit": "ms",
           "source_url": "https://raw.githubusercontent.com/RussellCanfield/wingman-ai-vscode-extension/main/LICENSE.txt",
           "observed_at": "2027-01-01",
@@ -14155,7 +14147,7 @@
         "evidence_url": "https://raw.githubusercontent.com/RussellCanfield/wingman-ai-vscode-extension/main/LICENSE.txt",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 25,
+        "latency_ms": 96,
         "claim": [
           "mit license"
         ],
@@ -14165,13 +14157,13 @@
           {
             "url": "https://raw.githubusercontent.com/RussellCanfield/wingman-ai-vscode-extension/main/LICENSE.txt",
             "http_status": 200,
-            "latency_ms": 25,
+            "latency_ms": 96,
             "error": null
           },
           {
             "url": "https://raw.githubusercontent.com/RussellCanfield/wingman-ai-vscode-extension/main/README.md",
             "http_status": 200,
-            "latency_ms": 30,
+            "latency_ms": 93,
             "error": null
           }
         ],
@@ -14277,7 +14269,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 31,
+          "value": 112,
           "unit": "ms",
           "source_url": "https://raw.githubusercontent.com/mits-pl/wove/main/LICENSE",
           "observed_at": "2027-01-01",
@@ -14314,7 +14306,7 @@
         "evidence_url": "https://raw.githubusercontent.com/mits-pl/wove/main/LICENSE",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 31,
+        "latency_ms": 112,
         "claim": [
           "apache license",
           "version 2.0"
@@ -14325,13 +14317,13 @@
           {
             "url": "https://raw.githubusercontent.com/mits-pl/wove/main/LICENSE",
             "http_status": 200,
-            "latency_ms": 31,
+            "latency_ms": 112,
             "error": null
           },
           {
             "url": "https://raw.githubusercontent.com/mits-pl/wove/main/README.md",
             "http_status": 200,
-            "latency_ms": 121,
+            "latency_ms": 94,
             "error": null
           }
         ],
@@ -14407,7 +14399,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 27,
+          "value": 122,
           "unit": "ms",
           "source_url": "https://raw.githubusercontent.com/zai-org/ZCode/main/LICENSE",
           "observed_at": "2027-01-01",
@@ -14431,7 +14423,7 @@
         },
         {
           "key": "stars",
-          "value": 9344,
+          "value": 9345,
           "unit": null,
           "source_url": "https://github.com/zai-org/ZCode",
           "observed_at": "2027-01-01",
@@ -14444,7 +14436,7 @@
         "evidence_url": "https://raw.githubusercontent.com/zai-org/ZCode/main/LICENSE",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 27,
+        "latency_ms": 122,
         "claim": [
           "apache license",
           "version 2.0"
@@ -14455,13 +14447,13 @@
           {
             "url": "https://raw.githubusercontent.com/zai-org/ZCode/main/LICENSE",
             "http_status": 200,
-            "latency_ms": 27,
+            "latency_ms": 122,
             "error": null
           },
           {
             "url": "https://raw.githubusercontent.com/zai-org/ZCode/main/README.md",
             "http_status": 200,
-            "latency_ms": 34,
+            "latency_ms": 98,
             "error": null
           }
         ],
@@ -14472,7 +14464,7 @@
           "archived": false,
           "pushed_at": "2026-12-07T11:13:55Z",
           "days_since_push": 25,
-          "stars": 9344,
+          "stars": 9345,
           "reason": null
         }
       },
@@ -14555,7 +14547,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 145,
+          "value": 159,
           "unit": "ms",
           "source_url": "https://zed.dev/pricing",
           "observed_at": "2027-01-01",
@@ -14568,7 +14560,7 @@
         "evidence_url": "https://zed.dev/pricing",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 145,
+        "latency_ms": 159,
         "claim": [
           "personal $0 forever",
           "free forever"
@@ -14579,7 +14571,7 @@
           {
             "url": "https://zed.dev/pricing",
             "http_status": 200,
-            "latency_ms": 145,
+            "latency_ms": 159,
             "error": null
           }
         ]
@@ -14665,7 +14657,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 32,
+          "value": 103,
           "unit": "ms",
           "source_url": "https://raw.githubusercontent.com/admincodes7/zor/master/LICENSE",
           "observed_at": "2027-01-01",
@@ -14702,7 +14694,7 @@
         "evidence_url": "https://raw.githubusercontent.com/admincodes7/zor/master/LICENSE",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 32,
+        "latency_ms": 103,
         "claim": [
           "mit license"
         ],
@@ -14712,13 +14704,13 @@
           {
             "url": "https://raw.githubusercontent.com/admincodes7/zor/master/LICENSE",
             "http_status": 200,
-            "latency_ms": 32,
+            "latency_ms": 103,
             "error": null
           },
           {
             "url": "https://raw.githubusercontent.com/admincodes7/zor/master/README.md",
             "http_status": 200,
-            "latency_ms": 36,
+            "latency_ms": 116,
             "error": null
           }
         ],
@@ -14824,7 +14816,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 30,
+          "value": 93,
           "unit": "ms",
           "source_url": "https://raw.githubusercontent.com/patriceckhart/zot/main/LICENSE",
           "observed_at": "2027-01-01",
@@ -14861,7 +14853,7 @@
         "evidence_url": "https://raw.githubusercontent.com/patriceckhart/zot/main/LICENSE",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 30,
+        "latency_ms": 93,
         "claim": [
           "mit license"
         ],
@@ -14871,13 +14863,13 @@
           {
             "url": "https://raw.githubusercontent.com/patriceckhart/zot/main/LICENSE",
             "http_status": 200,
-            "latency_ms": 30,
+            "latency_ms": 93,
             "error": null
           },
           {
             "url": "https://raw.githubusercontent.com/patriceckhart/zot/main/README.md",
             "http_status": 200,
-            "latency_ms": 49,
+            "latency_ms": 149,
             "error": null
           }
         ],

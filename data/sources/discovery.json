@@ -3,7 +3,7 @@
   "source": "https://hn.algolia.com/api/v1/search",
   "observed_at": "2027-01-01",
   "status": 200,
-  "latency_ms": 348,
+  "latency_ms": 932,
   "domains": [
     "ampcode.com",
     "cheikhhseck.medium.com",
