@@ -34,6 +34,12 @@
       "name": "Self-hosted",
       "slug": "self-hosted",
       "description": "Agents and completion servers you run on your own hardware or in your own cloud."
+    },
+    {
+      "id": "bundled-inference",
+      "name": "Includes free inference",
+      "slug": "bundled-inference",
+      "description": "Agents where the vendor ships the model access at no cost — bundled free models, free credits or a free daily allowance rather than bring-your-own-key."
     }
   ],
   "facts": [
@@ -82,6 +88,23 @@
       "description": "The limit the vendor publishes for the free route; where no number is published the page says so"
     },
     {
+      "key": "free_inference",
+      "label": "Free inference",
+      "type": "enum",
+      "options": [
+        "bundled",
+        "own_key",
+        "both"
+      ],
+      "compare": true,
+      "sort": false,
+      "show_in_answer": true,
+      "required": false,
+      "unit": null,
+      "freshness_days": 30,
+      "description": "Where the models come from on the free route: bundled (the vendor supplies free models or credits), own_key (you bring a key or a local model), or both"
+    },
+    {
       "key": "free_daily",
       "label": "Free tasks per day",
       "type": "integer",
@@ -107,7 +130,7 @@
       "compare": true,
       "sort": false,
       "show_in_answer": true,
-      "required": true,
+      "required": false,
       "unit": null,
       "freshness_days": 30,
       "description": "What you need to start: a vendor account, your own provider API key, a local model, or nothing at all"
@@ -171,13 +194,13 @@
   },
   "answer": {
     "heading": "Which coding agents are genuinely free to use today?",
-    "blurb": "Every agent below was checked live on the verification date and every claim cites the vendor page it was read from. 'Free' means an open-source or fair-source licence you can self-host, a vendor free tier, or a free plan with published limits — a tool that only offers a paid trial is not listed. Where a vendor publishes no number, the limit says so rather than being guessed.",
+    "blurb": "Every agent below was checked live on the verification date and every claim cites the vendor page it was read from. 'Free' means an open-source or fair-source licence you can self-host, a vendor free tier, or a free plan with published limits — a tool that only offers a paid trial is not listed. 'Free inference' separates agents that ship free model access (bundled) from those where you bring the key or a local model (own_key), or both. Where a vendor publishes no number, the limit says so rather than being guessed.",
     "columns": [
       "free_kind",
-      "free_what",
-      "auth"
+      "free_inference",
+      "free_what"
     ],
-    "limit": 6
+    "limit": 8
   },
   "jsonld_type": "SoftwareApplication",
   "telemetry": {
