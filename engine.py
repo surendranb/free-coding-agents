@@ -29,7 +29,7 @@ TIMEOUT_SECONDS = 20
 MAX_BYTES = 3_000_000
 USER_AGENT = (
     "Mozilla/5.0 (compatible; FreeCodingAgents-Directory/1.0; "
-    "+https://free-coding-agents.pages.dev; hello@freecodingagents.com)"
+    "+https://freecodingagents.com; hello@freecodingagents.com)"
 )
 BROWSER_ACCEPT = "text/html,application/xhtml+xml,application/json;q=0.9,*/*;q=0.5"
 

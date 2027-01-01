@@ -46,5 +46,13 @@ npx --yes wrangler@4 pages deploy dist --project-name=free-coding-agents --branc
    npx wrangler@4 pages domain add freecodingagents.com --project-name free-coding-agents
    ```
 
-3. Wait for the certificate to go active, then confirm https://freecodingagents.com serves the site,
-   and update `domain` in `site.json` (plus `custom_domain` to keep the note) before rebuilding.
+3. Wait for the certificate to go active, then confirm https://freecodingagents.com serves the site.
+
+4. **The cutover is one value.** Set `"domain": "freecodingagents.com"` in `site.json` and rebuild + deploy
+   (`python3 build.py && python3 verify_matrix.py && npx wrangler@4 pages deploy dist --project-name=free-coding-agents --branch=main`).
+   Every absolute URL in the build derives from that one field — canonical, `og:url`, `og:image`,
+   JSON-LD `url`/`itemListElement`, sitemap, Atom feed, robots `Sitemap:` line, `llms.txt`,
+   `llms-full.txt`, `skill.md`, `/v1/*`, `/data/entities.json` and the per-record Markdown — so no
+   other file needs editing (verified: with the value flipped, `grep -r pages.dev dist/` returns nothing
+   except vendor data). Until that flip, the site intentionally canonicalises to its live pages.dev host
+   so it never points crawlers at a domain that is not attached yet.

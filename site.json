@@ -13,19 +13,19 @@
   "categories": [
     {
       "id": "cli",
-      "name": "Terminal & CLI agents",
+      "name": "Terminal & CLI",
       "slug": "cli",
       "description": "Coding agents you run from the terminal: free open-source CLIs and free-tier terminal assistants."
     },
     {
       "id": "ide",
-      "name": "IDE extensions & editors",
+      "name": "IDE & editor",
       "slug": "ide",
       "description": "Agents that live inside VS Code, JetBrains, a standalone editor or an IDE plugin."
     },
     {
       "id": "web",
-      "name": "Web & hosted agents",
+      "name": "Web & hosted",
       "slug": "web",
       "description": "Agents that run in a browser or in the vendor's cloud rather than on your machine."
     },
@@ -37,7 +37,7 @@
     },
     {
       "id": "bundled-inference",
-      "name": "Includes free inference",
+      "name": "Bundled free inference",
       "slug": "bundled-inference",
       "description": "Agents where the vendor ships the model access at no cost — bundled free models, free credits or a free daily allowance rather than bring-your-own-key."
     }
@@ -253,5 +253,27 @@
     "v1": true
   },
   "repo": "https://github.com/surendranb/free-coding-agents",
-  "license": "https://opensource.org/licenses/MIT"
+  "license": "https://opensource.org/licenses/MIT",
+  "faq": [
+    {
+      "q": "Which coding agents are genuinely free to use?",
+      "a": "{count} verified {plural} are listed on {name}, last verified {verified}. Free means an open-source or fair-source licence you can self-host, a vendor free tier, or a free plan with published limits — a tool that only offers a paid trial is not listed."
+    },
+    {
+      "q": "How many free coding agents does {name} list?",
+      "a": "{count} verified {plural}, updated {verified}. Every row carries dated proof: the vendor page the free route was read from, the published limit, and the licence."
+    },
+    {
+      "q": "Which coding agents include free model access?",
+      "a": "{cat:bundled-inference} of the {count} listed agents ship bundled free model access — the vendor supplies free models, free credits or a free daily allowance. The rest need your own provider key or a local model."
+    },
+    {
+      "q": "What does verified mean on {name}?",
+      "a": "Every record is re-checked live on the verification date: the cited vendor page must still answer and still contain the phrase that makes the tool free, and open-source rows are checked against the repository's latest commit. A value the vendor does not publish is shown as not published, never guessed."
+    },
+    {
+      "q": "How do I query {name} from an agent?",
+      "a": "Fetch https://{domain}/data/entities.json (schema at https://{domain}/data/schema.json), read https://{domain}/llms.txt or https://{domain}/llms-full.txt, or POST JSON-RPC to https://{domain}/mcp. Every page also has a Markdown twin at its URL plus index.md."
+    }
+  ]
 }
