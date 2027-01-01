@@ -1266,6 +1266,79 @@
       }
     },
     {
+      "name": "JetBrains Junie",
+      "slug": "jetbrains-junie",
+      "url": "https://www.jetbrains.com/junie/",
+      "category": [
+        "ide",
+        "cli"
+      ],
+      "summary": "JetBrains' coding agent: Junie Lite is a free model on every JetBrains account, no card needed, across the IDE, the terminal and GitHub/GitLab.",
+      "tags": [
+        "ide",
+        "cli",
+        "free-tier",
+        "jetbrains"
+      ],
+      "pages": [
+        "https://www.jetbrains.com/junie/"
+      ],
+      "claim": [
+        "junie lite is free in every jetbrains account",
+        "no card needed"
+      ],
+      "facts": {
+        "free_kind": {
+          "value": "free_tier",
+          "source_url": "https://www.jetbrains.com/junie/",
+          "phrases": [
+            "junie lite is free in every jetbrains account"
+          ],
+          "method": "doc"
+        },
+        "free_what": {
+          "value": "Junie Lite is a free model on every JetBrains account, no card needed",
+          "source_url": "https://www.jetbrains.com/junie/",
+          "phrases": [
+            "junie lite is a free model on every jetbrains account"
+          ],
+          "method": "doc"
+        },
+        "free_limit": {
+          "value": "Junie Lite is free on every JetBrains account; frontier models are bought with credits or your own key at the provider's rate, no markup",
+          "source_url": "https://www.jetbrains.com/junie/",
+          "phrases": [
+            "start free. add credits when you need more"
+          ],
+          "method": "doc"
+        },
+        "auth": {
+          "value": "account",
+          "source_url": "https://www.jetbrains.com/junie/",
+          "phrases": [
+            "free with your jetbrains account"
+          ],
+          "method": "doc"
+        },
+        "models": {
+          "value": "Junie Lite included free; other models with credits or your own key",
+          "source_url": "https://www.jetbrains.com/junie/",
+          "phrases": [
+            "no markup from us"
+          ],
+          "method": "doc"
+        },
+        "surfaces": {
+          "value": "JetBrains IDEs (Air), CLI, GitHub and GitLab",
+          "source_url": "https://www.jetbrains.com/junie/",
+          "phrases": [
+            "in your terminal, and in github and gitlab"
+          ],
+          "method": "doc"
+        }
+      }
+    },
+    {
       "name": "GitHub Copilot Free",
       "slug": "github-copilot-free",
       "url": "https://github.com/features/copilot",
