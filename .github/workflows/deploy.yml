@@ -8,6 +8,7 @@ on:
 env:
   DIRECTORY_ENGINE_HOME: ${{ github.workspace }}/.directory-engine
   PAGES_PROJECT: free-coding-agents
+  GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}   # liveness reads (repos/*) if a build ever verifies
 
 jobs:
   deploy:

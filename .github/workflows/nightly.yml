@@ -7,12 +7,14 @@ on:
 
 env:
   DIRECTORY_ENGINE_HOME: ${{ github.workspace }}/.directory-engine
+  GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}   # liveness reads (repos/*) — the built-in token, not a secret name
 
 jobs:
   refresh:
     runs-on: ubuntu-latest
     permissions:
       contents: write
+      actions: write
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -43,6 +45,5 @@ jobs:
           fi
       - name: Trigger deploy
         env:
-          DEPLOY_HOOK: ${{ secrets.CLOUDFLARE_DEPLOY_HOOK }}
-        run: |
-          if [ -n "$DEPLOY_HOOK" ]; then curl -sf -X POST "$DEPLOY_HOOK"; fi
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh workflow run deploy.yml -R "$GITHUB_REPOSITORY"
