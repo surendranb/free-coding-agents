@@ -243,7 +243,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 30,
+          "value": 144,
           "unit": "ms",
           "source_url": "https://raw.githubusercontent.com/Aider-AI/aider/main/LICENSE.txt",
           "observed_at": "2027-01-01",
@@ -267,7 +267,7 @@
         },
         {
           "key": "stars",
-          "value": 50671,
+          "value": 50672,
           "unit": null,
           "source_url": "https://github.com/Aider-AI/aider",
           "observed_at": "2027-01-01",
@@ -280,7 +280,7 @@
         "evidence_url": "https://raw.githubusercontent.com/Aider-AI/aider/main/LICENSE.txt",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 30,
+        "latency_ms": 144,
         "claim": [
           "apache license",
           "version 2.0"
@@ -291,13 +291,13 @@
           {
             "url": "https://raw.githubusercontent.com/Aider-AI/aider/main/LICENSE.txt",
             "http_status": 200,
-            "latency_ms": 30,
+            "latency_ms": 144,
             "error": null
           },
           {
             "url": "https://raw.githubusercontent.com/Aider-AI/aider/main/README.md",
             "http_status": 200,
-            "latency_ms": 31,
+            "latency_ms": 118,
             "error": null
           }
         ],
@@ -308,7 +308,7 @@
           "archived": false,
           "pushed_at": "2026-05-22T14:02:20Z",
           "days_since_push": 224,
-          "stars": 50671,
+          "stars": 50672,
           "reason": null
         }
       },
@@ -392,7 +392,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 905,
+          "value": 222,
           "unit": "ms",
           "source_url": "https://ampcode.com/pricing",
           "observed_at": "2027-01-01",
@@ -405,7 +405,7 @@
         "evidence_url": "https://ampcode.com/pricing",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 905,
+        "latency_ms": 222,
         "claim": [
           "hobby free"
         ],
@@ -415,7 +415,7 @@
           {
             "url": "https://ampcode.com/pricing",
             "http_status": 200,
-            "latency_ms": 905,
+            "latency_ms": 222,
             "error": null
           }
         ]
@@ -980,7 +980,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 171,
+          "value": 154,
           "unit": "ms",
           "source_url": "https://capy.ai/pricing",
           "observed_at": "2027-01-01",
@@ -993,7 +993,7 @@
         "evidence_url": "https://capy.ai/pricing",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 171,
+        "latency_ms": 154,
         "claim": [
           "free on your own computers",
           "4 unlimited free models built in"
@@ -1004,7 +1004,7 @@
           {
             "url": "https://capy.ai/pricing",
             "http_status": 200,
-            "latency_ms": 171,
+            "latency_ms": 154,
             "error": null
           }
         ]
@@ -1089,7 +1089,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 1539,
+          "value": 479,
           "unit": "ms",
           "source_url": "https://ccode.si/pricing",
           "observed_at": "2027-01-01",
@@ -1102,7 +1102,7 @@
         "evidence_url": "https://ccode.si/pricing",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 1539,
+        "latency_ms": 479,
         "claim": [
           "free $ 0 per month",
           "eight open models"
@@ -1113,7 +1113,7 @@
           {
             "url": "https://ccode.si/pricing",
             "http_status": 200,
-            "latency_ms": 1539,
+            "latency_ms": 479,
             "error": null
           }
         ]
@@ -1206,7 +1206,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 273,
+          "value": 201,
           "unit": "ms",
           "source_url": "https://cline.bot/pricing",
           "observed_at": "2027-01-01",
@@ -1230,7 +1230,7 @@
         },
         {
           "key": "stars",
-          "value": 72480,
+          "value": 72483,
           "unit": null,
           "source_url": "https://github.com/cline/cline",
           "observed_at": "2027-01-01",
@@ -1243,7 +1243,7 @@
         "evidence_url": "https://cline.bot/pricing",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 273,
+        "latency_ms": 201,
         "claim": [
           "cline is apache 2.0 licensed"
         ],
@@ -1253,13 +1253,13 @@
           {
             "url": "https://cline.bot/pricing",
             "http_status": 200,
-            "latency_ms": 273,
+            "latency_ms": 201,
             "error": null
           },
           {
             "url": "https://raw.githubusercontent.com/cline/cline/main/LICENSE",
             "http_status": 200,
-            "latency_ms": 31,
+            "latency_ms": 136,
             "error": null
           }
         ],
@@ -1270,7 +1270,7 @@
           "archived": false,
           "pushed_at": "2026-12-30T21:24:23Z",
           "days_since_push": 2,
-          "stars": 72480,
+          "stars": 72483,
           "reason": null
         }
       },
@@ -1803,7 +1803,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 614,
+          "value": 215,
           "unit": "ms",
           "source_url": "https://www.codegpt.co/pricing",
           "observed_at": "2027-01-01",
@@ -1816,7 +1816,7 @@
         "evidence_url": "https://www.codegpt.co/pricing",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 614,
+        "latency_ms": 215,
         "claim": [
           "free ai coding every day, free forever",
           "10 free interactions every day on economy models"
@@ -1827,7 +1827,7 @@
           {
             "url": "https://www.codegpt.co/pricing",
             "http_status": 200,
-            "latency_ms": 614,
+            "latency_ms": 215,
             "error": null
           }
         ]
@@ -2523,7 +2523,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 31,
+          "value": 101,
           "unit": "ms",
           "source_url": "https://raw.githubusercontent.com/charmbracelet/crush/main/LICENSE.md",
           "observed_at": "2027-01-01",
@@ -2547,7 +2547,7 @@
         },
         {
           "key": "stars",
-          "value": 29919,
+          "value": 29918,
           "unit": null,
           "source_url": "https://github.com/charmbracelet/crush",
           "observed_at": "2027-01-01",
@@ -2560,7 +2560,7 @@
         "evidence_url": "https://raw.githubusercontent.com/charmbracelet/crush/main/LICENSE.md",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 31,
+        "latency_ms": 101,
         "claim": [
           "functional source license, version 1.1, mit future license"
         ],
@@ -2570,13 +2570,13 @@
           {
             "url": "https://raw.githubusercontent.com/charmbracelet/crush/main/LICENSE.md",
             "http_status": 200,
-            "latency_ms": 31,
+            "latency_ms": 101,
             "error": null
           },
           {
             "url": "https://raw.githubusercontent.com/charmbracelet/crush/main/README.md",
             "http_status": 200,
-            "latency_ms": 30,
+            "latency_ms": 105,
             "error": null
           }
         ],
@@ -2585,9 +2585,9 @@
           "ok": true,
           "status": "active",
           "archived": false,
-          "pushed_at": "2027-01-01T05:54:27Z",
+          "pushed_at": "2027-01-01T09:26:19Z",
           "days_since_push": 0,
-          "stars": 29919,
+          "stars": 29918,
           "reason": null
         }
       },
@@ -2672,7 +2672,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 402,
+          "value": 210,
           "unit": "ms",
           "source_url": "https://cursor.com/pricing",
           "observed_at": "2027-01-01",
@@ -2685,7 +2685,7 @@
         "evidence_url": "https://cursor.com/pricing",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 402,
+        "latency_ms": 210,
         "claim": [
           "free $ 0 /month",
           "limited ai usage"
@@ -2696,7 +2696,7 @@
           {
             "url": "https://cursor.com/pricing",
             "http_status": 200,
-            "latency_ms": 402,
+            "latency_ms": 210,
             "error": null
           }
         ]
@@ -3418,7 +3418,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 765,
+          "value": 311,
           "unit": "ms",
           "source_url": "https://devin.ai/pricing",
           "observed_at": "2027-01-01",
@@ -3431,7 +3431,7 @@
         "evidence_url": "https://devin.ai/pricing",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 765,
+        "latency_ms": 311,
         "claim": [
           "light quota to code with agents"
         ],
@@ -3441,7 +3441,7 @@
           {
             "url": "https://devin.ai/pricing",
             "http_status": 200,
-            "latency_ms": 765,
+            "latency_ms": 311,
             "error": null
           }
         ]
@@ -4148,7 +4148,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 326,
+          "value": 203,
           "unit": "ms",
           "source_url": "https://factory.ai/pricing",
           "observed_at": "2027-01-01",
@@ -4161,7 +4161,7 @@
         "evidence_url": "https://factory.ai/pricing",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 326,
+        "latency_ms": 203,
         "claim": [
           "bring your own inference"
         ],
@@ -4171,7 +4171,7 @@
           {
             "url": "https://factory.ai/pricing",
             "http_status": 200,
-            "latency_ms": 326,
+            "latency_ms": 203,
             "error": null
           }
         ]
@@ -4266,7 +4266,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 30,
+          "value": 126,
           "unit": "ms",
           "source_url": "https://raw.githubusercontent.com/CodebuffAI/freebuff/main/README.md",
           "observed_at": "2027-01-01",
@@ -4290,7 +4290,7 @@
         },
         {
           "key": "stars",
-          "value": 15302,
+          "value": 15308,
           "unit": null,
           "source_url": "https://github.com/CodebuffAI/freebuff",
           "observed_at": "2027-01-01",
@@ -4303,7 +4303,7 @@
         "evidence_url": "https://raw.githubusercontent.com/CodebuffAI/freebuff/main/README.md",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 30,
+        "latency_ms": 126,
         "claim": [
           "free unlimited usage of powerful coding models funded by ads"
         ],
@@ -4313,13 +4313,13 @@
           {
             "url": "https://raw.githubusercontent.com/CodebuffAI/freebuff/main/README.md",
             "http_status": 200,
-            "latency_ms": 30,
+            "latency_ms": 126,
             "error": null
           },
           {
             "url": "https://raw.githubusercontent.com/CodebuffAI/freebuff/main/LICENSE",
             "http_status": 200,
-            "latency_ms": 29,
+            "latency_ms": 131,
             "error": null
           }
         ],
@@ -4330,7 +4330,7 @@
           "archived": false,
           "pushed_at": "2027-01-01T06:00:56Z",
           "days_since_push": 0,
-          "stars": 15302,
+          "stars": 15308,
           "reason": null
         }
       },
@@ -4406,7 +4406,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 944,
+          "value": 361,
           "unit": "ms",
           "source_url": "https://freepi.ai/pricing",
           "observed_at": "2027-01-01",
@@ -4419,7 +4419,7 @@
         "evidence_url": "https://freepi.ai/pricing",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 944,
+        "latency_ms": 361,
         "claim": [
           "freepi is $0 to start with no credit card and no api key",
           "free daily allowance for standard free models"
@@ -4430,7 +4430,7 @@
           {
             "url": "https://freepi.ai/pricing",
             "http_status": 200,
-            "latency_ms": 944,
+            "latency_ms": 361,
             "error": null
           }
         ]
@@ -4812,7 +4812,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 296,
+          "value": 379,
           "unit": "ms",
           "source_url": "https://github.com/features/copilot/plans",
           "observed_at": "2027-01-01",
@@ -4825,7 +4825,7 @@
         "evidence_url": "https://github.com/features/copilot/plans",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 296,
+        "latency_ms": 379,
         "claim": [
           "2,000 completions per month",
           "limited chat and agent usage"
@@ -4836,13 +4836,13 @@
           {
             "url": "https://docs.github.com/en/copilot/about-github-copilot/plans-for-github-copilot",
             "http_status": 200,
-            "latency_ms": 166,
+            "latency_ms": 950,
             "error": null
           },
           {
             "url": "https://github.com/features/copilot/plans",
             "http_status": 200,
-            "latency_ms": 296,
+            "latency_ms": 379,
             "error": null
           }
         ]
@@ -4928,7 +4928,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 341,
+          "value": 170,
           "unit": "ms",
           "source_url": "https://antigravity.google/pricing",
           "observed_at": "2027-01-01",
@@ -4941,7 +4941,7 @@
         "evidence_url": "https://antigravity.google/pricing",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 341,
+        "latency_ms": 170,
         "claim": [
           "experience antigravity without a subscription plan",
           "baseline agent quota refreshed weekly"
@@ -4952,7 +4952,7 @@
           {
             "url": "https://antigravity.google/pricing",
             "http_status": 200,
-            "latency_ms": 341,
+            "latency_ms": 170,
             "error": null
           }
         ]
@@ -5044,7 +5044,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 28,
+          "value": 150,
           "unit": "ms",
           "source_url": "https://raw.githubusercontent.com/block/goose/main/LICENSE",
           "observed_at": "2027-01-01",
@@ -5068,7 +5068,7 @@
         },
         {
           "key": "stars",
-          "value": 58437,
+          "value": 58440,
           "unit": null,
           "source_url": "https://github.com/block/goose",
           "observed_at": "2027-01-01",
@@ -5081,7 +5081,7 @@
         "evidence_url": "https://raw.githubusercontent.com/block/goose/main/LICENSE",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 28,
+        "latency_ms": 150,
         "claim": [
           "apache license",
           "version 2.0"
@@ -5092,13 +5092,13 @@
           {
             "url": "https://raw.githubusercontent.com/block/goose/main/LICENSE",
             "http_status": 200,
-            "latency_ms": 28,
+            "latency_ms": 150,
             "error": null
           },
           {
             "url": "https://raw.githubusercontent.com/block/goose/main/README.md",
             "http_status": 200,
-            "latency_ms": 31,
+            "latency_ms": 81,
             "error": null
           }
         ],
@@ -5109,7 +5109,7 @@
           "archived": false,
           "pushed_at": "2026-12-31T20:32:56Z",
           "days_since_push": 1,
-          "stars": 58437,
+          "stars": 58440,
           "reason": null
         }
       },
@@ -6092,7 +6092,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 30,
+          "value": 166,
           "unit": "ms",
           "source_url": "https://raw.githubusercontent.com/janus-sh/Janus/main/README.md",
           "observed_at": "2027-01-01",
@@ -6129,7 +6129,7 @@
         "evidence_url": "https://raw.githubusercontent.com/janus-sh/Janus/main/README.md",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 30,
+        "latency_ms": 166,
         "claim": [
           "a free coding agent in your terminal"
         ],
@@ -6139,13 +6139,13 @@
           {
             "url": "https://raw.githubusercontent.com/janus-sh/Janus/main/README.md",
             "http_status": 200,
-            "latency_ms": 30,
+            "latency_ms": 166,
             "error": null
           },
           {
             "url": "https://raw.githubusercontent.com/janus-sh/Janus/main/LICENSE",
             "http_status": 200,
-            "latency_ms": 30,
+            "latency_ms": 137,
             "error": null
           }
         ],
@@ -6391,7 +6391,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 76,
+          "value": 162,
           "unit": "ms",
           "source_url": "https://www.jetbrains.com/help/ai-assistant/licensing-and-subscriptions.html",
           "observed_at": "2027-01-01",
@@ -6404,7 +6404,7 @@
         "evidence_url": "https://www.jetbrains.com/help/ai-assistant/licensing-and-subscriptions.html",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 76,
+        "latency_ms": 162,
         "claim": [
           "ai free free 3 ai credits per 30-days"
         ],
@@ -6414,7 +6414,7 @@
           {
             "url": "https://www.jetbrains.com/help/ai-assistant/licensing-and-subscriptions.html",
             "http_status": 200,
-            "latency_ms": 76,
+            "latency_ms": 162,
             "error": null
           }
         ]
@@ -6501,7 +6501,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 183,
+          "value": 382,
           "unit": "ms",
           "source_url": "https://www.jetbrains.com/junie/",
           "observed_at": "2027-01-01",
@@ -6514,7 +6514,7 @@
         "evidence_url": "https://www.jetbrains.com/junie/",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 183,
+        "latency_ms": 382,
         "claim": [
           "free with your jetbrains account"
         ],
@@ -6524,13 +6524,13 @@
           {
             "url": "https://www.jetbrains.com/junie/",
             "http_status": 200,
-            "latency_ms": 183,
+            "latency_ms": 382,
             "error": null
           },
           {
             "url": "https://www.jetbrains.com/air/",
             "http_status": 200,
-            "latency_ms": 201,
+            "latency_ms": 119,
             "error": null
           }
         ]
@@ -6625,7 +6625,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 341,
+          "value": 389,
           "unit": "ms",
           "source_url": "https://kilocode.ai/pricing",
           "observed_at": "2027-01-01",
@@ -6662,7 +6662,7 @@
         "evidence_url": "https://kilocode.ai/pricing",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 341,
+        "latency_ms": 389,
         "claim": [
           "start free as an individual"
         ],
@@ -6672,13 +6672,13 @@
           {
             "url": "https://raw.githubusercontent.com/Kilo-Org/kilocode/main/LICENSE",
             "http_status": 200,
-            "latency_ms": 30,
+            "latency_ms": 126,
             "error": null
           },
           {
             "url": "https://kilocode.ai/pricing",
             "http_status": 200,
-            "latency_ms": 341,
+            "latency_ms": 389,
             "error": null
           }
         ],
@@ -6687,7 +6687,7 @@
           "ok": true,
           "status": "active",
           "archived": false,
-          "pushed_at": "2027-01-01T08:22:29Z",
+          "pushed_at": "2027-01-01T11:34:18Z",
           "days_since_push": 0,
           "stars": 28457,
           "reason": null
@@ -6920,7 +6920,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 56,
+          "value": 177,
           "unit": "ms",
           "source_url": "https://kiro.dev/pricing/",
           "observed_at": "2027-01-01",
@@ -6933,7 +6933,7 @@
         "evidence_url": "https://kiro.dev/pricing/",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 56,
+        "latency_ms": 177,
         "claim": [
           "kiro free $0 per month 50 credits"
         ],
@@ -6943,7 +6943,7 @@
           {
             "url": "https://kiro.dev/pricing/",
             "http_status": 200,
-            "latency_ms": 56,
+            "latency_ms": 177,
             "error": null
           }
         ]
@@ -8419,7 +8419,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 363,
+          "value": 199,
           "unit": "ms",
           "source_url": "https://mistral.ai/pricing/",
           "observed_at": "2027-01-01",
@@ -8443,7 +8443,7 @@
         },
         {
           "key": "stars",
-          "value": 5859,
+          "value": 5861,
           "unit": null,
           "source_url": "https://github.com/mistralai/mistral-vibe",
           "observed_at": "2027-01-01",
@@ -8456,7 +8456,7 @@
         "evidence_url": "https://mistral.ai/pricing/",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 363,
+        "latency_ms": 199,
         "claim": [
           "limited coding sessions"
         ],
@@ -8466,13 +8466,13 @@
           {
             "url": "https://mistral.ai/pricing/",
             "http_status": 200,
-            "latency_ms": 363,
+            "latency_ms": 199,
             "error": null
           },
           {
             "url": "https://raw.githubusercontent.com/mistralai/mistral-vibe/main/LICENSE",
             "http_status": 200,
-            "latency_ms": 28,
+            "latency_ms": 125,
             "error": null
           }
         ],
@@ -8483,7 +8483,7 @@
           "archived": false,
           "pushed_at": "2026-12-30T17:36:16Z",
           "days_since_push": 2,
-          "stars": 5859,
+          "stars": 5861,
           "reason": null
         }
       },
@@ -9365,7 +9365,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 65,
+          "value": 266,
           "unit": "ms",
           "source_url": "https://cli.builditomi.com/",
           "observed_at": "2027-01-01",
@@ -9378,7 +9378,7 @@
         "evidence_url": "https://cli.builditomi.com/",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 65,
+        "latency_ms": 266,
         "claim": [
           "start for free $0 /mo",
           "10 million free tokens to start"
@@ -9389,7 +9389,7 @@
           {
             "url": "https://cli.builditomi.com/",
             "http_status": 200,
-            "latency_ms": 65,
+            "latency_ms": 266,
             "error": null
           }
         ]
@@ -9617,7 +9617,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 235,
+          "value": 247,
           "unit": "ms",
           "source_url": "https://learn.chatgpt.com/docs/pricing",
           "observed_at": "2027-01-01",
@@ -9630,7 +9630,7 @@
         "evidence_url": "https://learn.chatgpt.com/docs/pricing",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 235,
+        "latency_ms": 247,
         "claim": [
           "explore codex capabilities on quick coding tasks",
           "gpt-6 luna at standard speed in the desktop app"
@@ -9641,13 +9641,13 @@
           {
             "url": "https://learn.chatgpt.com/docs/pricing",
             "http_status": 200,
-            "latency_ms": 235,
+            "latency_ms": 247,
             "error": null
           },
           {
             "url": "https://raw.githubusercontent.com/openai/codex/main/LICENSE",
             "http_status": 200,
-            "latency_ms": 29,
+            "latency_ms": 110,
             "error": null
           }
         ]
@@ -9875,7 +9875,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 96,
+          "value": 63,
           "unit": "ms",
           "source_url": "https://opencode.ai/docs/models/",
           "observed_at": "2027-01-01",
@@ -9899,7 +9899,7 @@
         },
         {
           "key": "stars",
-          "value": 238423,
+          "value": 238466,
           "unit": null,
           "source_url": "https://github.com/anomalyco/opencode",
           "observed_at": "2027-01-01",
@@ -9912,7 +9912,7 @@
         "evidence_url": "https://opencode.ai/docs/models/",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 96,
+        "latency_ms": 63,
         "claim": [
           "free means an opencode or opencode-go model with no input price"
         ],
@@ -9922,13 +9922,13 @@
           {
             "url": "https://raw.githubusercontent.com/sst/opencode/dev/LICENSE",
             "http_status": 200,
-            "latency_ms": 28,
+            "latency_ms": 116,
             "error": null
           },
           {
             "url": "https://opencode.ai/docs/models/",
             "http_status": 200,
-            "latency_ms": 96,
+            "latency_ms": 63,
             "error": null
           }
         ],
@@ -9937,9 +9937,9 @@
           "ok": true,
           "status": "active",
           "archived": false,
-          "pushed_at": "2027-01-01T07:43:09Z",
+          "pushed_at": "2027-01-01T10:50:08Z",
           "days_since_push": 0,
-          "stars": 238423,
+          "stars": 238466,
           "reason": null
         }
       },
@@ -10490,7 +10490,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 34,
+          "value": 84,
           "unit": "ms",
           "source_url": "https://raw.githubusercontent.com/All-Hands-AI/OpenHands/main/README.md",
           "observed_at": "2027-01-01",
@@ -10514,7 +10514,7 @@
         },
         {
           "key": "stars",
-          "value": 96805,
+          "value": 96810,
           "unit": null,
           "source_url": "https://github.com/All-Hands-AI/OpenHands",
           "observed_at": "2027-01-01",
@@ -10527,7 +10527,7 @@
         "evidence_url": "https://raw.githubusercontent.com/All-Hands-AI/OpenHands/main/README.md",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 34,
+        "latency_ms": 84,
         "claim": [
           "the self-hosted developer control center for coding agents and automations"
         ],
@@ -10537,13 +10537,13 @@
           {
             "url": "https://raw.githubusercontent.com/All-Hands-AI/OpenHands/main/LICENSE",
             "http_status": 200,
-            "latency_ms": 30,
+            "latency_ms": 120,
             "error": null
           },
           {
             "url": "https://raw.githubusercontent.com/All-Hands-AI/OpenHands/main/README.md",
             "http_status": 200,
-            "latency_ms": 34,
+            "latency_ms": 84,
             "error": null
           }
         ],
@@ -10552,9 +10552,9 @@
           "ok": true,
           "status": "active",
           "archived": false,
-          "pushed_at": "2027-01-01T03:27:33Z",
+          "pushed_at": "2027-01-01T09:36:41Z",
           "days_since_push": 0,
-          "stars": 96805,
+          "stars": 96810,
           "reason": null
         }
       },
@@ -11872,7 +11872,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 28,
+          "value": 138,
           "unit": "ms",
           "source_url": "https://raw.githubusercontent.com/QwenLM/qwen-code/main/LICENSE",
           "observed_at": "2027-01-01",
@@ -11896,7 +11896,7 @@
         },
         {
           "key": "stars",
-          "value": 31746,
+          "value": 31748,
           "unit": null,
           "source_url": "https://github.com/QwenLM/qwen-code",
           "observed_at": "2027-01-01",
@@ -11909,7 +11909,7 @@
         "evidence_url": "https://raw.githubusercontent.com/QwenLM/qwen-code/main/LICENSE",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 28,
+        "latency_ms": 138,
         "claim": [
           "apache license",
           "version 2.0"
@@ -11920,13 +11920,13 @@
           {
             "url": "https://raw.githubusercontent.com/QwenLM/qwen-code/main/LICENSE",
             "http_status": 200,
-            "latency_ms": 28,
+            "latency_ms": 138,
             "error": null
           },
           {
             "url": "https://raw.githubusercontent.com/QwenLM/qwen-code/main/README.md",
             "http_status": 200,
-            "latency_ms": 27,
+            "latency_ms": 150,
             "error": null
           }
         ],
@@ -11935,9 +11935,9 @@
           "ok": true,
           "status": "active",
           "archived": false,
-          "pushed_at": "2027-01-01T08:11:29Z",
+          "pushed_at": "2027-01-01T11:47:05Z",
           "days_since_push": 0,
-          "stars": 31746,
+          "stars": 31748,
           "reason": null
         }
       },
@@ -12172,7 +12172,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 1603,
+          "value": 400,
           "unit": "ms",
           "source_url": "https://www.scoutcode.dev/",
           "observed_at": "2027-01-01",
@@ -12185,7 +12185,7 @@
         "evidence_url": "https://www.scoutcode.dev/",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 1603,
+        "latency_ms": 400,
         "claim": [
           "best free models built in",
           "every request costs $0"
@@ -12196,7 +12196,7 @@
           {
             "url": "https://www.scoutcode.dev/",
             "http_status": 200,
-            "latency_ms": 1603,
+            "latency_ms": 400,
             "error": null
           }
         ]
@@ -13570,7 +13570,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 31,
+          "value": 110,
           "unit": "ms",
           "source_url": "https://raw.githubusercontent.com/voideditor/void/main/README.md",
           "observed_at": "2027-01-01",
@@ -13607,7 +13607,7 @@
         "evidence_url": "https://raw.githubusercontent.com/voideditor/void/main/README.md",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 31,
+        "latency_ms": 110,
         "claim": [
           "void is the open source ai ide"
         ],
@@ -13617,13 +13617,13 @@
           {
             "url": "https://raw.githubusercontent.com/voideditor/void/main/LICENSE",
             "http_status": 200,
-            "latency_ms": 29,
+            "latency_ms": 128,
             "error": null
           },
           {
             "url": "https://raw.githubusercontent.com/voideditor/void/main/README.md",
             "http_status": 200,
-            "latency_ms": 31,
+            "latency_ms": 110,
             "error": null
           }
         ],
@@ -13632,7 +13632,7 @@
           "ok": true,
           "status": "active",
           "archived": false,
-          "pushed_at": "2027-01-01T08:22:06Z",
+          "pushed_at": "2027-01-01T11:32:34Z",
           "days_since_push": 0,
           "stars": 28676,
           "reason": null
@@ -13718,7 +13718,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 1165,
+          "value": 514,
           "unit": "ms",
           "source_url": "https://www.warp.dev/pricing",
           "observed_at": "2027-01-01",
@@ -13731,7 +13731,7 @@
         "evidence_url": "https://www.warp.dev/pricing",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 1165,
+        "latency_ms": 514,
         "claim": [
           "free $0/mo",
           "flexibility to use warp"
@@ -13742,7 +13742,7 @@
           {
             "url": "https://www.warp.dev/pricing",
             "http_status": 200,
-            "latency_ms": 1165,
+            "latency_ms": 514,
             "error": null
           }
         ]
@@ -14555,7 +14555,7 @@
         },
         {
           "key": "probe_ms",
-          "value": 100,
+          "value": 145,
           "unit": "ms",
           "source_url": "https://zed.dev/pricing",
           "observed_at": "2027-01-01",
@@ -14568,7 +14568,7 @@
         "evidence_url": "https://zed.dev/pricing",
         "method": "probe",
         "http_status": 200,
-        "latency_ms": 100,
+        "latency_ms": 145,
         "claim": [
           "personal $0 forever",
           "free forever"
@@ -14579,7 +14579,7 @@
           {
             "url": "https://zed.dev/pricing",
             "http_status": 200,
-            "latency_ms": 100,
+            "latency_ms": 145,
             "error": null
           }
         ]
