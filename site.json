@@ -39,7 +39,51 @@
       "id": "bundled-inference",
       "name": "Bundled free inference",
       "slug": "bundled-inference",
-      "description": "Agents where the vendor ships the model access at no cost — bundled free models, free credits or a free daily allowance rather than bring-your-own-key."
+      "description": "Agents where the vendor ships the model access at no cost — bundled free models, free credits or a free daily allowance rather than bring-your-own-key.",
+      "when": {
+        "fact": "free_inference",
+        "in": [
+          "bundled",
+          "both"
+        ]
+      }
+    },
+    {
+      "id": "open-source",
+      "name": "Open source",
+      "slug": "open-source",
+      "description": "Agents whose whole source is available to install and run yourself, read from the repository licence.",
+      "when": {
+        "fact": "free_kind",
+        "in": [
+          "open_source",
+          "fair_source"
+        ]
+      }
+    },
+    {
+      "id": "free-tier",
+      "name": "Free tier",
+      "slug": "free-tier",
+      "description": "Agents with a vendor free plan you can sign up to today — the $0 tier, its published limit and what it includes.",
+      "when": {
+        "fact": "free_kind",
+        "in": [
+          "free_tier"
+        ]
+      }
+    },
+    {
+      "id": "byok",
+      "name": "Bring your own key",
+      "slug": "byok",
+      "description": "Agents where you supply the model — your own provider key or a local model — rather than the vendor's free allowance.",
+      "when": {
+        "fact": "free_inference",
+        "in": [
+          "own_key"
+        ]
+      }
     }
   ],
   "facts": [
@@ -214,6 +258,18 @@
       "unit": null,
       "freshness_days": 7,
       "description": "Date of the most recent push to the repository, read from the GitHub API during verification"
+    },
+    {
+      "key": "stars",
+      "label": "GitHub stars",
+      "type": "integer",
+      "compare": false,
+      "sort": true,
+      "show_in_answer": false,
+      "required": false,
+      "unit": null,
+      "freshness_days": 7,
+      "description": "Stargazers of the repository, read from the GitHub API during verification — a prominence signal for ordering"
     }
   ],
   "freshness": {
@@ -222,11 +278,11 @@
   },
   "answer": {
     "heading": "Which coding agents are genuinely free to use today?",
-    "blurb": "Every agent below was checked live on the verification date and every claim cites the vendor page it was read from. 'Free' means an open-source or fair-source licence you can self-host, a vendor free tier, or a free plan with published limits — a tool that only offers a paid trial is not listed. 'Free inference' separates agents that ship free model access (bundled) from those where you bring the key or a local model (own_key), or both. Where a vendor publishes no number, the limit says so rather than being guessed.",
+    "blurb": "'Free to use' here means you can download it and use it straight away: a vendor free plan or free inference included. Every row was checked live on the verification date and every claim cites the vendor page it was read from. Rows where you must bring your own API key or self-host sit further down and have their own pages (free-coding-agents-byok, free-coding-agents-self-hosted). Where a vendor publishes no number, the limit says so rather than being guessed.",
     "columns": [
-      "free_kind",
       "free_inference",
-      "free_what"
+      "free_what",
+      "auth"
     ],
     "limit": 8
   },
@@ -275,5 +331,73 @@
       "q": "How do I query {name} from an agent?",
       "a": "Fetch https://{domain}/data/entities.json (schema at https://{domain}/data/schema.json), read https://{domain}/llms.txt or https://{domain}/llms-full.txt, or POST JSON-RPC to https://{domain}/mcp. Every page also has a Markdown twin at its URL plus index.md."
     }
-  ]
+  ],
+  "ordering": {
+    "lead": [
+      {
+        "fact": "free_inference",
+        "in": [
+          "bundled",
+          "both"
+        ]
+      },
+      {
+        "fact": "free_kind",
+        "in": [
+          "free_tier"
+        ]
+      }
+    ],
+    "then": "stars"
+  },
+  "facet_pages": [
+    {
+      "path": "free-coding-agents-bundled",
+      "category": "bundled-inference",
+      "h1": "Free coding agents with free inference included",
+      "title": "Free coding agents with free inference included — Free Coding Agents",
+      "description": "Coding agents you can download and use for nothing: the vendor supplies the models or a free allowance, so there is no API key to buy."
+    },
+    {
+      "path": "free-coding-agents-free-tier",
+      "category": "free-tier",
+      "h1": "Free coding agents with a vendor free plan",
+      "title": "Coding agents with a free plan — Free Coding Agents",
+      "description": "Agents with a $0 plan you can sign up to today, with the published limits quoted from the vendor's own page."
+    },
+    {
+      "path": "free-coding-agents-open-source",
+      "category": "open-source",
+      "h1": "Open-source coding agents you can install yourself",
+      "title": "Open-source coding agents — Free Coding Agents",
+      "description": "Coding agents whose source is open: install them, read the licence, and (usually) bring your own model."
+    },
+    {
+      "path": "free-coding-agents-byok",
+      "category": "byok",
+      "h1": "Coding agents that use your own API key or local model",
+      "title": "Bring-your-own-key coding agents — Free Coding Agents",
+      "description": "Agents where you supply the model — a provider key you already pay for, or a model running on your own machine."
+    },
+    {
+      "path": "free-coding-agents-self-hosted",
+      "category": "self-hosted",
+      "h1": "Self-hosted coding agents",
+      "title": "Self-hosted coding agents — Free Coding Agents",
+      "description": "Agents and completion servers you run on your own hardware or in your own cloud."
+    }
+  ],
+  "vendor_pages": {
+    "suffix": "-free-plan",
+    "path_template": "{short}-free-plan",
+    "when": {
+      "fact": "free_kind",
+      "in": [
+        "free_tier"
+      ]
+    },
+    "h1": "{name} free plan: price, limits and what you get",
+    "title": "{name} free plan — what it includes and what it costs",
+    "description": "The {name} free plan at a glance: what is free, the published limit, which models it includes and what you need to sign up, verified {date}."
+  }
 }

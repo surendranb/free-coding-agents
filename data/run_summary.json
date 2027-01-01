@@ -1,10 +1,15 @@
 {
   "site": "free-coding-agents",
   "today": "2027-01-01",
-  "candidates": 102,
+  "candidates": 103,
   "verified": 102,
-  "skipped": [],
+  "skipped": [
+    {
+      "slug": "tabby",
+      "reason": "liveness: repository is archived"
+    }
+  ],
   "errors": [],
-  "written": 102,
-  "duration_ms": 116155
+  "written": 103,
+  "duration_ms": 75472
 }

@@ -263,7 +263,8 @@
           ],
           "method": "doc"
         }
-      }
+      },
+      "repo": "QwenLM/qwen-code"
     },
     {
       "name": "OpenCode",
@@ -351,7 +352,8 @@
           ],
           "method": "doc"
         }
-      }
+      },
+      "repo": "anomalyco/opencode"
     },
     {
       "name": "Aider",
@@ -441,7 +443,8 @@
           ],
           "method": "doc"
         }
-      }
+      },
+      "repo": "Aider-AI/aider"
     },
     {
       "name": "Goose",
@@ -531,7 +534,8 @@
           ],
           "method": "doc"
         }
-      }
+      },
+      "repo": "block/goose"
     },
     {
       "name": "Crush",
@@ -617,7 +621,8 @@
           ],
           "method": "doc"
         }
-      }
+      },
+      "repo": "charmbracelet/crush"
     },
     {
       "name": "Mistral Vibe",
@@ -698,7 +703,8 @@
           ],
           "method": "doc"
         }
-      }
+      },
+      "repo": "mistralai/mistral-vibe"
     },
     {
       "name": "Kilo Code",
@@ -788,7 +794,8 @@
           ],
           "method": "doc"
         }
-      }
+      },
+      "repo": "Kilo-Org/kilocode"
     },
     {
       "name": "Cline",
@@ -877,7 +884,8 @@
           ],
           "method": "doc"
         }
-      }
+      },
+      "repo": "cline/cline"
     },
     {
       "name": "OpenHands Agent Canvas",
@@ -965,7 +973,8 @@
           ],
           "method": "doc"
         }
-      }
+      },
+      "repo": "All-Hands-AI/OpenHands"
     },
     {
       "name": "Tabby",
@@ -1053,7 +1062,8 @@
           ],
           "method": "doc"
         }
-      }
+      },
+      "repo": "TabbyML/tabby"
     },
     {
       "name": "Void",
@@ -1140,7 +1150,8 @@
           ],
           "method": "doc"
         }
-      }
+      },
+      "repo": "voideditor/void"
     },
     {
       "name": "Freebuff",
@@ -1231,7 +1242,8 @@
           ],
           "method": "doc"
         }
-      }
+      },
+      "repo": "CodebuffAI/freebuff"
     },
     {
       "name": "Janus",
@@ -1318,7 +1330,8 @@
           ],
           "method": "doc"
         }
-      }
+      },
+      "repo": "janus-sh/Janus"
     },
     {
       "name": "JetBrains Air",
@@ -1397,6 +1410,88 @@
           "source_url": "https://www.jetbrains.com/ai/",
           "phrases": [
             "you can also use jetbrains ai with credits billed at public api rates"
+          ],
+          "method": "doc"
+        }
+      }
+    },
+    {
+      "name": "Capy",
+      "slug": "capy",
+      "url": "https://capy.ai/",
+      "category": [
+        "ide",
+        "cli",
+        "web",
+        "bundled-inference"
+      ],
+      "summary": "Capy runs agent swarms and long-lived Captains across your own computers. The Free plan is $0 with 4 unlimited free models built in, plus your own subscriptions and keys.",
+      "tags": [
+        "agent-platform",
+        "bundled-inference",
+        "free-tier"
+      ],
+      "pages": [
+        "https://capy.ai/pricing"
+      ],
+      "claim": [
+        "free on your own computers",
+        "4 unlimited free models built in"
+      ],
+      "facts": {
+        "free_kind": {
+          "value": "free_tier",
+          "source_url": "https://capy.ai/pricing",
+          "phrases": [
+            "free for your own computers $0"
+          ],
+          "method": "doc"
+        },
+        "free_what": {
+          "value": "Free plan: agents on your own computers with 4 unlimited free models built in",
+          "source_url": "https://capy.ai/pricing",
+          "phrases": [
+            "4 unlimited free models built in"
+          ],
+          "method": "doc"
+        },
+        "free_limit": {
+          "value": "Agents on your own computers, 4 unlimited free models, 100 review credits a month, unlimited members",
+          "source_url": "https://capy.ai/pricing",
+          "phrases": [
+            "100 review credits a month"
+          ],
+          "method": "doc"
+        },
+        "auth": {
+          "value": "account",
+          "source_url": "https://capy.ai/pricing",
+          "phrases": [
+            "sign in"
+          ],
+          "method": "doc"
+        },
+        "models": {
+          "value": "4 unlimited free models plus your own subscriptions and keys",
+          "source_url": "https://capy.ai/pricing",
+          "phrases": [
+            "your own subscriptions and keys"
+          ],
+          "method": "doc"
+        },
+        "surfaces": {
+          "value": "Desktop app (macOS, Windows, Linux), web, cloud agents",
+          "source_url": "https://capy.ai/pricing",
+          "phrases": [
+            "download app"
+          ],
+          "method": "doc"
+        },
+        "free_inference": {
+          "value": "both",
+          "source_url": "https://capy.ai/pricing",
+          "phrases": [
+            "4 unlimited free models built in"
           ],
           "method": "doc"
         }
