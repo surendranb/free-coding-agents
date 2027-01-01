@@ -21,6 +21,11 @@ Every record carries dated proof. `engine.py` fetches each cited vendor page liv
   longer present in the live text — so a vendor that withdraws its free tier drops out by itself;
 - `extract` ships a fact only when **all** of that fact's quoted phrases are present on the page
   it cites; otherwise the fact is omitted and the surface renders "not published".
+- Liveness: for open-source rows `verify` also reads the repository from the GitHub API and drops
+  it when the repo is archived or has had no commit in three years; a repo with no commit in the
+  last 12 months is kept but labelled `maintenance: stale` with its `last_commit` date. Vendor
+  rows are re-proved live on every run (the free-tier page must still say so). Set `GITHUB_TOKEN`
+  in CI so the repository reads are not rate-limited.
 
 ## Commands
 

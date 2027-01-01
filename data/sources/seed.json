@@ -701,86 +701,6 @@
       }
     },
     {
-      "name": "iFlow CLI",
-      "slug": "iflow-cli",
-      "url": "https://github.com/iflow-ai/iflow-cli",
-      "category": [
-        "cli",
-        "bundled-inference"
-      ],
-      "summary": "Free terminal coding agent that connects to the iFlow open platform for free models (Kimi K2, Qwen3 Coder, DeepSeek v3 and more).",
-      "tags": [
-        "cli",
-        "free-tier",
-        "free-models"
-      ],
-      "pages": [
-        "https://raw.githubusercontent.com/iflow-ai/iflow-cli/main/README.md"
-      ],
-      "claim": [
-        "free ai models"
-      ],
-      "facts": {
-        "free_kind": {
-          "value": "free_tier",
-          "source_url": "https://raw.githubusercontent.com/iflow-ai/iflow-cli/main/README.md",
-          "phrases": [
-            "free ai models"
-          ],
-          "method": "doc"
-        },
-        "free_what": {
-          "value": "Free AI models through the iFlow open platform, including Kimi K2, Qwen3 Coder and DeepSeek v3",
-          "source_url": "https://raw.githubusercontent.com/iflow-ai/iflow-cli/main/README.md",
-          "phrases": [
-            "free ai models",
-            "kimi k2, qwen3 coder, deepseek v3"
-          ],
-          "method": "doc"
-        },
-        "free_limit": {
-          "value": "Free model access after signing in with an iFlow account; no published request cap",
-          "source_url": "https://raw.githubusercontent.com/iflow-ai/iflow-cli/main/README.md",
-          "phrases": [
-            "after completing authentication, you can use it for free"
-          ],
-          "method": "doc"
-        },
-        "auth": {
-          "value": "account",
-          "source_url": "https://raw.githubusercontent.com/iflow-ai/iflow-cli/main/README.md",
-          "phrases": [
-            "after completing authentication, you can use it for free"
-          ],
-          "method": "doc"
-        },
-        "models": {
-          "value": "Kimi K2, Qwen3 Coder, DeepSeek v3 and more",
-          "source_url": "https://raw.githubusercontent.com/iflow-ai/iflow-cli/main/README.md",
-          "phrases": [
-            "kimi k2, qwen3 coder, deepseek v3"
-          ],
-          "method": "doc"
-        },
-        "surfaces": {
-          "value": "CLI",
-          "source_url": "https://raw.githubusercontent.com/iflow-ai/iflow-cli/main/README.md",
-          "phrases": [
-            "iflow cli"
-          ],
-          "method": "doc"
-        },
-        "free_inference": {
-          "value": "bundled",
-          "source_url": "https://raw.githubusercontent.com/iflow-ai/iflow-cli/main/README.md",
-          "phrases": [
-            "free ai models"
-          ],
-          "method": "doc"
-        }
-      }
-    },
-    {
       "name": "Kilo Code",
       "slug": "kilo-code",
       "url": "https://kilocode.ai/",
@@ -1401,50 +1321,50 @@
       }
     },
     {
-      "name": "JetBrains Junie",
-      "slug": "jetbrains-junie",
-      "url": "https://www.jetbrains.com/junie/",
+      "name": "JetBrains Air",
+      "slug": "jetbrains-air",
+      "url": "https://www.jetbrains.com/air/",
       "category": [
         "ide",
         "cli",
         "bundled-inference"
       ],
-      "summary": "JetBrains' coding agent: Junie Lite is a free model on every JetBrains account, no card needed, across the IDE, the terminal and GitHub/GitLab.",
+      "summary": "JetBrains' agent system (the home of Junie): free with your JetBrains account, no card. Runs Claude Agent, Codex, Junie, Copilot, OpenCode or any ACP agent, with your own keys or JetBrains AI credits.",
       "tags": [
         "ide",
         "cli",
-        "free-tier",
-        "jetbrains"
+        "bundled-inference",
+        "free-tier"
       ],
       "pages": [
-        "https://www.jetbrains.com/junie/"
+        "https://www.jetbrains.com/junie/",
+        "https://www.jetbrains.com/air/"
       ],
       "claim": [
-        "junie lite is free in every jetbrains account",
-        "no card needed"
+        "free with your jetbrains account"
       ],
       "facts": {
         "free_kind": {
           "value": "free_tier",
           "source_url": "https://www.jetbrains.com/junie/",
           "phrases": [
-            "junie lite is free in every jetbrains account"
+            "free with your jetbrains account"
           ],
           "method": "doc"
         },
         "free_what": {
-          "value": "Junie Lite is a free model on every JetBrains account, no card needed",
+          "value": "Free with your JetBrains account, no card — one system for running the agents you already use",
           "source_url": "https://www.jetbrains.com/junie/",
           "phrases": [
-            "junie lite is a free model on every jetbrains account"
+            "free with your jetbrains account"
           ],
           "method": "doc"
         },
         "free_limit": {
-          "value": "Junie Lite is free on every JetBrains account; frontier models are bought with credits or your own key at the provider's rate, no markup",
+          "value": "Free with a JetBrains account and no card; extra model usage is billed as JetBrains AI credits or your own provider subscription",
           "source_url": "https://www.jetbrains.com/junie/",
           "phrases": [
-            "start free. add credits when you need more"
+            "no card"
           ],
           "method": "doc"
         },
@@ -1457,26 +1377,26 @@
           "method": "doc"
         },
         "models": {
-          "value": "Junie Lite included free; other models with credits or your own key",
-          "source_url": "https://www.jetbrains.com/junie/",
+          "value": "Claude Agent, Codex, Junie, Copilot, OpenCode and any agent you connect via ACP",
+          "source_url": "https://www.jetbrains.com/air/",
           "phrases": [
-            "no markup from us"
+            "claude agent codex junie copilot opencode and any you can connect via acp"
           ],
           "method": "doc"
         },
         "surfaces": {
-          "value": "JetBrains IDEs (Air), CLI, GitHub and GitLab",
-          "source_url": "https://www.jetbrains.com/junie/",
+          "value": "JetBrains IDEs, web, CLI, mobile",
+          "source_url": "https://www.jetbrains.com/air/",
           "phrases": [
-            "in your terminal, and in github and gitlab"
+            "jetbrains ides web cli mobile"
           ],
           "method": "doc"
         },
         "free_inference": {
-          "value": "bundled",
-          "source_url": "https://www.jetbrains.com/junie/",
+          "value": "both",
+          "source_url": "https://www.jetbrains.com/ai/",
           "phrases": [
-            "junie lite is free in every jetbrains account"
+            "you can also use jetbrains ai with credits billed at public api rates"
           ],
           "method": "doc"
         }
@@ -2667,95 +2587,6 @@
           "source_url": "https://www.warp.dev/pricing",
           "phrases": [
             "flexibility to use warp"
-          ],
-          "method": "doc"
-        }
-      }
-    },
-    {
-      "name": "Jules",
-      "slug": "jules",
-      "url": "https://jules.google/",
-      "category": [
-        "web",
-        "cli",
-        "bundled-inference"
-      ],
-      "summary": "Google's asynchronous coding agent. The free Jules plan gets 15 daily tasks on a rolling 24-hour window, 3 concurrent tasks and Gemini 2.5 Pro.",
-      "tags": [
-        "web",
-        "free-tier",
-        "google",
-        "async"
-      ],
-      "pages": [
-        "https://jules.google/docs/usage-limits/"
-      ],
-      "claim": [
-        "daily tasks (rolling 24 hours) 15 100 300"
-      ],
-      "facts": {
-        "free_kind": {
-          "value": "free_tier",
-          "source_url": "https://jules.google/docs/usage-limits/",
-          "phrases": [
-            "daily tasks (rolling 24 hours) 15 100 300"
-          ],
-          "method": "doc"
-        },
-        "free_what": {
-          "value": "Free Jules plan: 15 daily tasks, 3 concurrent tasks, Gemini models",
-          "source_url": "https://jules.google/docs/usage-limits/",
-          "phrases": [
-            "daily tasks (rolling 24 hours) 15 100 300"
-          ],
-          "method": "doc"
-        },
-        "free_limit": {
-          "value": "15 daily tasks (rolling 24 hours), up to 3 concurrent tasks",
-          "source_url": "https://jules.google/docs/usage-limits/",
-          "phrases": [
-            "concurrent tasks 3 15 60"
-          ],
-          "method": "doc"
-        },
-        "free_daily": {
-          "value": 15,
-          "source_url": "https://jules.google/docs/usage-limits/",
-          "phrases": [
-            "daily tasks (rolling 24 hours) 15 100 300"
-          ],
-          "method": "doc"
-        },
-        "auth": {
-          "value": "account",
-          "source_url": "https://jules.google/docs/usage-limits/",
-          "phrases": [
-            "jules in pro"
-          ],
-          "method": "doc"
-        },
-        "models": {
-          "value": "Gemini 2.5 Pro",
-          "source_url": "https://jules.google/docs/usage-limits/",
-          "phrases": [
-            "model access gemini 2.5 pro"
-          ],
-          "method": "doc"
-        },
-        "surfaces": {
-          "value": "Web, CLI (Jules Tools), GitHub integration",
-          "source_url": "https://jules.google/docs/usage-limits/",
-          "phrases": [
-            "jules tools (cli)"
-          ],
-          "method": "doc"
-        },
-        "free_inference": {
-          "value": "bundled",
-          "source_url": "https://jules.google/docs/usage-limits/",
-          "phrases": [
-            "daily tasks (rolling 24 hours) 15 100 300"
           ],
           "method": "doc"
         }
@@ -5755,97 +5586,6 @@
       "repo": "RussellCanfield/wingman-ai-vscode-extension"
     },
     {
-      "name": "ChatIDE",
-      "slug": "chatide",
-      "url": "https://marketplace.visualstudio.com/items?itemName=ChatIDE.chatide",
-      "category": [
-        "ide"
-      ],
-      "summary": "AI Coding Assistant in your IDE - ChatGPT (OpenAI) and Claude (Anthropic) in a VSCode extension.",
-      "tags": [
-        "ai",
-        "anthropic",
-        "gpt-4",
-        "openai",
-        "vscode",
-        "mit"
-      ],
-      "pages": [
-        "https://raw.githubusercontent.com/yagil/ChatIDE/main/LICENSE",
-        "https://raw.githubusercontent.com/yagil/ChatIDE/main/README.md"
-      ],
-      "claim": [
-        "mit license"
-      ],
-      "facts": {
-        "free_kind": {
-          "value": "open_source",
-          "source_url": "https://raw.githubusercontent.com/yagil/ChatIDE/main/LICENSE",
-          "phrases": [
-            "mit license"
-          ],
-          "method": "doc"
-        },
-        "license": {
-          "value": "MIT",
-          "source_url": "https://raw.githubusercontent.com/yagil/ChatIDE/main/LICENSE",
-          "phrases": [
-            "mit license"
-          ],
-          "method": "doc"
-        },
-        "free_what": {
-          "value": "Open source (MIT) — install and self-host for free",
-          "source_url": "https://raw.githubusercontent.com/yagil/ChatIDE/main/LICENSE",
-          "phrases": [
-            "mit license"
-          ],
-          "method": "doc"
-        },
-        "free_limit": {
-          "value": "No licence fee; you supply the model — a local model or your own provider key",
-          "source_url": "https://raw.githubusercontent.com/yagil/ChatIDE/main/README.md",
-          "phrases": [
-            "Bring Your Own API"
-          ],
-          "method": "doc"
-        },
-        "auth": {
-          "value": "api_key",
-          "source_url": "https://raw.githubusercontent.com/yagil/ChatIDE/main/README.md",
-          "phrases": [
-            "API key"
-          ],
-          "method": "doc"
-        },
-        "models": {
-          "value": "Any provider you configure (OpenAI, Anthropic and others)",
-          "source_url": "https://raw.githubusercontent.com/yagil/ChatIDE/main/README.md",
-          "phrases": [
-            "anthropic"
-          ],
-          "method": "doc"
-        },
-        "surfaces": {
-          "value": "VS Code",
-          "source_url": "https://raw.githubusercontent.com/yagil/ChatIDE/main/README.md",
-          "phrases": [
-            "VSCode"
-          ],
-          "method": "doc"
-        },
-        "free_inference": {
-          "value": "own_key",
-          "source_url": "https://raw.githubusercontent.com/yagil/ChatIDE/main/README.md",
-          "phrases": [
-            "API key"
-          ],
-          "method": "doc"
-        }
-      },
-      "repo": "yagil/ChatIDE"
-    },
-    {
       "name": "DeepCopilot",
       "slug": "deepcopilot",
       "url": "https://marketplace.visualstudio.com/items?itemName=ZhouChaunge.deep-copilot",
@@ -7087,73 +6827,6 @@
       "repo": "newrev-io/newrev"
     },
     {
-      "name": "cats",
-      "slug": "cats",
-      "url": "https://github.com/jbaron/cats",
-      "category": [
-        "ide"
-      ],
-      "summary": "Code Assistant for TypeScript.",
-      "tags": [
-        "apache-2.0"
-      ],
-      "pages": [
-        "https://raw.githubusercontent.com/jbaron/cats/master/LICENSE.txt",
-        "https://raw.githubusercontent.com/jbaron/cats/master/README.md"
-      ],
-      "claim": [
-        "apache license",
-        "version 2.0"
-      ],
-      "facts": {
-        "free_kind": {
-          "value": "open_source",
-          "source_url": "https://raw.githubusercontent.com/jbaron/cats/master/LICENSE.txt",
-          "phrases": [
-            "apache license",
-            "version 2.0"
-          ],
-          "method": "doc"
-        },
-        "license": {
-          "value": "Apache-2.0",
-          "source_url": "https://raw.githubusercontent.com/jbaron/cats/master/LICENSE.txt",
-          "phrases": [
-            "apache license",
-            "version 2.0"
-          ],
-          "method": "doc"
-        },
-        "free_what": {
-          "value": "Open source (Apache-2.0) — install and self-host for free",
-          "source_url": "https://raw.githubusercontent.com/jbaron/cats/master/LICENSE.txt",
-          "phrases": [
-            "apache license",
-            "version 2.0"
-          ],
-          "method": "doc"
-        },
-        "free_limit": {
-          "value": "No licence fee; you supply the model (local or your own provider key)",
-          "source_url": "https://raw.githubusercontent.com/jbaron/cats/master/LICENSE.txt",
-          "phrases": [
-            "apache license",
-            "version 2.0"
-          ],
-          "method": "doc"
-        },
-        "surfaces": {
-          "value": "Web",
-          "source_url": "https://raw.githubusercontent.com/jbaron/cats/master/README.md",
-          "phrases": [
-            "web app"
-          ],
-          "method": "doc"
-        }
-      },
-      "repo": "jbaron/cats"
-    },
-    {
       "name": "Android Harness",
       "slug": "android-harness",
       "url": "https://androidharness.pages.dev/",
@@ -7922,74 +7595,6 @@
         }
       },
       "repo": "srtab/daiv"
-    },
-    {
-      "name": "firecoder",
-      "slug": "firecoder",
-      "url": "https://marketplace.visualstudio.com/items?itemName=FireCoder.firecoder",
-      "category": [
-        "ide",
-        "self-hosted"
-      ],
-      "summary": "Firecoder: Your Self-hosted AI Code Assistant.",
-      "tags": [
-        "ai",
-        "autocomplete",
-        "code-generation",
-        "coding-assistant",
-        "developer-tools",
-        "mit"
-      ],
-      "pages": [
-        "https://raw.githubusercontent.com/FireCoderAI/firecoder/main/LICENSE.md",
-        "https://raw.githubusercontent.com/FireCoderAI/firecoder/main/README.md"
-      ],
-      "claim": [
-        "mit license"
-      ],
-      "facts": {
-        "free_kind": {
-          "value": "open_source",
-          "source_url": "https://raw.githubusercontent.com/FireCoderAI/firecoder/main/LICENSE.md",
-          "phrases": [
-            "mit license"
-          ],
-          "method": "doc"
-        },
-        "license": {
-          "value": "MIT",
-          "source_url": "https://raw.githubusercontent.com/FireCoderAI/firecoder/main/LICENSE.md",
-          "phrases": [
-            "mit license"
-          ],
-          "method": "doc"
-        },
-        "free_what": {
-          "value": "Open source (MIT) — install and self-host for free",
-          "source_url": "https://raw.githubusercontent.com/FireCoderAI/firecoder/main/LICENSE.md",
-          "phrases": [
-            "mit license"
-          ],
-          "method": "doc"
-        },
-        "free_limit": {
-          "value": "No licence fee; you supply the model (local or your own provider key)",
-          "source_url": "https://raw.githubusercontent.com/FireCoderAI/firecoder/main/LICENSE.md",
-          "phrases": [
-            "mit license"
-          ],
-          "method": "doc"
-        },
-        "surfaces": {
-          "value": "VS Code, JetBrains",
-          "source_url": "https://raw.githubusercontent.com/FireCoderAI/firecoder/main/README.md",
-          "phrases": [
-            "VS Code"
-          ],
-          "method": "doc"
-        }
-      },
-      "repo": "FireCoderAI/firecoder"
     },
     {
       "name": "lydia-cli",

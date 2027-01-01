@@ -186,6 +186,34 @@
       "options": null,
       "freshness_days": 7,
       "description": "Round-trip time of the live verification probe"
+    },
+    {
+      "key": "maintenance",
+      "label": "Maintenance",
+      "type": "enum",
+      "options": [
+        "active",
+        "stale"
+      ],
+      "compare": true,
+      "sort": false,
+      "show_in_answer": false,
+      "required": false,
+      "unit": null,
+      "freshness_days": 7,
+      "description": "Liveness of an open-source row: active when the repository has had a commit in the last 12 months, stale when it has not (archived or dead repos are dropped). Vendor rows are re-checked live on every run instead."
+    },
+    {
+      "key": "last_commit",
+      "label": "Last commit",
+      "type": "date",
+      "compare": false,
+      "sort": true,
+      "show_in_answer": false,
+      "required": false,
+      "unit": null,
+      "freshness_days": 7,
+      "description": "Date of the most recent push to the repository, read from the GitHub API during verification"
     }
   ],
   "freshness": {

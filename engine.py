@@ -15,8 +15,10 @@ from __future__ import annotations
 
 import gzip
 import json
+import os
 import re
 import time
+import datetime
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -36,6 +38,37 @@ BROWSER_ACCEPT = "text/html,application/xhtml+xml,application/json;q=0.9,*/*;q=0
 # Fetched responses for the current run, keyed by URL, so verify() proves a
 # page and extract() can quote-check the very same bytes.
 _CACHE: dict[str, dict] = {}
+REPO_CACHE: dict[str, dict] = {}
+STALE_DAYS = 365
+DEAD_DAYS = 1095
+
+
+def _github(path: str) -> dict:
+    """GitHub REST read (optional GITHUB_TOKEN raises the rate limit)."""
+    if path in REPO_CACHE:
+        return REPO_CACHE[path]
+    headers = {"User-Agent": USER_AGENT, "Accept": "application/vnd.github+json"}
+    token = os.environ.get("GITHUB_TOKEN")
+    if token:
+        headers["Authorization"] = f"Bearer {token}"
+    req = urllib.request.Request(f"https://api.github.com/{path}", headers=headers)
+    out: dict = {}
+    try:
+        with urllib.request.urlopen(req, timeout=TIMEOUT_SECONDS) as resp:
+            out = json.loads(resp.read(MAX_BYTES).decode("utf-8", "replace"))
+    except Exception as exc:  # noqa: BLE001 — a failed repo read is a liveness failure, never a crash
+        out = {"error": repr(exc)}
+    REPO_CACHE[path] = out
+    return out
+
+
+def _days_since(iso: str, today: str) -> int | None:
+    try:
+        a = datetime.date.fromisoformat(str(iso)[:10])
+        b = datetime.date.fromisoformat(today)
+    except Exception:  # noqa: BLE001
+        return None
+    return (b - a).days
 
 
 class _TextExtractor(HTMLParser):
@@ -197,6 +230,24 @@ def verify(candidate, ctx):
                 "http_status": probes[0].get("http_status"), "probes": probes,
                 "error": "claim phrase not found on any cited page"}
 
+    repo = candidate.get("repo")
+    repo_meta = {}
+    if repo:
+        meta = _github(f"repos/{repo}")
+        if meta.get("error") or meta.get("message"):
+            return {"verdict": "failed", "observed_at": today, "evidence_url": f"https://github.com/{repo}",
+                    "method": "api", "error": f"repository unavailable: {meta.get('error') or meta.get('message')}",
+                    "probes": probes}
+        if meta.get("archived"):
+            return {"verdict": "failed", "observed_at": today, "evidence_url": f"https://github.com/{repo}",
+                    "method": "api", "error": "repository is archived", "probes": probes}
+        age = _days_since(meta.get("pushed_at"), today)
+        if age is not None and age > DEAD_DAYS:
+            return {"verdict": "failed", "observed_at": today, "evidence_url": f"https://github.com/{repo}",
+                    "method": "api", "error": f"no commits in {age} days (dead)", "probes": probes}
+        repo_meta = {"repo": repo, "archived": False, "pushed_at": meta.get("pushed_at"),
+                     "days_since_push": age, "stars": meta.get("stargazers_count")}
+
     evidence = claim_url or ok_urls[0]
     res = _CACHE.get(evidence, {})
     return {
@@ -207,6 +258,7 @@ def verify(candidate, ctx):
         "http_status": res.get("status"),
         "latency_ms": res.get("latency_ms"),
         "claim": claim,
+        "repo": repo_meta or None,
         "pages_probed": len(pages),
         "pages_ok": len(ok_urls),
         "probes": probes,
@@ -236,6 +288,27 @@ def extract(candidate, proof, ctx):
             "observed_at": today,
             "method": spec.get("method", "doc"),
         })
+
+    repo_meta = (proof or {}).get("repo") or {}
+    if repo_meta.get("repo") and ctx.fact("last_commit") and repo_meta.get("pushed_at"):
+        repo_url = f"https://github.com/{repo_meta['repo']}"
+        facts.append({
+            "key": "last_commit",
+            "value": str(repo_meta["pushed_at"])[:10],
+            "source_url": repo_url,
+            "observed_at": today,
+            "method": "api",
+        })
+        if ctx.fact("maintenance"):
+            age = repo_meta.get("days_since_push")
+            status = "stale" if (age is not None and age > STALE_DAYS) else "active"
+            facts.append({
+                "key": "maintenance",
+                "value": status,
+                "source_url": repo_url,
+                "observed_at": today,
+                "method": "api",
+            })
 
     if ctx.fact("probe_ms"):
         evidence = proof.get("evidence_url")
