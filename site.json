@@ -348,7 +348,26 @@
         ]
       }
     ],
-    "then": "stars"
+    "then": "stars",
+    "boost": [
+      "opencode",
+      "github-copilot-free",
+      "cursor",
+      "openai-codex",
+      "google-antigravity-cli",
+      "kilo-code",
+      "cline",
+      "capy",
+      "warp",
+      "zed",
+      "trae",
+      "amp",
+      "kiro",
+      "mistral-vibe",
+      "goose",
+      "aider",
+      "qwen-code"
+    ]
   },
   "facet_pages": [
     {
