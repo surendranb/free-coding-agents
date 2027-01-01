@@ -1,0 +1,23 @@
+{
+  "query": "free coding agent",
+  "source": "https://hn.algolia.com/api/v1/search",
+  "observed_at": "2027-01-01",
+  "status": 200,
+  "latency_ms": 947,
+  "domains": [
+    "ampcode.com",
+    "blog.jetbrains.com",
+    "blog.mozilla.ai",
+    "clixad.io",
+    "freebuff.com",
+    "github.com",
+    "gjlondon.com",
+    "lemoncode.ai",
+    "loopware.com",
+    "marketplace.visualstudio.com",
+    "runtm.com",
+    "swekit.dev",
+    "trynia.ai",
+    "undo.io"
+  ]
+}

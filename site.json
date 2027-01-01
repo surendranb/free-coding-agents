@@ -1,0 +1,206 @@
+{
+  "id": "free-coding-agents",
+  "name": "Free Coding Agents",
+  "domain": "free-coding-agents.pages.dev",
+  "custom_domain": "freecodingagents.com",
+  "tagline": "Verified coding agents, CLI assistants and IDE agents that are genuinely free to use — the free route, the published limit, the models and the licence, each fact quoted from the vendor's own page and checked live.",
+  "entity": {
+    "singular": "coding agent",
+    "plural": "coding agents",
+    "route": "/coding-agents/{slug}/"
+  },
+  "category_route": "/categories/{slug}/",
+  "categories": [
+    {
+      "id": "cli",
+      "name": "Terminal & CLI agents",
+      "slug": "cli",
+      "description": "Coding agents you run from the terminal: free open-source CLIs and free-tier terminal assistants."
+    },
+    {
+      "id": "ide",
+      "name": "IDE extensions & editors",
+      "slug": "ide",
+      "description": "Agents that live inside VS Code, JetBrains, a standalone editor or an IDE plugin."
+    },
+    {
+      "id": "web",
+      "name": "Web & hosted agents",
+      "slug": "web",
+      "description": "Agents that run in a browser or in the vendor's cloud rather than on your machine."
+    },
+    {
+      "id": "self-hosted",
+      "name": "Self-hosted",
+      "slug": "self-hosted",
+      "description": "Agents and completion servers you run on your own hardware or in your own cloud."
+    }
+  ],
+  "facts": [
+    {
+      "key": "free_kind",
+      "label": "How it is free",
+      "type": "enum",
+      "options": [
+        "free_tier",
+        "free_credits",
+        "open_source",
+        "fair_source"
+      ],
+      "compare": true,
+      "sort": false,
+      "show_in_answer": true,
+      "required": true,
+      "unit": null,
+      "freshness_days": 30,
+      "description": "The free route: a vendor free tier, free credits, an open-source licence, or a fair-source licence"
+    },
+    {
+      "key": "free_what",
+      "label": "What is free",
+      "type": "string",
+      "compare": true,
+      "sort": false,
+      "show_in_answer": true,
+      "required": true,
+      "unit": null,
+      "options": null,
+      "freshness_days": 30,
+      "description": "What the vendor's own page says you get for free, paraphrased from the quoted text"
+    },
+    {
+      "key": "free_limit",
+      "label": "Published limit",
+      "type": "string",
+      "compare": true,
+      "sort": false,
+      "show_in_answer": true,
+      "required": true,
+      "unit": null,
+      "options": null,
+      "freshness_days": 30,
+      "description": "The limit the vendor publishes for the free route; where no number is published the page says so"
+    },
+    {
+      "key": "free_daily",
+      "label": "Free tasks per day",
+      "type": "integer",
+      "compare": false,
+      "sort": false,
+      "show_in_answer": false,
+      "required": false,
+      "unit": "tasks/day",
+      "options": null,
+      "freshness_days": 30,
+      "description": "Published daily allowance when the vendor states one in tasks or requests per day"
+    },
+    {
+      "key": "auth",
+      "label": "Auth",
+      "type": "enum",
+      "options": [
+        "account",
+        "api_key",
+        "local",
+        "none"
+      ],
+      "compare": true,
+      "sort": false,
+      "show_in_answer": true,
+      "required": true,
+      "unit": null,
+      "freshness_days": 30,
+      "description": "What you need to start: a vendor account, your own provider API key, a local model, or nothing at all"
+    },
+    {
+      "key": "models",
+      "label": "Models",
+      "type": "string",
+      "compare": false,
+      "sort": false,
+      "show_in_answer": false,
+      "required": false,
+      "unit": null,
+      "options": null,
+      "freshness_days": 30,
+      "description": "Which models the free route includes and what you can bring instead"
+    },
+    {
+      "key": "surfaces",
+      "label": "Surfaces",
+      "type": "string",
+      "compare": false,
+      "sort": false,
+      "show_in_answer": false,
+      "required": false,
+      "unit": null,
+      "options": null,
+      "freshness_days": 60,
+      "description": "Where the agent runs: CLI, IDE/editor, desktop app, web"
+    },
+    {
+      "key": "license",
+      "label": "Licence",
+      "type": "string",
+      "compare": false,
+      "sort": false,
+      "show_in_answer": false,
+      "required": false,
+      "unit": null,
+      "options": null,
+      "freshness_days": 60,
+      "description": "The licence the source is published under, read from the repository's licence file"
+    },
+    {
+      "key": "probe_ms",
+      "label": "Probe latency",
+      "type": "number",
+      "compare": false,
+      "sort": false,
+      "show_in_answer": false,
+      "required": false,
+      "unit": "ms",
+      "options": null,
+      "freshness_days": 7,
+      "description": "Round-trip time of the live verification probe"
+    }
+  ],
+  "freshness": {
+    "default_days": 30,
+    "stale_after_days": 14
+  },
+  "answer": {
+    "heading": "Which coding agents are genuinely free to use today?",
+    "blurb": "Every agent below was checked live on the verification date and every claim cites the vendor page it was read from. 'Free' means an open-source or fair-source licence you can self-host, a vendor free tier, or a free plan with published limits — a tool that only offers a paid trial is not listed. Where a vendor publishes no number, the limit says so rather than being guessed.",
+    "columns": [
+      "free_kind",
+      "free_what",
+      "auth"
+    ],
+    "limit": 6
+  },
+  "jsonld_type": "SoftwareApplication",
+  "telemetry": {
+    "site": "free-coding-agents",
+    "binding": "EVENTS",
+    "dataset": "freecodingagents_events",
+    "ga_measurement_id": ""
+  },
+  "mcp": {
+    "path": "/mcp",
+    "server_name": "free-coding-agents"
+  },
+  "surfaces": {
+    "html": true,
+    "md_twins": true,
+    "json_twins": true,
+    "llms_txt": true,
+    "sitemap": true,
+    "feed": true,
+    "skill": true,
+    "mcp": true,
+    "v1": true
+  },
+  "repo": "https://github.com/surendranb/free-coding-agents",
+  "license": "https://opensource.org/licenses/MIT"
+}

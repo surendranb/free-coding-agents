@@ -1,0 +1,2060 @@
+{
+  "generated_for": "free-coding-agents",
+  "note": "Curated candidate manifest. Every fact ships only when its quoted phrase is present on the live source page at run time; the claim phrase gates the record.",
+  "seeds": [
+    {
+      "name": "Google Antigravity CLI",
+      "slug": "google-antigravity-cli",
+      "url": "https://antigravity.google/",
+      "category": [
+        "cli"
+      ],
+      "summary": "Google's terminal agent for the Antigravity platform. The individual plan is $0/month with a weekly-refreshed agent quota and the same agents you get in the desktop app, IDE extensions and Python SDK.",
+      "tags": [
+        "cli",
+        "free-tier",
+        "google",
+        "gemini"
+      ],
+      "pages": [
+        "https://antigravity.google/pricing"
+      ],
+      "claim": [
+        "experience antigravity without a subscription plan",
+        "baseline agent quota refreshed weekly"
+      ],
+      "facts": {
+        "free_kind": {
+          "value": "free_tier",
+          "source_url": "https://antigravity.google/pricing",
+          "phrases": [
+            "$0/month"
+          ],
+          "method": "doc"
+        },
+        "free_what": {
+          "value": "Free individual plan: Antigravity with no subscription, across app, mobile, CLI, IDE extensions and SDK",
+          "source_url": "https://antigravity.google/pricing",
+          "phrases": [
+            "experience antigravity without a subscription plan"
+          ],
+          "method": "doc"
+        },
+        "free_limit": {
+          "value": "Baseline agent quota refreshed weekly; Google does not publish a number",
+          "source_url": "https://antigravity.google/pricing",
+          "phrases": [
+            "baseline agent quota refreshed weekly"
+          ],
+          "method": "doc"
+        },
+        "auth": {
+          "value": "account",
+          "source_url": "https://antigravity.google/pricing",
+          "phrases": [
+            "signing in with a work account"
+          ],
+          "method": "doc"
+        },
+        "models": {
+          "value": "Gemini Helium, Gemini Hydrogen",
+          "source_url": "https://antigravity.google/pricing",
+          "phrases": [
+            "models included: gemini helium gemini hydrogen"
+          ],
+          "method": "doc"
+        },
+        "surfaces": {
+          "value": "Desktop app, mobile, CLI, IDE extensions, Python SDK",
+          "source_url": "https://antigravity.google/pricing",
+          "phrases": [
+            "access across the antigravity app"
+          ],
+          "method": "doc"
+        }
+      }
+    },
+    {
+      "name": "OpenAI Codex",
+      "slug": "openai-codex",
+      "url": "https://openai.com/codex/",
+      "category": [
+        "cli"
+      ],
+      "summary": "OpenAI's coding agent: the desktop app runs on the ChatGPT Free plan (GPT-6 Luna at Standard speed), and the Codex CLI is open source under Apache-2.0.",
+      "tags": [
+        "cli",
+        "desktop",
+        "free-tier",
+        "openai"
+      ],
+      "pages": [
+        "https://learn.chatgpt.com/docs/pricing",
+        "https://raw.githubusercontent.com/openai/codex/main/LICENSE"
+      ],
+      "claim": [
+        "explore codex capabilities on quick coding tasks",
+        "gpt-6 luna at standard speed in the desktop app"
+      ],
+      "facts": {
+        "free_kind": {
+          "value": "free_tier",
+          "source_url": "https://learn.chatgpt.com/docs/pricing",
+          "phrases": [
+            "explore codex capabilities on quick coding tasks"
+          ],
+          "method": "doc"
+        },
+        "free_what": {
+          "value": "ChatGPT Free ($0/month) includes Codex for quick coding tasks; the Codex CLI source is Apache-2.0",
+          "source_url": "https://learn.chatgpt.com/docs/pricing",
+          "phrases": [
+            "explore codex capabilities on quick coding tasks"
+          ],
+          "method": "doc"
+        },
+        "free_limit": {
+          "value": "GPT-6 Luna at Standard speed in the desktop app, subject to rollout (no request count published)",
+          "source_url": "https://learn.chatgpt.com/docs/pricing",
+          "phrases": [
+            "gpt-6 luna at standard speed in the desktop app"
+          ],
+          "method": "doc"
+        },
+        "auth": {
+          "value": "account",
+          "source_url": "https://learn.chatgpt.com/docs/pricing",
+          "phrases": [
+            "$0 /month"
+          ],
+          "method": "doc"
+        },
+        "models": {
+          "value": "GPT-6 Luna",
+          "source_url": "https://learn.chatgpt.com/docs/pricing",
+          "phrases": [
+            "gpt-6 luna at standard speed"
+          ],
+          "method": "doc"
+        },
+        "surfaces": {
+          "value": "Desktop app, CLI (open source), IDE extension",
+          "source_url": "https://learn.chatgpt.com/docs/pricing",
+          "phrases": [
+            "in the desktop app"
+          ],
+          "method": "doc"
+        },
+        "license": {
+          "value": "Apache-2.0 (Codex CLI)",
+          "source_url": "https://raw.githubusercontent.com/openai/codex/main/LICENSE",
+          "phrases": [
+            "apache license",
+            "version 2.0"
+          ],
+          "method": "doc"
+        }
+      }
+    },
+    {
+      "name": "Qwen Code",
+      "slug": "qwen-code",
+      "url": "https://github.com/QwenLM/qwen-code",
+      "category": [
+        "cli"
+      ],
+      "summary": "Alibaba's open-source (Apache-2.0) terminal coding agent for Qwen models. Free to install and self-host: sign in with a Qwen Plus/Pro subscription or configure any provider with an API key.",
+      "tags": [
+        "cli",
+        "open-source",
+        "qwen"
+      ],
+      "pages": [
+        "https://raw.githubusercontent.com/QwenLM/qwen-code/main/LICENSE",
+        "https://raw.githubusercontent.com/QwenLM/qwen-code/main/README.md"
+      ],
+      "claim": [
+        "apache license",
+        "version 2.0"
+      ],
+      "facts": {
+        "free_kind": {
+          "value": "open_source",
+          "source_url": "https://raw.githubusercontent.com/QwenLM/qwen-code/main/LICENSE",
+          "phrases": [
+            "apache license",
+            "version 2.0"
+          ],
+          "method": "doc"
+        },
+        "free_what": {
+          "value": "Open source (Apache-2.0) CLI agent: install and self-host for free",
+          "source_url": "https://raw.githubusercontent.com/QwenLM/qwen-code/main/LICENSE",
+          "phrases": [
+            "apache license",
+            "version 2.0"
+          ],
+          "method": "doc"
+        },
+        "free_limit": {
+          "value": "Source is free; model usage is billed by whichever provider you sign in with (Qwen subscription or your own key)",
+          "source_url": "https://raw.githubusercontent.com/QwenLM/qwen-code/main/README.md",
+          "phrases": [
+            "qwen account with subscription"
+          ],
+          "method": "doc"
+        },
+        "auth": {
+          "value": "api_key",
+          "source_url": "https://raw.githubusercontent.com/QwenLM/qwen-code/main/README.md",
+          "phrases": [
+            "configure a provider with an api key"
+          ],
+          "method": "doc"
+        },
+        "models": {
+          "value": "Qwen models via a Qwen Plus/Pro subscription, or any provider you configure",
+          "source_url": "https://raw.githubusercontent.com/QwenLM/qwen-code/main/README.md",
+          "phrases": [
+            "qwen account with subscription"
+          ],
+          "method": "doc"
+        },
+        "surfaces": {
+          "value": "CLI",
+          "source_url": "https://raw.githubusercontent.com/QwenLM/qwen-code/main/README.md",
+          "phrases": [
+            "open a terminal in your project"
+          ],
+          "method": "doc"
+        },
+        "license": {
+          "value": "Apache-2.0",
+          "source_url": "https://raw.githubusercontent.com/QwenLM/qwen-code/main/LICENSE",
+          "phrases": [
+            "apache license",
+            "version 2.0"
+          ],
+          "method": "doc"
+        }
+      }
+    },
+    {
+      "name": "OpenCode",
+      "slug": "opencode",
+      "url": "https://opencode.ai/",
+      "category": [
+        "cli"
+      ],
+      "summary": "Open-source (MIT) terminal agent that ships free models: OpenCode's own free-tier models carry no input price, and you can connect any other provider you already pay for.",
+      "tags": [
+        "cli",
+        "open-source",
+        "free-models"
+      ],
+      "pages": [
+        "https://raw.githubusercontent.com/sst/opencode/dev/LICENSE",
+        "https://opencode.ai/docs/models/"
+      ],
+      "claim": [
+        "free means an opencode or opencode-go model with no input price"
+      ],
+      "facts": {
+        "free_kind": {
+          "value": "open_source",
+          "source_url": "https://raw.githubusercontent.com/sst/opencode/dev/LICENSE",
+          "phrases": [
+            "mit license"
+          ],
+          "method": "doc"
+        },
+        "free_what": {
+          "value": "Open source (MIT) agent with free models: \"Free means an opencode or opencode-go model with no input price\"",
+          "source_url": "https://opencode.ai/docs/models/",
+          "phrases": [
+            "free means an opencode or opencode-go model with no input price"
+          ],
+          "method": "doc"
+        },
+        "free_limit": {
+          "value": "Free models have no input price; paid Console models are charged per request from prepaid credits",
+          "source_url": "https://opencode.ai/docs/zen/",
+          "phrases": [
+            "you are charged per request"
+          ],
+          "method": "doc"
+        },
+        "auth": {
+          "value": "account",
+          "source_url": "https://opencode.ai/docs/zen/",
+          "phrases": [
+            "sign in to the console"
+          ],
+          "method": "doc"
+        },
+        "models": {
+          "value": "Free OpenCode models plus any provider you connect",
+          "source_url": "https://opencode.ai/docs/models/",
+          "phrases": [
+            "free models"
+          ],
+          "method": "doc"
+        },
+        "surfaces": {
+          "value": "CLI / TUI",
+          "source_url": "https://opencode.ai/docs/models/",
+          "phrases": [
+            "choose a model for the current session"
+          ],
+          "method": "doc"
+        },
+        "license": {
+          "value": "MIT",
+          "source_url": "https://raw.githubusercontent.com/sst/opencode/dev/LICENSE",
+          "phrases": [
+            "mit license"
+          ],
+          "method": "doc"
+        }
+      }
+    },
+    {
+      "name": "Aider",
+      "slug": "aider",
+      "url": "https://aider.chat/",
+      "category": [
+        "cli"
+      ],
+      "summary": "Open-source (Apache-2.0) AI pair-programming CLI. The tool is free; you bring the model — a provider API key or a local model.",
+      "tags": [
+        "cli",
+        "open-source",
+        "pair-programming"
+      ],
+      "pages": [
+        "https://raw.githubusercontent.com/Aider-AI/aider/main/LICENSE.txt",
+        "https://raw.githubusercontent.com/Aider-AI/aider/main/README.md"
+      ],
+      "claim": [
+        "apache license",
+        "version 2.0"
+      ],
+      "facts": {
+        "free_kind": {
+          "value": "open_source",
+          "source_url": "https://raw.githubusercontent.com/Aider-AI/aider/main/LICENSE.txt",
+          "phrases": [
+            "apache license",
+            "version 2.0"
+          ],
+          "method": "doc"
+        },
+        "free_what": {
+          "value": "Open source (Apache-2.0); install with pip and use it free",
+          "source_url": "https://raw.githubusercontent.com/Aider-AI/aider/main/README.md",
+          "phrases": [
+            "python -m pip install aider-install"
+          ],
+          "method": "doc"
+        },
+        "free_limit": {
+          "value": "No licence fee and no included model quota — you pay only your model provider (or run a local model)",
+          "source_url": "https://raw.githubusercontent.com/Aider-AI/aider/main/README.md",
+          "phrases": [
+            "api-key"
+          ],
+          "method": "doc"
+        },
+        "auth": {
+          "value": "api_key",
+          "source_url": "https://raw.githubusercontent.com/Aider-AI/aider/main/README.md",
+          "phrases": [
+            "--api-key deepseek"
+          ],
+          "method": "doc"
+        },
+        "models": {
+          "value": "Almost any LLM, including local models",
+          "source_url": "https://raw.githubusercontent.com/Aider-AI/aider/main/README.md",
+          "phrases": [
+            "can connect to almost any llm, including local models"
+          ],
+          "method": "doc"
+        },
+        "surfaces": {
+          "value": "CLI",
+          "source_url": "https://raw.githubusercontent.com/Aider-AI/aider/main/README.md",
+          "phrases": [
+            "python -m pip install aider-install"
+          ],
+          "method": "doc"
+        },
+        "license": {
+          "value": "Apache-2.0",
+          "source_url": "https://raw.githubusercontent.com/Aider-AI/aider/main/LICENSE.txt",
+          "phrases": [
+            "apache license",
+            "version 2.0"
+          ],
+          "method": "doc"
+        }
+      }
+    },
+    {
+      "name": "Goose",
+      "slug": "goose",
+      "url": "https://github.com/block/goose",
+      "category": [
+        "cli"
+      ],
+      "summary": "Block's open-source (Apache-2.0) coding agent with a desktop app and CLI. Free to install; connect OpenAI, Gemini, OpenRouter, Bedrock or a local model.",
+      "tags": [
+        "cli",
+        "desktop",
+        "open-source"
+      ],
+      "pages": [
+        "https://raw.githubusercontent.com/block/goose/main/LICENSE",
+        "https://raw.githubusercontent.com/block/goose/main/README.md"
+      ],
+      "claim": [
+        "apache license",
+        "version 2.0"
+      ],
+      "facts": {
+        "free_kind": {
+          "value": "open_source",
+          "source_url": "https://raw.githubusercontent.com/block/goose/main/LICENSE",
+          "phrases": [
+            "apache license",
+            "version 2.0"
+          ],
+          "method": "doc"
+        },
+        "free_what": {
+          "value": "Open source (Apache-2.0) agent with a native desktop app and CLI",
+          "source_url": "https://raw.githubusercontent.com/block/goose/main/README.md",
+          "phrases": [
+            "use the native desktop app on macos, linux, or windows, or work from the terminal with the cli"
+          ],
+          "method": "doc"
+        },
+        "free_limit": {
+          "value": "No licence fee; connect a hosted provider or load local models directly inside goose",
+          "source_url": "https://raw.githubusercontent.com/block/goose/main/README.md",
+          "phrases": [
+            "load local models directly inside goose"
+          ],
+          "method": "doc"
+        },
+        "auth": {
+          "value": "api_key",
+          "source_url": "https://raw.githubusercontent.com/block/goose/main/README.md",
+          "phrases": [
+            "over 85 providers"
+          ],
+          "method": "doc"
+        },
+        "models": {
+          "value": "Over 85 providers including Anthropic, OpenAI, Gemini, OpenRouter and Amazon Bedrock",
+          "source_url": "https://raw.githubusercontent.com/block/goose/main/README.md",
+          "phrases": [
+            "including anthropic, openai, gemini, openrouter, and amazon bedrock"
+          ],
+          "method": "doc"
+        },
+        "surfaces": {
+          "value": "Desktop app (macOS, Linux, Windows), CLI",
+          "source_url": "https://raw.githubusercontent.com/block/goose/main/README.md",
+          "phrases": [
+            "download the desktop app"
+          ],
+          "method": "doc"
+        },
+        "license": {
+          "value": "Apache-2.0",
+          "source_url": "https://raw.githubusercontent.com/block/goose/main/LICENSE",
+          "phrases": [
+            "apache license",
+            "version 2.0"
+          ],
+          "method": "doc"
+        }
+      }
+    },
+    {
+      "name": "Crush",
+      "slug": "crush",
+      "url": "https://charm.land/crush",
+      "category": [
+        "cli"
+      ],
+      "summary": "Charm's terminal coding agent: free to use, source-available under the Functional Source License (FSL-1.1-MIT) rather than an OSI open-source licence.",
+      "tags": [
+        "cli",
+        "fair-source"
+      ],
+      "pages": [
+        "https://raw.githubusercontent.com/charmbracelet/crush/main/LICENSE.md",
+        "https://raw.githubusercontent.com/charmbracelet/crush/main/README.md"
+      ],
+      "claim": [
+        "functional source license, version 1.1, mit future license"
+      ],
+      "facts": {
+        "free_kind": {
+          "value": "fair_source",
+          "source_url": "https://raw.githubusercontent.com/charmbracelet/crush/main/LICENSE.md",
+          "phrases": [
+            "functional source license, version 1.1, mit future license"
+          ],
+          "method": "doc"
+        },
+        "free_what": {
+          "value": "Free terminal agent; source is under the Functional Source License (FSL-1.1-MIT)",
+          "source_url": "https://raw.githubusercontent.com/charmbracelet/crush/main/LICENSE.md",
+          "phrases": [
+            "functional source license, version 1.1, mit future license"
+          ],
+          "method": "doc"
+        },
+        "free_limit": {
+          "value": "No licence fee; you supply the model provider",
+          "source_url": "https://raw.githubusercontent.com/charmbracelet/crush/main/README.md",
+          "phrases": [
+            "go install github.com/charmbracelet/crush@latest"
+          ],
+          "method": "doc"
+        },
+        "auth": {
+          "value": "api_key",
+          "source_url": "https://raw.githubusercontent.com/charmbracelet/crush/main/README.md",
+          "phrases": [
+            "a provider api key"
+          ],
+          "method": "doc"
+        },
+        "models": {
+          "value": "A wide range of LLMs, or your own via OpenAI- or Anthropic-compatible APIs",
+          "source_url": "https://raw.githubusercontent.com/charmbracelet/crush/main/README.md",
+          "phrases": [
+            "choose from a wide range of llms"
+          ],
+          "method": "doc"
+        },
+        "surfaces": {
+          "value": "CLI (macOS, Linux, Windows, Android, BSDs)",
+          "source_url": "https://raw.githubusercontent.com/charmbracelet/crush/main/README.md",
+          "phrases": [
+            "first-class support in every terminal on macos, linux, windows"
+          ],
+          "method": "doc"
+        },
+        "license": {
+          "value": "FSL-1.1-MIT",
+          "source_url": "https://raw.githubusercontent.com/charmbracelet/crush/main/LICENSE.md",
+          "phrases": [
+            "fsl-1.1-mit"
+          ],
+          "method": "doc"
+        }
+      }
+    },
+    {
+      "name": "Mistral Vibe",
+      "slug": "mistral-vibe",
+      "url": "https://mistral.ai/products/vibe/",
+      "category": [
+        "cli"
+      ],
+      "summary": "Mistral's terminal coding agent: the CLI is Apache-2.0 open source and Mistral's Free plan includes limited coding sessions across web, CLI and mobile.",
+      "tags": [
+        "cli",
+        "free-tier",
+        "mistral"
+      ],
+      "pages": [
+        "https://mistral.ai/pricing/",
+        "https://raw.githubusercontent.com/mistralai/mistral-vibe/main/LICENSE"
+      ],
+      "claim": [
+        "limited coding sessions"
+      ],
+      "facts": {
+        "free_kind": {
+          "value": "free_tier",
+          "source_url": "https://mistral.ai/pricing/",
+          "phrases": [
+            "limited coding sessions"
+          ],
+          "method": "doc"
+        },
+        "free_what": {
+          "value": "Free plan with limited messages, limited web searches and limited coding sessions; the Vibe CLI is Apache-2.0",
+          "source_url": "https://mistral.ai/pricing/",
+          "phrases": [
+            "limited coding sessions"
+          ],
+          "method": "doc"
+        },
+        "free_limit": {
+          "value": "Limited coding sessions on the Free plan (Free includes no API usage)",
+          "source_url": "https://mistral.ai/pricing/",
+          "phrases": [
+            "limited coding sessions"
+          ],
+          "method": "doc"
+        },
+        "auth": {
+          "value": "account",
+          "source_url": "https://mistral.ai/pricing/",
+          "phrases": [
+            "limited messages and web searches"
+          ],
+          "method": "doc"
+        },
+        "surfaces": {
+          "value": "Web, CLI, mobile",
+          "source_url": "https://mistral.ai/pricing/",
+          "phrases": [
+            "vibe cli"
+          ],
+          "method": "doc"
+        },
+        "license": {
+          "value": "Apache-2.0 (CLI)",
+          "source_url": "https://raw.githubusercontent.com/mistralai/mistral-vibe/main/LICENSE",
+          "phrases": [
+            "apache license",
+            "version 2.0"
+          ],
+          "method": "doc"
+        }
+      }
+    },
+    {
+      "name": "iFlow CLI",
+      "slug": "iflow-cli",
+      "url": "https://github.com/iflow-ai/iflow-cli",
+      "category": [
+        "cli"
+      ],
+      "summary": "Free terminal coding agent that connects to the iFlow open platform for free models (Kimi K2, Qwen3 Coder, DeepSeek v3 and more).",
+      "tags": [
+        "cli",
+        "free-tier",
+        "free-models"
+      ],
+      "pages": [
+        "https://raw.githubusercontent.com/iflow-ai/iflow-cli/main/README.md"
+      ],
+      "claim": [
+        "free ai models"
+      ],
+      "facts": {
+        "free_kind": {
+          "value": "free_tier",
+          "source_url": "https://raw.githubusercontent.com/iflow-ai/iflow-cli/main/README.md",
+          "phrases": [
+            "free ai models"
+          ],
+          "method": "doc"
+        },
+        "free_what": {
+          "value": "Free AI models through the iFlow open platform, including Kimi K2, Qwen3 Coder and DeepSeek v3",
+          "source_url": "https://raw.githubusercontent.com/iflow-ai/iflow-cli/main/README.md",
+          "phrases": [
+            "free ai models",
+            "kimi k2, qwen3 coder, deepseek v3"
+          ],
+          "method": "doc"
+        },
+        "free_limit": {
+          "value": "Free model access after signing in with an iFlow account; no published request cap",
+          "source_url": "https://raw.githubusercontent.com/iflow-ai/iflow-cli/main/README.md",
+          "phrases": [
+            "after completing authentication, you can use it for free"
+          ],
+          "method": "doc"
+        },
+        "auth": {
+          "value": "account",
+          "source_url": "https://raw.githubusercontent.com/iflow-ai/iflow-cli/main/README.md",
+          "phrases": [
+            "after completing authentication, you can use it for free"
+          ],
+          "method": "doc"
+        },
+        "models": {
+          "value": "Kimi K2, Qwen3 Coder, DeepSeek v3 and more",
+          "source_url": "https://raw.githubusercontent.com/iflow-ai/iflow-cli/main/README.md",
+          "phrases": [
+            "kimi k2, qwen3 coder, deepseek v3"
+          ],
+          "method": "doc"
+        },
+        "surfaces": {
+          "value": "CLI",
+          "source_url": "https://raw.githubusercontent.com/iflow-ai/iflow-cli/main/README.md",
+          "phrases": [
+            "iflow cli"
+          ],
+          "method": "doc"
+        }
+      }
+    },
+    {
+      "name": "Kilo Code",
+      "slug": "kilo-code",
+      "url": "https://kilocode.ai/",
+      "category": [
+        "cli",
+        "ide"
+      ],
+      "summary": "Open-source (MIT) agent for VS Code, JetBrains and the CLI. Free for individuals: route to free or local models, bring your own provider keys, or top up Kilo credits.",
+      "tags": [
+        "cli",
+        "ide",
+        "open-source",
+        "free-models"
+      ],
+      "pages": [
+        "https://raw.githubusercontent.com/Kilo-Org/kilocode/main/LICENSE",
+        "https://kilocode.ai/pricing"
+      ],
+      "claim": [
+        "start free as an individual"
+      ],
+      "facts": {
+        "free_kind": {
+          "value": "open_source",
+          "source_url": "https://raw.githubusercontent.com/Kilo-Org/kilocode/main/LICENSE",
+          "phrases": [
+            "mit license"
+          ],
+          "method": "doc"
+        },
+        "free_what": {
+          "value": "Open source (MIT) extension for VS Code, JetBrains and CLI — \"Start free as an individual\"",
+          "source_url": "https://kilocode.ai/pricing",
+          "phrases": [
+            "start free as an individual"
+          ],
+          "method": "doc"
+        },
+        "free_limit": {
+          "value": "Individual use is free; model usage is billed separately unless you route to free or local models",
+          "source_url": "https://kilocode.ai/pricing",
+          "phrases": [
+            "usage is billed separately"
+          ],
+          "method": "doc"
+        },
+        "auth": {
+          "value": "api_key",
+          "source_url": "https://kilocode.ai/pricing",
+          "phrases": [
+            "bring your own provider keys"
+          ],
+          "method": "doc"
+        },
+        "models": {
+          "value": "Free or local models, Kilo Gateway pay-as-you-go, or your own provider keys",
+          "source_url": "https://kilocode.ai/pricing",
+          "phrases": [
+            "use free or local models"
+          ],
+          "method": "doc"
+        },
+        "surfaces": {
+          "value": "VS Code, JetBrains, CLI",
+          "source_url": "https://kilocode.ai/pricing",
+          "phrases": [
+            "vs code, jetbrains & cli extensions"
+          ],
+          "method": "doc"
+        },
+        "license": {
+          "value": "MIT",
+          "source_url": "https://raw.githubusercontent.com/Kilo-Org/kilocode/main/LICENSE",
+          "phrases": [
+            "mit license"
+          ],
+          "method": "doc"
+        }
+      }
+    },
+    {
+      "name": "Cline",
+      "slug": "cline",
+      "url": "https://cline.bot/",
+      "category": [
+        "ide",
+        "cli"
+      ],
+      "summary": "Apache-2.0 coding agent. The hosted Cline account closes new sign-ups on Dec 16, 2026, but the extension stays free and now runs local models with no account or API key required.",
+      "tags": [
+        "ide",
+        "open-source",
+        "local-models"
+      ],
+      "pages": [
+        "https://cline.bot/pricing",
+        "https://raw.githubusercontent.com/cline/cline/main/LICENSE"
+      ],
+      "claim": [
+        "cline is apache 2.0 licensed"
+      ],
+      "facts": {
+        "free_kind": {
+          "value": "open_source",
+          "source_url": "https://cline.bot/pricing",
+          "phrases": [
+            "cline is apache 2.0 licensed"
+          ],
+          "method": "doc"
+        },
+        "free_what": {
+          "value": "Open source (Apache-2.0) agent; the hosted Cline provider closed new account sign-ups on Dec 16, 2026",
+          "source_url": "https://cline.bot/pricing",
+          "phrases": [
+            "new account sign ups are closed"
+          ],
+          "method": "doc"
+        },
+        "free_limit": {
+          "value": "Free with a local model — \"no account or API key required\"; Cline credits stop on Jan 15, 2027",
+          "source_url": "https://cline.bot/pricing",
+          "phrases": [
+            "with no account or api key required"
+          ],
+          "method": "doc"
+        },
+        "auth": {
+          "value": "local",
+          "source_url": "https://cline.bot/pricing",
+          "phrases": [
+            "with no account or api key required"
+          ],
+          "method": "doc"
+        },
+        "models": {
+          "value": "Local open models (one-click setup) or any provider key you bring",
+          "source_url": "https://cline.bot/pricing",
+          "phrases": [
+            "recommends open models"
+          ],
+          "method": "doc"
+        },
+        "surfaces": {
+          "value": "VS Code, JetBrains, CLI",
+          "source_url": "https://cline.bot/pricing",
+          "phrases": [
+            "the source code and documentation remain available on github"
+          ],
+          "method": "doc"
+        },
+        "license": {
+          "value": "Apache-2.0",
+          "source_url": "https://raw.githubusercontent.com/cline/cline/main/LICENSE",
+          "phrases": [
+            "apache license",
+            "version 2.0"
+          ],
+          "method": "doc"
+        }
+      }
+    },
+    {
+      "name": "OpenHands Agent Canvas",
+      "slug": "openhands-agent-canvas",
+      "url": "https://github.com/All-Hands-AI/OpenHands",
+      "category": [
+        "self-hosted",
+        "cli"
+      ],
+      "summary": "MIT-licensed self-hosted control centre for coding agents: run OpenHands, Claude Code, Codex, Gemini, OpenCode or any ACP agent locally, on VMs or in your own cloud.",
+      "tags": [
+        "self-hosted",
+        "open-source",
+        "docker"
+      ],
+      "pages": [
+        "https://raw.githubusercontent.com/All-Hands-AI/OpenHands/main/LICENSE",
+        "https://raw.githubusercontent.com/All-Hands-AI/OpenHands/main/README.md"
+      ],
+      "claim": [
+        "the self-hosted developer control center for coding agents and automations"
+      ],
+      "facts": {
+        "free_kind": {
+          "value": "open_source",
+          "source_url": "https://raw.githubusercontent.com/All-Hands-AI/OpenHands/main/LICENSE",
+          "phrases": [
+            "the mit license (mit)"
+          ],
+          "method": "doc"
+        },
+        "free_what": {
+          "value": "MIT-licensed, self-hosted: \"The self-hosted developer control center for coding agents and automations\"",
+          "source_url": "https://raw.githubusercontent.com/All-Hands-AI/OpenHands/main/README.md",
+          "phrases": [
+            "the self-hosted developer control center for coding agents and automations"
+          ],
+          "method": "doc"
+        },
+        "free_limit": {
+          "value": "Free to self-host; model usage is billed by whichever model provider you point it at",
+          "source_url": "https://raw.githubusercontent.com/All-Hands-AI/OpenHands/main/README.md",
+          "phrases": [
+            "it runs locally on your machine by default"
+          ],
+          "method": "doc"
+        },
+        "auth": {
+          "value": "local",
+          "source_url": "https://raw.githubusercontent.com/All-Hands-AI/OpenHands/main/README.md",
+          "phrases": [
+            "it runs locally on your machine by default"
+          ],
+          "method": "doc"
+        },
+        "models": {
+          "value": "Any ACP-compatible agent and the model providers you configure",
+          "source_url": "https://raw.githubusercontent.com/All-Hands-AI/OpenHands/main/README.md",
+          "phrases": [
+            "run openhands, claude code, codex, gemini, pi, opencode, or any acp-compatible agent"
+          ],
+          "method": "doc"
+        },
+        "surfaces": {
+          "value": "Web UI (self-hosted), Docker, CLI",
+          "source_url": "https://raw.githubusercontent.com/All-Hands-AI/OpenHands/main/README.md",
+          "phrases": [
+            "running agents in docker containers"
+          ],
+          "method": "doc"
+        },
+        "license": {
+          "value": "MIT",
+          "source_url": "https://raw.githubusercontent.com/All-Hands-AI/OpenHands/main/LICENSE",
+          "phrases": [
+            "the mit license (mit)"
+          ],
+          "method": "doc"
+        }
+      }
+    },
+    {
+      "name": "Tabby",
+      "slug": "tabby",
+      "url": "https://tabby.tabbyml.com/",
+      "category": [
+        "self-hosted",
+        "ide"
+      ],
+      "summary": "Self-hosted AI coding assistant you run on your own hardware. Apache-2.0 outside the ee/ directory, so the core completion server is free to self-host.",
+      "tags": [
+        "self-hosted",
+        "open-source",
+        "code-completion"
+      ],
+      "pages": [
+        "https://raw.githubusercontent.com/TabbyML/tabby/main/LICENSE",
+        "https://raw.githubusercontent.com/TabbyML/tabby/main/README.md"
+      ],
+      "claim": [
+        "available under the \"apache 2.0\" license"
+      ],
+      "facts": {
+        "free_kind": {
+          "value": "open_source",
+          "source_url": "https://raw.githubusercontent.com/TabbyML/tabby/main/LICENSE",
+          "phrases": [
+            "available under the \"apache 2.0\" license"
+          ],
+          "method": "doc"
+        },
+        "free_what": {
+          "value": "Apache-2.0 outside the ee/ directory: the self-hosted completion server is free to run",
+          "source_url": "https://raw.githubusercontent.com/TabbyML/tabby/main/LICENSE",
+          "phrases": [
+            "available under the \"apache 2.0\" license"
+          ],
+          "method": "doc"
+        },
+        "free_limit": {
+          "value": "Self-hosted with your own hardware; the enterprise ee/ directory is licensed separately",
+          "source_url": "https://raw.githubusercontent.com/TabbyML/tabby/main/LICENSE",
+          "phrases": [
+            "licensed under the license defined in \"ee/license\""
+          ],
+          "method": "doc"
+        },
+        "auth": {
+          "value": "local",
+          "source_url": "https://raw.githubusercontent.com/TabbyML/tabby/main/README.md",
+          "phrases": [
+            "self-hosted"
+          ],
+          "method": "doc"
+        },
+        "models": {
+          "value": "Self-hosted models from the Tabby registry (CodeGemma, CodeQwen and more)",
+          "source_url": "https://raw.githubusercontent.com/TabbyML/tabby/main/README.md",
+          "phrases": [
+            "codegemma and codeqwen model series"
+          ],
+          "method": "doc"
+        },
+        "surfaces": {
+          "value": "Self-hosted server with IDE and CLI clients",
+          "source_url": "https://tabby.tabbyml.com/",
+          "phrases": [
+            "tabby"
+          ],
+          "method": "doc"
+        },
+        "license": {
+          "value": "Apache-2.0 (outside ee/)",
+          "source_url": "https://raw.githubusercontent.com/TabbyML/tabby/main/LICENSE",
+          "phrases": [
+            "available under the \"apache 2.0\" license"
+          ],
+          "method": "doc"
+        }
+      }
+    },
+    {
+      "name": "Void",
+      "slug": "void",
+      "url": "https://voideditor.com/",
+      "category": [
+        "ide"
+      ],
+      "summary": "MIT-licensed AI IDE that lets you bring any model or host locally — a free, open-source editor with agents and review bots.",
+      "tags": [
+        "ide",
+        "open-source",
+        "local-models"
+      ],
+      "pages": [
+        "https://raw.githubusercontent.com/voideditor/void/main/LICENSE",
+        "https://raw.githubusercontent.com/voideditor/void/main/README.md"
+      ],
+      "claim": [
+        "void is the open source ai ide"
+      ],
+      "facts": {
+        "free_kind": {
+          "value": "open_source",
+          "source_url": "https://raw.githubusercontent.com/voideditor/void/main/LICENSE",
+          "phrases": [
+            "mit license"
+          ],
+          "method": "doc"
+        },
+        "free_what": {
+          "value": "MIT-licensed AI IDE — \"Void is the open source AI IDE\"",
+          "source_url": "https://raw.githubusercontent.com/voideditor/void/main/README.md",
+          "phrases": [
+            "void is the open source ai ide"
+          ],
+          "method": "doc"
+        },
+        "free_limit": {
+          "value": "Free editor; \"bring any model or host locally\"",
+          "source_url": "https://raw.githubusercontent.com/voideditor/void/main/README.md",
+          "phrases": [
+            "bring any model or host locally"
+          ],
+          "method": "doc"
+        },
+        "auth": {
+          "value": "local",
+          "source_url": "https://raw.githubusercontent.com/voideditor/void/main/README.md",
+          "phrases": [
+            "bring any model or host locally"
+          ],
+          "method": "doc"
+        },
+        "models": {
+          "value": "Any model, or a local host",
+          "source_url": "https://raw.githubusercontent.com/voideditor/void/main/README.md",
+          "phrases": [
+            "bring any model or host locally"
+          ],
+          "method": "doc"
+        },
+        "surfaces": {
+          "value": "Desktop IDE",
+          "source_url": "https://voideditor.com/",
+          "phrases": [
+            "download"
+          ],
+          "method": "doc"
+        },
+        "license": {
+          "value": "MIT",
+          "source_url": "https://raw.githubusercontent.com/voideditor/void/main/LICENSE",
+          "phrases": [
+            "mit license"
+          ],
+          "method": "doc"
+        }
+      }
+    },
+    {
+      "name": "Freebuff",
+      "slug": "freebuff",
+      "url": "https://freebuff.com/",
+      "category": [
+        "cli",
+        "web"
+      ],
+      "summary": "Codebuff's ad-funded agent: free unlimited usage of hosted coding models with no credit card or API key, across desktop, CLI, browser and mobile.",
+      "tags": [
+        "cli",
+        "desktop",
+        "free-tier",
+        "ad-funded"
+      ],
+      "pages": [
+        "https://raw.githubusercontent.com/CodebuffAI/freebuff/main/README.md",
+        "https://raw.githubusercontent.com/CodebuffAI/freebuff/main/LICENSE"
+      ],
+      "claim": [
+        "free unlimited usage of powerful coding models funded by ads"
+      ],
+      "facts": {
+        "free_kind": {
+          "value": "free_tier",
+          "source_url": "https://raw.githubusercontent.com/CodebuffAI/freebuff/main/README.md",
+          "phrases": [
+            "free unlimited usage of powerful coding models funded by ads"
+          ],
+          "method": "doc"
+        },
+        "free_what": {
+          "value": "Ad-funded free tier: \"Free unlimited usage of powerful coding models funded by ads — no credit card or API key required\"",
+          "source_url": "https://raw.githubusercontent.com/CodebuffAI/freebuff/main/README.md",
+          "phrases": [
+            "free unlimited usage of powerful coding models funded by ads"
+          ],
+          "method": "doc"
+        },
+        "free_limit": {
+          "value": "Unlimited agent usage on the included models, paid for by ads; no credit card or API key",
+          "source_url": "https://raw.githubusercontent.com/CodebuffAI/freebuff/main/README.md",
+          "phrases": [
+            "no credit card or api key required"
+          ],
+          "method": "doc"
+        },
+        "auth": {
+          "value": "account",
+          "source_url": "https://raw.githubusercontent.com/CodebuffAI/freebuff/main/README.md",
+          "phrases": [
+            "no credit card or api key required"
+          ],
+          "method": "doc"
+        },
+        "models": {
+          "value": "Hosted coding models including DeepSeek V4.1 Flash",
+          "source_url": "https://raw.githubusercontent.com/CodebuffAI/freebuff/main/README.md",
+          "phrases": [
+            "deepseek v4.1 flash"
+          ],
+          "method": "doc"
+        },
+        "surfaces": {
+          "value": "Desktop, CLI, browser workspace, iOS and Android",
+          "source_url": "https://raw.githubusercontent.com/CodebuffAI/freebuff/main/README.md",
+          "phrases": [
+            "desktop (macos, windows, linux), terminal cli, browser workspace, ios & android"
+          ],
+          "method": "doc"
+        },
+        "license": {
+          "value": "Apache-2.0",
+          "source_url": "https://raw.githubusercontent.com/CodebuffAI/freebuff/main/LICENSE",
+          "phrases": [
+            "apache license",
+            "version 2.0"
+          ],
+          "method": "doc"
+        }
+      }
+    },
+    {
+      "name": "Janus",
+      "slug": "janus",
+      "url": "https://github.com/janus-sh/Janus",
+      "category": [
+        "cli"
+      ],
+      "summary": "MIT-licensed terminal agent that routes every request to the smartest free model answering today, using free keys you add (OpenRouter, Google Gemini, Groq).",
+      "tags": [
+        "cli",
+        "open-source",
+        "free-models"
+      ],
+      "pages": [
+        "https://raw.githubusercontent.com/janus-sh/Janus/main/README.md",
+        "https://raw.githubusercontent.com/janus-sh/Janus/main/LICENSE"
+      ],
+      "claim": [
+        "a free coding agent in your terminal"
+      ],
+      "facts": {
+        "free_kind": {
+          "value": "open_source",
+          "source_url": "https://raw.githubusercontent.com/janus-sh/Janus/main/LICENSE",
+          "phrases": [
+            "mit license"
+          ],
+          "method": "doc"
+        },
+        "free_what": {
+          "value": "\"A free coding agent in your terminal\" — every request goes to a free model, and you pay nothing",
+          "source_url": "https://raw.githubusercontent.com/janus-sh/Janus/main/README.md",
+          "phrases": [
+            "a free coding agent in your terminal"
+          ],
+          "method": "doc"
+        },
+        "free_limit": {
+          "value": "Bounded by your free keys: OpenRouter about a dozen free models with 50 requests a day, Google Gemini free tier, Groq free plan",
+          "source_url": "https://raw.githubusercontent.com/janus-sh/Janus/main/README.md",
+          "phrases": [
+            "about a dozen free models; 50 requests a day"
+          ],
+          "method": "doc"
+        },
+        "auth": {
+          "value": "api_key",
+          "source_url": "https://raw.githubusercontent.com/janus-sh/Janus/main/README.md",
+          "phrases": [
+            "janus asks for at least one free key"
+          ],
+          "method": "doc"
+        },
+        "models": {
+          "value": "Whichever free model is answering — OpenRouter, Google Gemini, Groq",
+          "source_url": "https://raw.githubusercontent.com/janus-sh/Janus/main/README.md",
+          "phrases": [
+            "the smartest free model that is answering today"
+          ],
+          "method": "doc"
+        },
+        "surfaces": {
+          "value": "CLI (Node.js 22.19+)",
+          "source_url": "https://raw.githubusercontent.com/janus-sh/Janus/main/README.md",
+          "phrases": [
+            "npm install -g @janus-sh/janus"
+          ],
+          "method": "doc"
+        },
+        "license": {
+          "value": "MIT",
+          "source_url": "https://raw.githubusercontent.com/janus-sh/Janus/main/LICENSE",
+          "phrases": [
+            "mit license"
+          ],
+          "method": "doc"
+        }
+      }
+    },
+    {
+      "name": "GitHub Copilot Free",
+      "slug": "github-copilot-free",
+      "url": "https://github.com/features/copilot",
+      "category": [
+        "ide",
+        "cli"
+      ],
+      "summary": "Copilot's free plan for individual developers: 2,000 code completions a month, entry-level models, limited chat and agent usage, and the Copilot CLI and agent mode are supported.",
+      "tags": [
+        "ide",
+        "free-tier",
+        "github",
+        "cli"
+      ],
+      "pages": [
+        "https://docs.github.com/en/copilot/about-github-copilot/plans-for-github-copilot",
+        "https://github.com/features/copilot/plans"
+      ],
+      "claim": [
+        "2,000 completions per month",
+        "limited chat and agent usage"
+      ],
+      "facts": {
+        "free_kind": {
+          "value": "free_tier",
+          "source_url": "https://github.com/features/copilot/plans",
+          "phrases": [
+            "free for getting started with github copilot"
+          ],
+          "method": "doc"
+        },
+        "free_what": {
+          "value": "Copilot Free: 2,000 completions a month and limited chat and agent usage",
+          "source_url": "https://github.com/features/copilot/plans",
+          "phrases": [
+            "2,000 completions per month"
+          ],
+          "method": "doc"
+        },
+        "free_limit": {
+          "value": "2,000 completions per month; chat, agent mode and Copilot CLI draw on \"limited chat and agent usage\"",
+          "source_url": "https://github.com/features/copilot/plans",
+          "phrases": [
+            "limited chat and agent usage"
+          ],
+          "method": "doc"
+        },
+        "auth": {
+          "value": "account",
+          "source_url": "https://github.com/features/copilot/plans",
+          "phrases": [
+            "no credit card required"
+          ],
+          "method": "doc"
+        },
+        "models": {
+          "value": "Entry-level models — Claude Haiku 4.5, GPT-5 mini and more",
+          "source_url": "https://github.com/features/copilot/plans",
+          "phrases": [
+            "access to haiku 4.5, gpt-5 mini, and more"
+          ],
+          "method": "doc"
+        },
+        "surfaces": {
+          "value": "IDE, terminal (Copilot CLI), GitHub Mobile, cloud",
+          "source_url": "https://github.com/features/copilot/plans",
+          "phrases": [
+            "free plan supports cli and agent mode"
+          ],
+          "method": "doc"
+        }
+      }
+    },
+    {
+      "name": "JetBrains AI Free",
+      "slug": "jetbrains-ai-free",
+      "url": "https://www.jetbrains.com/ai/",
+      "category": [
+        "ide"
+      ],
+      "summary": "JetBrains' AI Free licence for the paid IDEs: 3 AI credits every 30 days plus unlimited AI completion in the IDE.",
+      "tags": [
+        "ide",
+        "free-tier",
+        "jetbrains"
+      ],
+      "pages": [
+        "https://www.jetbrains.com/help/ai-assistant/licensing-and-subscriptions.html"
+      ],
+      "claim": [
+        "ai free free 3 ai credits per 30-days"
+      ],
+      "facts": {
+        "free_kind": {
+          "value": "free_tier",
+          "source_url": "https://www.jetbrains.com/help/ai-assistant/licensing-and-subscriptions.html",
+          "phrases": [
+            "ai free free 3 ai credits per 30-days"
+          ],
+          "method": "doc"
+        },
+        "free_what": {
+          "value": "AI Free licence: 3 AI credits every 30 days, plus JetBrains AI features in the IDE",
+          "source_url": "https://www.jetbrains.com/help/ai-assistant/licensing-and-subscriptions.html",
+          "phrases": [
+            "ai free free 3 ai credits per 30-days"
+          ],
+          "method": "doc"
+        },
+        "free_limit": {
+          "value": "3 AI credits per 30 days (1 credit = $1 of cloud model use); AI Trial adds 10 credits once",
+          "source_url": "https://www.jetbrains.com/help/ai-assistant/licensing-and-subscriptions.html",
+          "phrases": [
+            "ai trial free 10 ai credits per trial period"
+          ],
+          "method": "doc"
+        },
+        "auth": {
+          "value": "account",
+          "source_url": "https://www.jetbrains.com/help/ai-assistant/licensing-and-subscriptions.html",
+          "phrases": [
+            "ai free free 3 ai credits per 30-days"
+          ],
+          "method": "doc"
+        },
+        "models": {
+          "value": "JetBrains-hosted cloud models paid by credit; ACP agents need no JetBrains AI subscription",
+          "source_url": "https://www.jetbrains.com/help/ai-assistant/licensing-and-subscriptions.html",
+          "phrases": [
+            "using acp agents does not require a jetbrains ai subscription"
+          ],
+          "method": "doc"
+        },
+        "surfaces": {
+          "value": "JetBrains IDEs",
+          "source_url": "https://www.jetbrains.com/help/ai-assistant/licensing-and-subscriptions.html",
+          "phrases": [
+            "ai-powered features in jetbrains products"
+          ],
+          "method": "doc"
+        }
+      }
+    },
+    {
+      "name": "Kiro",
+      "slug": "kiro",
+      "url": "https://kiro.dev/",
+      "category": [
+        "ide",
+        "cli"
+      ],
+      "summary": "AWS's agentic IDE. The perpetual Kiro Free tier is $0 a month with 50 credits on Claude Sonnet 4.5, Claude Haiku 4.5 and open-weight models.",
+      "tags": [
+        "ide",
+        "free-tier",
+        "aws"
+      ],
+      "pages": [
+        "https://kiro.dev/pricing/"
+      ],
+      "claim": [
+        "kiro free $0 per month 50 credits"
+      ],
+      "facts": {
+        "free_kind": {
+          "value": "free_tier",
+          "source_url": "https://kiro.dev/pricing/",
+          "phrases": [
+            "kiro free $0 per month 50 credits"
+          ],
+          "method": "doc"
+        },
+        "free_what": {
+          "value": "Kiro Free: $0 per month with 50 credits",
+          "source_url": "https://kiro.dev/pricing/",
+          "phrases": [
+            "kiro free $0 per month 50 credits"
+          ],
+          "method": "doc"
+        },
+        "free_limit": {
+          "value": "50 credits per month",
+          "source_url": "https://kiro.dev/pricing/",
+          "phrases": [
+            "kiro free $0 per month 50 credits"
+          ],
+          "method": "doc"
+        },
+        "auth": {
+          "value": "account",
+          "source_url": "https://kiro.dev/pricing/",
+          "phrases": [
+            "sign up / upgrade"
+          ],
+          "method": "doc"
+        },
+        "models": {
+          "value": "Claude Sonnet 4.5, Claude Haiku 4.5 and open-weight models",
+          "source_url": "https://kiro.dev/pricing/",
+          "phrases": [
+            "claude sonnet 4.5 and claude haiku 4.5, plus open-weight models"
+          ],
+          "method": "doc"
+        },
+        "surfaces": {
+          "value": "IDE, CLI",
+          "source_url": "https://kiro.dev/pricing/",
+          "phrases": [
+            "download now"
+          ],
+          "method": "doc"
+        }
+      }
+    },
+    {
+      "name": "Devin Desktop (formerly Windsurf)",
+      "slug": "devin-desktop",
+      "url": "https://devin.ai/",
+      "category": [
+        "ide"
+      ],
+      "summary": "The editor formerly known as Windsurf. The Free plan is $0 with no card: a light quota to code with agents, unlimited inline edits and unlimited tab completions.",
+      "tags": [
+        "ide",
+        "free-tier",
+        "agent"
+      ],
+      "pages": [
+        "https://devin.ai/pricing"
+      ],
+      "claim": [
+        "light quota to code with agents"
+      ],
+      "facts": {
+        "free_kind": {
+          "value": "free_tier",
+          "source_url": "https://devin.ai/pricing",
+          "phrases": [
+            "free $0 · no card needed"
+          ],
+          "method": "doc"
+        },
+        "free_what": {
+          "value": "Free plan ($0, no card): a light quota to code with agents",
+          "source_url": "https://devin.ai/pricing",
+          "phrases": [
+            "light quota to code with agents"
+          ],
+          "method": "doc"
+        },
+        "free_limit": {
+          "value": "Light agent quota, limited model availability, unlimited inline edits and unlimited Tab completions",
+          "source_url": "https://devin.ai/pricing",
+          "phrases": [
+            "unlimited inline edits"
+          ],
+          "method": "doc"
+        },
+        "auth": {
+          "value": "account",
+          "source_url": "https://devin.ai/pricing",
+          "phrases": [
+            "free $0 · no card needed"
+          ],
+          "method": "doc"
+        },
+        "models": {
+          "value": "Limited model availability on Free; frontier OpenAI, Claude and Gemini models on Pro",
+          "source_url": "https://devin.ai/pricing",
+          "phrases": [
+            "limited model availability"
+          ],
+          "method": "doc"
+        },
+        "surfaces": {
+          "value": "Desktop (Devin Desktop), CLI, cloud",
+          "source_url": "https://devin.ai/pricing",
+          "phrases": [
+            "devin desktop"
+          ],
+          "method": "doc"
+        }
+      }
+    },
+    {
+      "name": "Cursor",
+      "slug": "cursor",
+      "url": "https://cursor.com/",
+      "category": [
+        "ide",
+        "cli"
+      ],
+      "summary": "Cursor's coding agent. The Free plan is $0/month with limited AI usage, limited chat requests and limited Grok Build agent requests; the paid plans are branded Grok.",
+      "tags": [
+        "ide",
+        "free-tier",
+        "agent"
+      ],
+      "pages": [
+        "https://cursor.com/pricing"
+      ],
+      "claim": [
+        "free $ 0 /month",
+        "limited ai usage"
+      ],
+      "facts": {
+        "free_kind": {
+          "value": "free_tier",
+          "source_url": "https://cursor.com/pricing",
+          "phrases": [
+            "free $ 0 /month"
+          ],
+          "method": "doc"
+        },
+        "free_what": {
+          "value": "Free plan at $0/month with limited AI usage",
+          "source_url": "https://cursor.com/pricing",
+          "phrases": [
+            "limited ai usage"
+          ],
+          "method": "doc"
+        },
+        "free_limit": {
+          "value": "Limited AI usage, limited chat requests and limited Grok Build agent requests (no number published)",
+          "source_url": "https://cursor.com/pricing",
+          "phrases": [
+            "limited chat requests"
+          ],
+          "method": "doc"
+        },
+        "auth": {
+          "value": "account",
+          "source_url": "https://cursor.com/pricing",
+          "phrases": [
+            "get started"
+          ],
+          "method": "doc"
+        },
+        "models": {
+          "value": "Included models on the plan; third-party models in Grok Build are billed separately",
+          "source_url": "https://cursor.com/pricing",
+          "phrases": [
+            "third-party models in grok build are billed separately"
+          ],
+          "method": "doc"
+        },
+        "surfaces": {
+          "value": "IDE, terminal, cloud agents",
+          "source_url": "https://cursor.com/",
+          "phrases": [
+            "cursor is your coding agent"
+          ],
+          "method": "doc"
+        }
+      }
+    },
+    {
+      "name": "Trae",
+      "slug": "trae",
+      "url": "https://www.trae.ai/",
+      "category": [
+        "ide"
+      ],
+      "summary": "ByteDance's AI IDE. The Free plan is $0: Auto mode only, with limited usage and limited autocomplete.",
+      "tags": [
+        "ide",
+        "free-tier"
+      ],
+      "pages": [
+        "https://www.trae.ai/pricing"
+      ],
+      "claim": [
+        "auto mode only",
+        "limited usage"
+      ],
+      "facts": {
+        "free_kind": {
+          "value": "free_tier",
+          "source_url": "https://www.trae.ai/pricing",
+          "phrases": [
+            "free $0 start for free"
+          ],
+          "method": "doc"
+        },
+        "free_what": {
+          "value": "Free $0 plan: Auto mode only, limited usage, limited Autocomplete",
+          "source_url": "https://www.trae.ai/pricing",
+          "phrases": [
+            "auto mode only"
+          ],
+          "method": "doc"
+        },
+        "free_limit": {
+          "value": "Auto mode only, limited usage and limited Autocomplete (no number published)",
+          "source_url": "https://www.trae.ai/pricing",
+          "phrases": [
+            "limited autocomplete"
+          ],
+          "method": "doc"
+        },
+        "auth": {
+          "value": "account",
+          "source_url": "https://www.trae.ai/pricing",
+          "phrases": [
+            "start for free"
+          ],
+          "method": "doc"
+        },
+        "models": {
+          "value": "Auto model selection only on Free",
+          "source_url": "https://www.trae.ai/pricing",
+          "phrases": [
+            "auto mode only"
+          ],
+          "method": "doc"
+        },
+        "surfaces": {
+          "value": "IDE, cloud tasks, web",
+          "source_url": "https://www.trae.ai/pricing",
+          "phrases": [
+            "start for free"
+          ],
+          "method": "doc"
+        }
+      }
+    },
+    {
+      "name": "Zed",
+      "slug": "zed",
+      "url": "https://zed.dev/",
+      "category": [
+        "ide"
+      ],
+      "summary": "The Zed editor's Personal plan is $0 forever: free, unlimited use with your own API keys or external agents such as Claude Agent and Codex CLI. Zed-hosted models are the paid part.",
+      "tags": [
+        "ide",
+        "free-tier",
+        "editor"
+      ],
+      "pages": [
+        "https://zed.dev/pricing"
+      ],
+      "claim": [
+        "personal $0 forever",
+        "free forever"
+      ],
+      "facts": {
+        "free_kind": {
+          "value": "free_tier",
+          "source_url": "https://zed.dev/pricing",
+          "phrases": [
+            "personal $0 forever"
+          ],
+          "method": "doc"
+        },
+        "free_what": {
+          "value": "Personal plan $0 forever — free forever, unlimited use with your API keys",
+          "source_url": "https://zed.dev/pricing",
+          "phrases": [
+            "free forever"
+          ],
+          "method": "doc"
+        },
+        "free_limit": {
+          "value": "Unlimited use with your own API keys or external agents; Zed-hosted models are paid",
+          "source_url": "https://zed.dev/pricing",
+          "phrases": [
+            "unlimited use with your api keys"
+          ],
+          "method": "doc"
+        },
+        "auth": {
+          "value": "api_key",
+          "source_url": "https://zed.dev/pricing",
+          "phrases": [
+            "unlimited use with your api keys"
+          ],
+          "method": "doc"
+        },
+        "models": {
+          "value": "Your own API keys, or external agents like Claude Agent and Codex CLI",
+          "source_url": "https://zed.dev/pricing",
+          "phrases": [
+            "external agents like claude agent, codex cli"
+          ],
+          "method": "doc"
+        },
+        "surfaces": {
+          "value": "Desktop editor (macOS, Linux, Windows)",
+          "source_url": "https://zed.dev/pricing",
+          "phrases": [
+            "the next-generation code editor"
+          ],
+          "method": "doc"
+        }
+      }
+    },
+    {
+      "name": "Amp",
+      "slug": "amp",
+      "url": "https://ampcode.com/",
+      "category": [
+        "cli",
+        "ide"
+      ],
+      "summary": "Sourcegraph's Amp has a Hobby Free tier: the full experience using your own ChatGPT or Claude subscription, your own provider keys, or pay-as-you-go Amp credits.",
+      "tags": [
+        "cli",
+        "free-tier",
+        "agent"
+      ],
+      "pages": [
+        "https://ampcode.com/pricing"
+      ],
+      "claim": [
+        "hobby free"
+      ],
+      "facts": {
+        "free_kind": {
+          "value": "free_tier",
+          "source_url": "https://ampcode.com/pricing",
+          "phrases": [
+            "hobby free"
+          ],
+          "method": "doc"
+        },
+        "free_what": {
+          "value": "Hobby Free: the full Amp experience with your own subscriptions, keys or Amp credits",
+          "source_url": "https://ampcode.com/pricing",
+          "phrases": [
+            "the full amp experience"
+          ],
+          "method": "doc"
+        },
+        "free_limit": {
+          "value": "No Amp fee when you use your ChatGPT/Claude subscription or your own keys; Amp-hosted usage is pay-as-you-go credits",
+          "source_url": "https://ampcode.com/pricing",
+          "phrases": [
+            "use your chatgpt, claude & other subs"
+          ],
+          "method": "doc"
+        },
+        "auth": {
+          "value": "account",
+          "source_url": "https://ampcode.com/pricing",
+          "phrases": [
+            "use your own providers (byok)"
+          ],
+          "method": "doc"
+        },
+        "models": {
+          "value": "Your ChatGPT, Claude and other subscriptions, your own providers, or Amp-hosted models",
+          "source_url": "https://ampcode.com/pricing",
+          "phrases": [
+            "use your chatgpt, claude & other subs"
+          ],
+          "method": "doc"
+        },
+        "surfaces": {
+          "value": "CLI, editors",
+          "source_url": "https://ampcode.com/",
+          "phrases": [
+            "amp"
+          ],
+          "method": "doc"
+        }
+      }
+    },
+    {
+      "name": "Factory Droid",
+      "slug": "factory-droid",
+      "url": "https://factory.ai/",
+      "category": [
+        "cli",
+        "ide"
+      ],
+      "summary": "Factory's Droid agent has a Free plan ($0/mo per individual) that brings your own inference: sign in with ChatGPT, GitHub Copilot, OpenRouter or Vercel AI Gateway, or plug in your own keys.",
+      "tags": [
+        "cli",
+        "free-tier",
+        "agent"
+      ],
+      "pages": [
+        "https://factory.ai/pricing"
+      ],
+      "claim": [
+        "bring your own inference"
+      ],
+      "facts": {
+        "free_kind": {
+          "value": "free_tier",
+          "source_url": "https://factory.ai/pricing",
+          "phrases": [
+            "free $0 / mo per individual"
+          ],
+          "method": "doc"
+        },
+        "free_what": {
+          "value": "Free plan: bring your own inference (ChatGPT, GitHub Copilot, OpenRouter, Vercel AI Gateway or your own keys)",
+          "source_url": "https://factory.ai/pricing",
+          "phrases": [
+            "bring your own inference"
+          ],
+          "method": "doc"
+        },
+        "free_limit": {
+          "value": "No Factory inference included — you connect your own API keys or a custom endpoint",
+          "source_url": "https://factory.ai/pricing",
+          "phrases": [
+            "connect your own api keys or custom endpoint"
+          ],
+          "method": "doc"
+        },
+        "auth": {
+          "value": "account",
+          "source_url": "https://factory.ai/pricing",
+          "phrases": [
+            "sign in with chatgpt, github copilot, openrouter, or vercel ai gateway"
+          ],
+          "method": "doc"
+        },
+        "models": {
+          "value": "Models from your ChatGPT, Copilot or OpenRouter plan, or your own endpoint",
+          "source_url": "https://factory.ai/pricing",
+          "phrases": [
+            "sign in with chatgpt, github copilot, openrouter, or vercel ai gateway"
+          ],
+          "method": "doc"
+        },
+        "surfaces": {
+          "value": "Desktop, CLI, SDK",
+          "source_url": "https://factory.ai/pricing",
+          "phrases": [
+            "desktop / cli / sdk"
+          ],
+          "method": "doc"
+        }
+      }
+    },
+    {
+      "name": "Warp",
+      "slug": "warp",
+      "url": "https://www.warp.dev/",
+      "category": [
+        "cli"
+      ],
+      "summary": "Warp's agentic terminal has a Free plan at $0/month: the terminal and Warp Agent CLI with Warp's AI or your own inference, 30 cloud-stored conversations included.",
+      "tags": [
+        "cli",
+        "free-tier",
+        "terminal"
+      ],
+      "pages": [
+        "https://www.warp.dev/pricing"
+      ],
+      "claim": [
+        "free $0/mo",
+        "flexibility to use warp"
+      ],
+      "facts": {
+        "free_kind": {
+          "value": "free_tier",
+          "source_url": "https://www.warp.dev/pricing",
+          "phrases": [
+            "free $0/mo"
+          ],
+          "method": "doc"
+        },
+        "free_what": {
+          "value": "Free plan $0/month: Warp's modern terminal with Warp's AI or bring your own inference",
+          "source_url": "https://www.warp.dev/pricing",
+          "phrases": [
+            "flexibility to use warp"
+          ],
+          "method": "doc"
+        },
+        "free_limit": {
+          "value": "Free includes up to 30 cloud-stored conversations; extra agent usage at pay-as-you-go rates or your own API key",
+          "source_url": "https://www.warp.dev/pricing",
+          "phrases": [
+            "free includes up to 30 cloud-stored conversations"
+          ],
+          "method": "doc"
+        },
+        "auth": {
+          "value": "account",
+          "source_url": "https://www.warp.dev/pricing",
+          "phrases": [
+            "your warp account, plan, usage, and model access stay the same"
+          ],
+          "method": "doc"
+        },
+        "models": {
+          "value": "Warp's AI or an OpenAI, Anthropic or Google API key",
+          "source_url": "https://www.warp.dev/pricing",
+          "phrases": [
+            "add an openai, anthropic, or google api key"
+          ],
+          "method": "doc"
+        },
+        "surfaces": {
+          "value": "Desktop terminal, CLI, cloud agents",
+          "source_url": "https://www.warp.dev/pricing",
+          "phrases": [
+            "warp agent cli access"
+          ],
+          "method": "doc"
+        }
+      }
+    },
+    {
+      "name": "Jules",
+      "slug": "jules",
+      "url": "https://jules.google/",
+      "category": [
+        "web",
+        "cli"
+      ],
+      "summary": "Google's asynchronous coding agent. The free Jules plan gets 15 daily tasks on a rolling 24-hour window, 3 concurrent tasks and Gemini 2.5 Pro.",
+      "tags": [
+        "web",
+        "free-tier",
+        "google",
+        "async"
+      ],
+      "pages": [
+        "https://jules.google/docs/usage-limits/"
+      ],
+      "claim": [
+        "daily tasks (rolling 24 hours) 15 100 300"
+      ],
+      "facts": {
+        "free_kind": {
+          "value": "free_tier",
+          "source_url": "https://jules.google/docs/usage-limits/",
+          "phrases": [
+            "daily tasks (rolling 24 hours) 15 100 300"
+          ],
+          "method": "doc"
+        },
+        "free_what": {
+          "value": "Free Jules plan: 15 daily tasks, 3 concurrent tasks, Gemini models",
+          "source_url": "https://jules.google/docs/usage-limits/",
+          "phrases": [
+            "daily tasks (rolling 24 hours) 15 100 300"
+          ],
+          "method": "doc"
+        },
+        "free_limit": {
+          "value": "15 daily tasks (rolling 24 hours), up to 3 concurrent tasks",
+          "source_url": "https://jules.google/docs/usage-limits/",
+          "phrases": [
+            "concurrent tasks 3 15 60"
+          ],
+          "method": "doc"
+        },
+        "free_daily": {
+          "value": 15,
+          "source_url": "https://jules.google/docs/usage-limits/",
+          "phrases": [
+            "daily tasks (rolling 24 hours) 15 100 300"
+          ],
+          "method": "doc"
+        },
+        "auth": {
+          "value": "account",
+          "source_url": "https://jules.google/docs/usage-limits/",
+          "phrases": [
+            "jules in pro"
+          ],
+          "method": "doc"
+        },
+        "models": {
+          "value": "Gemini 2.5 Pro",
+          "source_url": "https://jules.google/docs/usage-limits/",
+          "phrases": [
+            "model access gemini 2.5 pro"
+          ],
+          "method": "doc"
+        },
+        "surfaces": {
+          "value": "Web, CLI (Jules Tools), GitHub integration",
+          "source_url": "https://jules.google/docs/usage-limits/",
+          "phrases": [
+            "jules tools (cli)"
+          ],
+          "method": "doc"
+        }
+      }
+    }
+  ]
+}
