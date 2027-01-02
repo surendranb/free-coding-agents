@@ -18,7 +18,7 @@ def _load_engine():
         if root and (Path(root) / "directory_engine" / "__init__.py").is_file():
             sys.path.insert(0, root)
             return
-    raise SystemExit("directory_engine is not importable: set DIRECTORY_ENGINE_HOME or pip install -e the engine repo")
+    raise SystemExit("directory_engine is not importable: check out surendranb/agent-directory-playbook and set DIRECTORY_ENGINE_HOME to its root")
 
 
 _load_engine()
