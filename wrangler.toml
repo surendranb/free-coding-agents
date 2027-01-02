@@ -1,7 +1,0 @@
-name = "free-coding-agents"
-compatibility_date = "2025-11-01"
-pages_build_output_dir = "dist"
-
-[[analytics_engine_datasets]]
-binding = "EVENTS"
-dataset = "freecodingagents_events"
