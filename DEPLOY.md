@@ -15,7 +15,7 @@ GitHub → [surendranb/free-coding-agents](https://github.com/surendranb/free-co
 gh workflow run deploy.yml -R surendranb/free-coding-agents
 ```
 
-The workflow checks out the Directory Engine, runs the unit tests, builds `dist/`, runs
+The workflow checks out the Directory Engine shell from `surendranb/agent-directory-playbook`, runs the unit tests, builds `dist/`, runs
 `verify_matrix.py`, then publishes `dist/` to Cloudflare Pages production
 (`--branch=main`). It also runs nightly at 04:17 UTC after the data refresh.
 
@@ -25,7 +25,7 @@ The workflow checks out the Directory Engine, runs the unit tests, builds `dist/
 | --- | --- |
 | `CLOUDFLARE_ACCOUNT_ID` | `b8a2db803c867cf7208358fd8bcb191a` |
 | `CLOUDFLARE_API_TOKEN` | Cloudflare API token with **Cloudflare Pages: Edit** permission |
-| `ENGINE_REPO_TOKEN` | GitHub token that can read the private repo `surendranb/directory-engine` |
+| `ENGINE_REPO_TOKEN` | GitHub token that can read the private repo `surendranb/agent-directory-playbook` |
 
 Until those secrets are added, the site is published straight from the build machine:
 

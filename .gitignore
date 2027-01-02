@@ -2,3 +2,5 @@ dist/
 __pycache__/
 *.pyc
 .wrangler/
+# shared edge code is vendored by the workflow from agent-directory-playbook
+functions/

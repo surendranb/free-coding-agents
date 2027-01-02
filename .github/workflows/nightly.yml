@@ -23,9 +23,13 @@ jobs:
       - name: Check out the Directory Engine shell
         uses: actions/checkout@v4
         with:
-          repository: surendranb/directory-engine
+          repository: surendranb/agent-directory-playbook
           path: .directory-engine
           token: ${{ secrets.ENGINE_REPO_TOKEN }}
+      - name: Vendor the shared functions/ from the shell
+        run: |
+          rm -rf functions
+          cp -r .directory-engine/directory_engine/template/functions ./functions
       - name: Run the free-coding-agents engine (discover -> verify -> extract)
         run: python3 run.py
       - name: Build dist/
