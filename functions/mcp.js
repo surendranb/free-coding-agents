@@ -137,7 +137,9 @@ function emitMcp(context, started, method, tool, res) {
   try {
     const req = context.request;
     const ua = req.headers.get("user-agent") || "";
-    const cls = classifyClient(ua);
+    const ip = req.headers.get("cf-connecting-ip") || "";
+    const vbc = (req.cf && req.cf.verifiedBotCategory) || "";
+    const cls = classifyClient(ua, "", ip, "", vbc);
     const site = context._site || {};
     const telemetry = site.telemetry || {};
     const url = new URL(req.url);
