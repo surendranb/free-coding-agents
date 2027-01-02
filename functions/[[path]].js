@@ -123,7 +123,8 @@ function emit(context, spec, started) {
     const ua = req.headers.get("user-agent") || "";
     const ip = req.headers.get("cf-connecting-ip") || "";
     const vbc = (req.cf && req.cf.verifiedBotCategory) || "";
-    const cls = classifyClient(ua, "", ip, "", vbc);
+    const asorg = (req.cf && req.cf.asOrganization) || "";
+    const cls = classifyClient(ua, "", ip, "", vbc, asorg);
     const point = emitRequestEvent(context, {
       event: spec.event || "request",
       surface: "edge",
